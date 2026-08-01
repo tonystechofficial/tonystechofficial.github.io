@@ -445,6 +445,20 @@
         "fr": "Missions clients",
         "en": "Client work"
       }
+    },
+    {
+      "id": "oss",
+      "label": {
+        "fr": "Open source",
+        "en": "Open source"
+      }
+    },
+    {
+      "id": "infra",
+      "label": {
+        "fr": "Infra & Observabilité",
+        "en": "Infra & Observability"
+      }
     }
   ],
   "projects": [
@@ -468,7 +482,78 @@
         "Tokenomics",
         "MongoDB"
       ],
-      "links": []
+      "links": [],
+      "details": {
+        "role": {
+          "fr": "Architecte et mainteneur principal",
+          "en": "Architect and lead maintainer"
+        },
+        "context": {
+          "fr": "Plateforme DeFi complète sur blockchain Minima : backend en architecture hexagonale, application utilisateur et application expert, réparties sur quatre dépôts et trois environnements.",
+          "en": "Full DeFi platform on the Minima blockchain: hexagonal-architecture backend, user app and expert app, spread across four repositories and three environments."
+        },
+        "metrics": [
+          {
+            "value": "~1 290",
+            "label": {
+              "fr": "commits backend",
+              "en": "backend commits"
+            }
+          },
+          {
+            "value": "~76k",
+            "label": {
+              "fr": "lignes TypeScript",
+              "en": "TypeScript lines"
+            }
+          },
+          {
+            "value": "45",
+            "label": {
+              "fr": "suites de tests",
+              "en": "test suites"
+            }
+          },
+          {
+            "value": "3",
+            "label": {
+              "fr": "environnements",
+              "en": "environments"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "Backend NestJS en architecture hexagonale (DDD) : dépôts par module, services découplés des implémentations MongoDB, communication inter-modules par événements.",
+            "en": "NestJS backend in hexagonal architecture (DDD): per-module repositories, services decoupled from MongoDB implementations, event-driven cross-module communication."
+          },
+          {
+            "fr": "Comptabilité du fonds : parts, valeur liquidative, répartition des gains attribués et flux de retrait signés par l'expert.",
+            "en": "Fund accounting: shares, net asset value, attributed-gains distribution and expert-signed withdrawal flows."
+          },
+          {
+            "fr": "Authentification sans secret : signature d'un défi par la clé du nœud blockchain, vérifiée côté serveur — aucun secret partagé dans les bundles applicatifs.",
+            "en": "Secretless authentication: node-key signature over a challenge, verified server-side — no shared secret shipped in application bundles."
+          },
+          {
+            "fr": "Trois environnements distincts (test, préproduction, production) avec adresses on-chain séparées, pour qu'un test ne puisse jamais déplacer de fonds réels.",
+            "en": "Three distinct environments (test, pre-production, production) with separate on-chain addresses, so a test can never move real funds."
+          }
+        ],
+        "stack": [
+          "NestJS",
+          "TypeScript",
+          "MongoDB",
+          "Minima",
+          "DDD",
+          "Docker",
+          "Jest"
+        ],
+        "note": {
+          "fr": "Projet d'équipe : je suis l'auteur de la majorité des commits backend, aux côtés d'autres contributeurs.",
+          "en": "Team project: I authored the majority of backend commits, alongside other contributors."
+        }
+      }
     },
     {
       "name": "Deep Fake Detector",
@@ -961,7 +1046,46 @@
           "label": "Google Play",
           "url": "https://play.google.com/store/apps/details?id=com.facilogi.prospeneo&hl=fr"
         }
-      ]
+      ],
+      "details": {
+        "role": {
+          "fr": "Contributions frontend, en sous-traitance",
+          "en": "Frontend contributions, as a subcontractor"
+        },
+        "context": {
+          "fr": "CRM immobilier SaaS de l'éditeur Facilogi : gestion des transactions, prospection terrain et diffusion d'annonces, avec une application mobile compagnon.",
+          "en": "Real-estate SaaS CRM by Facilogi: transaction management, field prospecting and listing syndication, with a companion mobile app."
+        },
+        "metrics": [
+          {
+            "value": "2",
+            "label": {
+              "fr": "plateformes mobiles",
+              "en": "mobile platforms"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "Fonctionnalité d'édition d'adresse e-mail sur les fiches contact.",
+            "en": "Email address editing on contact records."
+          },
+          {
+            "fr": "Base de code Vue 3 / TypeScript partagée entre le web et une application mobile hybride à wrappers natifs.",
+            "en": "Vue 3 / TypeScript codebase shared between web and a hybrid mobile app with native wrappers."
+          }
+        ],
+        "stack": [
+          "Vue 3",
+          "TypeScript",
+          "Sass",
+          "Mobile hybride"
+        ],
+        "note": {
+          "fr": "Intervention dans un cadre de sous-traitance orchestré par Econumerica, sur un périmètre de fonctionnalités ciblées — pas sur l'ensemble du produit.",
+          "en": "Work delivered under an Econumerica-led subcontracting setup, on targeted features — not on the product as a whole."
+        }
+      }
     },
     {
       "name": "Holitime",
@@ -986,7 +1110,56 @@
           "label": "Site",
           "url": "https://holitime.org/"
         }
-      ]
+      ],
+      "details": {
+        "role": {
+          "fr": "Contributions frontend",
+          "en": "Frontend contributions"
+        },
+        "context": {
+          "fr": "Plateforme de prise de rendez-vous en ligne pour praticiens du bien-être et des médecines complémentaires, côté patient comme côté praticien.",
+          "en": "Online appointment-booking platform for wellness and complementary-medicine practitioners, on both the patient and practitioner sides."
+        },
+        "metrics": [
+          {
+            "value": "7",
+            "label": {
+              "fr": "pull requests",
+              "en": "pull requests"
+            }
+          },
+          {
+            "value": "5",
+            "label": {
+              "fr": "mois d'intervention",
+              "en": "months involved"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "Parcours de rendez-vous : validation de l'existence d'un créneau avant réservation.",
+            "en": "Booking flow: validating slot existence before reservation."
+          },
+          {
+            "fr": "Gestion des disponibilités des praticiens et des adresses de cabinet.",
+            "en": "Practitioner availability and practice address management."
+          },
+          {
+            "fr": "Adaptations responsive sur les champs d'adresse et la page profil.",
+            "en": "Responsive fixes on address fields and the profile page."
+          }
+        ],
+        "stack": [
+          "Vue",
+          "TypeScript",
+          "SCSS"
+        ],
+        "note": {
+          "fr": "Périmètre : corrections de bugs et mise au point responsive sur une fenêtre d'environ cinq mois en 2024. Le produit a beaucoup évolué depuis.",
+          "en": "Scope: bug fixes and responsive work over roughly five months in 2024. The product has evolved a lot since."
+        }
+      }
     },
     {
       "name": "Natixar",
@@ -1016,7 +1189,459 @@
           "label": "Code",
           "url": "https://github.com/Natixar/natixar-frontend"
         }
-      ]
+      ],
+      "details": {
+        "role": {
+          "fr": "Développeur frontend dans l'équipe",
+          "en": "Frontend developer within the team"
+        },
+        "context": {
+          "fr": "Dashboard de comptabilité carbone industrielle : suivi des émissions Scopes 1, 2 et 3 pour des industriels soumis au reporting réglementaire européen.",
+          "en": "Industrial carbon-accounting dashboard: Scope 1, 2 and 3 emissions tracking for manufacturers under EU regulatory reporting."
+        },
+        "metrics": [
+          {
+            "value": "39",
+            "label": {
+              "fr": "commits",
+              "en": "commits"
+            }
+          },
+          {
+            "value": "4/5",
+            "label": {
+              "fr": "PR fusionnées",
+              "en": "PRs merged"
+            }
+          },
+          {
+            "value": "12",
+            "label": {
+              "fr": "contributeurs",
+              "en": "contributors"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "Filtres d'émissions et menu de sélection : gestion des groupes de catégories de premier niveau qui n'apparaissaient pas dans la liste.",
+            "en": "Emission filters and selection menu: fixed top-level category groups missing from the list."
+          },
+          {
+            "fr": "Adaptation mobile du dashboard : filtres et en-tête repensés pour les petits écrans.",
+            "en": "Mobile adaptation of the dashboard: filters and header reworked for small screens."
+          },
+          {
+            "fr": "Tableau des Scopes et sections de visualisation (donut des émissions par scope, palette de catégories).",
+            "en": "Scope table and chart sections (emissions-by-scope donut, category colour palette)."
+          }
+        ],
+        "stack": [
+          "React 18",
+          "TypeScript",
+          "Vite",
+          "Material UI",
+          "MUI X Charts",
+          "ApexCharts",
+          "Redux Toolkit",
+          "React Query"
+        ],
+        "note": {
+          "fr": "Dépôt public, 12 contributeurs — le premier en compte 272. Contribution d'équipe, sur un périmètre frontend ciblé.",
+          "en": "Public repo, 12 contributors — the top one has 272 commits. Team contribution, on a focused frontend scope."
+        }
+      }
+    },
+    {
+      "name": "Minima — protocole & MiniDapps",
+      "featured": false,
+      "category": "oss",
+      "tagline": {
+        "fr": "3 correctifs proposés à une blockchain UTXO",
+        "en": "3 fixes proposed to a UTXO blockchain"
+      },
+      "description": {
+        "fr": "Correctifs proposés en amont à l'écosystème Minima, blockchain UTXO dont le parti pris est que chaque utilisateur puisse faire tourner un nœud complet. Compatibilité reverse proxy du nœud (Java), bug de rétention SQL avec index manquant, et un correctif d'UX sur le wallet officiel.",
+        "en": "Fixes proposed upstream to the Minima ecosystem, a UTXO blockchain built so every user can run a full node. Node reverse-proxy compatibility (Java), a SQL retention bug with a missing index, and a UX fix on the official wallet."
+      },
+      "tags": [
+        "Java",
+        "TypeScript",
+        "H2 SQL",
+        "HTTP/RFC 7230"
+      ],
+      "links": [
+        {
+          "label": "Minima #624",
+          "url": "https://github.com/minima-global/Minima/pull/624"
+        },
+        {
+          "label": "Logs #1",
+          "url": "https://github.com/minima-global/Logs/pull/1"
+        },
+        {
+          "label": "Wallet #48",
+          "url": "https://github.com/minima-global/Wallet/pull/48"
+        }
+      ],
+      "details": {
+        "role": {
+          "fr": "Contributeur externe",
+          "en": "External contributor"
+        },
+        "context": {
+          "fr": "Minima (dépôt principal : 146 ★) vise un nœud complet sur chaque téléphone. J'exploite plusieurs nœuds en production, et ces trois correctifs viennent de problèmes rencontrés sur mes propres déploiements.",
+          "en": "Minima (main repo: 146 ★) aims to put a full node on every phone. I run several nodes in production, and these three fixes come from problems hit on my own deployments."
+        },
+        "metrics": [
+          {
+            "value": "3",
+            "label": {
+              "fr": "pull requests",
+              "en": "pull requests"
+            }
+          },
+          {
+            "value": "146 ★",
+            "label": {
+              "fr": "dépôt principal",
+              "en": "main repo"
+            }
+          },
+          {
+            "value": "7,69 Go",
+            "label": {
+              "fr": "base purgée",
+              "en": "database purged"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "Logs #1 — la purge de rétention n'avait JAMAIS supprimé une ligne : « CURRENT_TIMESTAMP - 604800 » compte des jours en H2, pas des secondes, donc la date-limite tombait en l'an 370. Mesuré sur un nœud : 7,69 Go de base. Diagnostic vérifié contre la version exacte de H2 embarquée, avec EXPLAIN ANALYZE avant/après (200 001 → 500 lignes balayées).",
+            "en": "Logs #1 — the retention purge had NEVER deleted a single row: 'CURRENT_TIMESTAMP - 604800' counts days in H2, not seconds, so the cutoff landed in year 370. Measured on a live node: a 7.69 GB database. Diagnosis verified against the exact embedded H2 version, with EXPLAIN ANALYZE before/after (200,001 → 500 rows scanned)."
+          },
+          {
+            "fr": "Minima #624 — un nœud derrière un reverse proxy cassait de deux façons : le serveur Java lisait l'en-tête Content-Length en respectant la casse alors que HTTP/2 impose les minuscules, et le JS embarqué fabriquait des URL en « :0 » sur le port 443 (ERR_UNSAFE_PORT). C'est le blocage entre « ça tourne en local » et « c'est accessible depuis un téléphone ».",
+            "en": "Minima #624 — a node behind a reverse proxy broke two ways: the Java server matched the Content-Length header case-sensitively while HTTP/2 mandates lowercase, and the bundled JS built ':0' URLs on port 443 (ERR_UNSAFE_PORT). That's the gap between 'runs locally' and 'reachable from a phone'."
+          },
+          {
+            "fr": "Wallet #48 — deux lignes : activer le bouton copier sur la description d'un token, absent alors que les autres champs de la même fiche l'avaient.",
+            "en": "Wallet #48 — two lines: enable the copy button on a token description, missing while every other field on the same page had it."
+          }
+        ],
+        "stack": [
+          "Java",
+          "H2 database",
+          "TypeScript",
+          "MiniDapp / MDS"
+        ],
+        "note": {
+          "fr": "Les trois PR sont ouvertes et en attente de review — aucune n'est fusionnée à ce jour. Sur #624, 41 des 42 fichiers sont la propagation d'un correctif d'une ligne à des copies oubliées : le fond tient dans un seul fichier Java.",
+          "en": "All three PRs are open and awaiting review — none is merged to date. On #624, 41 of the 42 files are the same one-line fix propagated to forgotten copies: the substance is in a single Java file."
+        }
+      }
+    },
+    {
+      "name": "Lyra — SDK de paiement PHP",
+      "featured": false,
+      "category": "oss",
+      "tagline": {
+        "fr": "Correctif PHP 8 sur un SDK de paiement",
+        "en": "PHP 8 fix on a payment SDK"
+      },
+      "description": {
+        "fr": "Correctif de compatibilité PHP 8 proposé au SDK du formulaire de paiement VADS/PayZen de Lyra, prestataire de paiement français : trois méthodes de la classe Api sont appelées statiquement dans le SDK mais déclarées non statiques, ce qui provoque une erreur fatale en PHP 8.",
+        "en": "PHP 8 compatibility fix proposed to the VADS/PayZen payment-form SDK of Lyra, a French payment provider: three methods of the Api class are called statically inside the SDK but declared non-static, which is a fatal error in PHP 8."
+      },
+      "tags": [
+        "PHP 8",
+        "SDK paiement"
+      ],
+      "links": [
+        {
+          "label": "PR #3",
+          "url": "https://github.com/lyra/php-payment-form-examples/pull/3"
+        }
+      ],
+      "details": {
+        "role": {
+          "fr": "Contributeur externe",
+          "en": "External contributor"
+        },
+        "context": {
+          "fr": "Le SDK appelle Api::generateTransId(), Api::sign() et Api::fn_echo() de façon statique depuis Request.php, Response.php et LyraPaymentProcessor.php, alors que ces méthodes sont déclarées d'instance.",
+          "en": "The SDK calls Api::generateTransId(), Api::sign() and Api::fn_echo() statically from Request.php, Response.php and LyraPaymentProcessor.php, while those methods are declared as instance methods."
+        },
+        "metrics": [
+          {
+            "value": "3",
+            "label": {
+              "fr": "lignes changées",
+              "en": "lines changed"
+            }
+          },
+          {
+            "value": "5",
+            "label": {
+              "fr": "appels concernés",
+              "en": "call sites"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "Diagnostic ciblé : le correctif tient en trois mots-clés « static », mais il fallait remonter les cinq sites d'appel pour vérifier qu'aucun usage en instance ne subsistait.",
+            "en": "Targeted diagnosis: the fix is three 'static' keywords, but it required tracing all five call sites to confirm no instance usage remained."
+          }
+        ],
+        "stack": [
+          "PHP 8"
+        ],
+        "note": {
+          "fr": "PR ouverte depuis octobre 2024, sans retour du mainteneur — le dépôt d'exemples est peu actif. Contribution modeste en volume, mais le bug est réel et vérifié dans le code amont.",
+          "en": "PR open since October 2024, no maintainer response — the examples repo is barely maintained. Small in volume, but the bug is real and verified in the upstream code."
+        }
+      }
+    },
+    {
+      "name": "Infrastructure auto-hébergée",
+      "featured": false,
+      "category": "infra",
+      "tagline": {
+        "fr": "Un serveur, 21 domaines TLS, 3 environnements",
+        "en": "One server, 21 TLS domains, 3 environments"
+      },
+      "description": {
+        "fr": "Conception et exploitation d'un serveur unique qui héberge la production, la préproduction, les outils internes et les environnements de développement d'une équipe : reverse proxy Traefik avec certificats automatiques, PaaS Dokploy sur Docker Swarm, stockage objet S3 auto-hébergé, et postes de développement isolés provisionnés en Terraform.",
+        "en": "Design and operation of a single server hosting production, pre-production, internal tooling and a team's development environments: Traefik reverse proxy with automatic certificates, Dokploy PaaS on Docker Swarm, self-hosted S3 object storage, and isolated developer workspaces provisioned with Terraform."
+      },
+      "tags": [
+        "Docker Swarm",
+        "Traefik v3",
+        "Terraform",
+        "Let's Encrypt",
+        "Garage S3",
+        "Coder"
+      ],
+      "links": [],
+      "details": {
+        "role": {
+          "fr": "Conception, exploitation et durcissement",
+          "en": "Design, operations and hardening"
+        },
+        "context": {
+          "fr": "Un seul serveur porte tout : les applications d'un client, les environnements de test, les outils internes, et les postes de développement de prestataires externes. Chaque service ajouté doit l'être sans casser les précédents.",
+          "en": "A single server carries everything: a client's applications, test environments, internal tooling, and external contractors' development workspaces. Every new service must land without breaking the ones already there."
+        },
+        "metrics": [
+          {
+            "value": "21",
+            "label": {
+              "fr": "certificats TLS actifs",
+              "en": "active TLS certificates"
+            }
+          },
+          {
+            "value": "3",
+            "label": {
+              "fr": "environnements",
+              "en": "environments"
+            }
+          },
+          {
+            "value": "2",
+            "label": {
+              "fr": "postes prestataires",
+              "en": "contractor workspaces"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "Aucun port applicatif exposé sur 0.0.0.0 : les services sont publiés en loopback et sur la passerelle Docker, seule interface par laquelle le proxy peut les joindre. Le reste passe par TLS.",
+            "en": "No application port exposed on 0.0.0.0: services are published on loopback and the Docker gateway, the only interface the proxy can reach them through. Everything else goes over TLS."
+          },
+          {
+            "fr": "Postes de développement isolés provisionnés en Terraform (Docker-in-Docker : nœuds blockchain + base de données + dépôts), pour que des prestataires travaillent sans accès à la machine hôte.",
+            "en": "Isolated developer workspaces provisioned with Terraform (Docker-in-Docker: blockchain nodes + database + repositories), so contractors can work without access to the host machine."
+          },
+          {
+            "fr": "Stockage objet S3 auto-hébergé (Garage) doublé d'une interface Nextcloud : l'API pour le code, l'interface pour les humains, un seul jeu de données derrière.",
+            "en": "Self-hosted S3 object storage (Garage) paired with a Nextcloud front end: the API for code, the interface for humans, one dataset behind both."
+          },
+          {
+            "fr": "Configuration du proxy tenue hors du périmètre réécrit par le PaaS, pour qu'un redéploiement ne l'efface pas.",
+            "en": "Proxy configuration kept outside the path the PaaS rewrites, so a redeploy cannot erase it."
+          }
+        ],
+        "stack": [
+          "Docker",
+          "Docker Swarm",
+          "Traefik v3",
+          "Let's Encrypt",
+          "Dokploy",
+          "Terraform",
+          "Coder",
+          "Garage (S3)",
+          "Nextcloud",
+          "PostgreSQL",
+          "Redis"
+        ]
+      }
+    },
+    {
+      "name": "Observabilité des agents IA",
+      "featured": false,
+      "category": "infra",
+      "tagline": {
+        "fr": "Mesurer le coût réel de Claude Code en équipe",
+        "en": "Measuring real Claude Code cost across a team"
+      },
+      "description": {
+        "fr": "Backend d'observabilité auto-hébergé qui collecte métriques, logs et traces d'usage d'agents IA de codage depuis plusieurs postes vers un serveur central, avec un installeur client idempotent et une documentation en six volets.",
+        "en": "Self-hosted observability backend collecting metrics, logs and traces from AI coding agents across several machines into a central server, with an idempotent client installer and documentation in six parts."
+      },
+      "tags": [
+        "OpenTelemetry",
+        "Grafana",
+        "Prometheus",
+        "Loki",
+        "Tempo",
+        "Bash"
+      ],
+      "links": [],
+      "details": {
+        "role": {
+          "fr": "Conception, déploiement et documentation",
+          "en": "Design, deployment and documentation"
+        },
+        "context": {
+          "fr": "Les agents de codage IA consomment des jetons sans que personne ne sache vraiment combien, ni sur quoi. La stack répond à une question simple : qui dépense quoi, et pour quel résultat.",
+          "en": "AI coding agents burn tokens without anyone really knowing how much, or on what. The stack answers one question: who spends what, and to what effect."
+        },
+        "metrics": [
+          {
+            "value": "4",
+            "label": {
+              "fr": "signaux collectés",
+              "en": "signals collected"
+            }
+          },
+          {
+            "value": "6",
+            "label": {
+              "fr": "notes de documentation",
+              "en": "documentation notes"
+            }
+          },
+          {
+            "value": "2",
+            "label": {
+              "fr": "domaines TLS",
+              "en": "TLS domains"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "Installeur client idempotent, multi-postes, qui fusionne la configuration sans écraser l'existante, et couvre aussi bien la ligne de commande que les extensions d'éditeur.",
+            "en": "Idempotent multi-machine client installer that merges configuration without overwriting what is there, covering both the CLI and editor extensions."
+          },
+          {
+            "fr": "Ingestion protégée par authentification, interface d'administration restreinte par liste d'adresses : un point de collecte ouvert sur Internet est un point de collecte empoisonnable.",
+            "en": "Authenticated ingestion, admin interface restricted by address allowlist: a collection endpoint open to the internet is a poisonable one."
+          },
+          {
+            "fr": "Documentation en six volets — architecture, catalogue des données, mise en place, dimensionnement, sécurité, référence des variables — pour que quelqu'un d'autre puisse reprendre la stack.",
+            "en": "Six-part documentation — architecture, data catalogue, setup, sizing, security, client variable reference — so someone else can take the stack over."
+          }
+        ],
+        "stack": [
+          "OpenTelemetry (OTLP/HTTP)",
+          "Prometheus",
+          "Loki",
+          "Tempo",
+          "Grafana",
+          "Docker Compose",
+          "Traefik",
+          "Bash",
+          "Python"
+        ]
+      }
+    },
+    {
+      "name": "Base de connaissances agent-native",
+      "featured": false,
+      "category": "infra",
+      "tagline": {
+        "fr": "Notes markdown → PDF, pensées pour un agent",
+        "en": "Markdown notes → PDF, built for an agent"
+      },
+      "description": {
+        "fr": "Base de connaissances markdown conçue pour qu'un agent IA y navigue à toutes les échelles : routeur d'index par domaine, conventions de rédaction formalisées, et pipeline de publication qui transforme les mêmes notes en livrables PDF ou en supports de cours.",
+        "en": "Markdown knowledge base designed for an AI agent to navigate at any scale: per-domain index router, formalized writing conventions, and a publishing pipeline turning the same notes into PDF deliverables or course material."
+      },
+      "tags": [
+        "Markdown",
+        "Node ESM",
+        "Quarto",
+        "Typst",
+        "RAG/MCP"
+      ],
+      "links": [],
+      "details": {
+        "role": {
+          "fr": "Conception et rédaction",
+          "en": "Design and authoring"
+        },
+        "context": {
+          "fr": "Une base de notes grossit jusqu'au point où un agent ne peut plus tout charger. L'architecture prévoit trois paliers de récupération — lecture directe, recherche plein texte, puis RAG vectoriel — pour que la même base tienne à chaque échelle.",
+          "en": "A note base grows until an agent can no longer load all of it. The architecture plans three retrieval tiers — direct read, full-text search, then vector RAG — so the same base holds at every scale."
+        },
+        "metrics": [
+          {
+            "value": "6",
+            "label": {
+              "fr": "domaines peuplés",
+              "en": "populated domains"
+            }
+          },
+          {
+            "value": "3",
+            "label": {
+              "fr": "paliers de récupération",
+              "en": "retrieval tiers"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "Une note = une idée, un seul mode de rédaction imposé (tutoriel, how-to, référence ou explication) : une note qui explique ET liste ET guide se découpe.",
+            "en": "One note = one idea, a single writing mode enforced (tutorial, how-to, reference or explanation): a note that explains AND lists AND guides gets split."
+          },
+          {
+            "fr": "Chaque note est écrite pour être publiable telle quelle en livrable, avec une définition de « terminé » à cocher avant publication.",
+            "en": "Every note is written to be publishable as-is, with a definition of done to tick before release."
+          },
+          {
+            "fr": "Pipeline source unique → livrables : les mêmes notes produisent un PDF de référence via Quarto/Typst, ou un support de cours, sans duplication de contenu.",
+            "en": "Single-source → deliverables pipeline: the same notes produce a reference PDF via Quarto/Typst, or course material, with no content duplication."
+          }
+        ],
+        "stack": [
+          "Markdown + frontmatter",
+          "Node ESM",
+          "Quarto",
+          "Typst",
+          "ripgrep",
+          "MCP / RAG"
+        ],
+        "note": {
+          "fr": "Dépôt privé, contenu propriétaire : présenté ici comme méthode, pas comme code ouvert.",
+          "en": "Private repository, proprietary content: presented here as a method, not as open code."
+        }
+      }
     }
   ],
   "education": [

@@ -215,9 +215,108 @@
         card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
         card.style.setProperty('--my', (e.clientY - r.top) + 'px');
       });
+      if (pr.details) {
+        var more = el('button', 'project-more', lang === 'fr' ? 'En savoir plus' : 'Read more');
+        more.type = 'button';
+        more.setAttribute('aria-haspopup', 'dialog');
+        more.addEventListener('click', function () { openDetail(pr, more); });
+        card.appendChild(more);
+      }
       g.appendChild(card);
     });
     observeReveals();
+  }
+
+  /* ---------- project detail panel ----------
+     Panneau latéral plutôt que page : la grille reste derrière, on ne perd pas
+     le fil. Échap ferme, et le focus retourne au bouton d'ouverture — un
+     panneau qui piège le clavier est inutilisable au clavier. */
+  var pdBackdrop = null, pdOpener = null;
+
+  function closeDetail() {
+    if (!pdBackdrop) return;
+    pdBackdrop.classList.remove('open');
+    document.body.classList.remove('pd-open');
+    if (pdOpener) { pdOpener.focus(); pdOpener = null; }
+  }
+
+  function openDetail(pr, opener) {
+    var d = pr.details;
+    pdOpener = opener || null;
+
+    if (!pdBackdrop) {
+      pdBackdrop = el('div', 'pd-backdrop');
+      pdBackdrop.addEventListener('click', function (e) { if (e.target === pdBackdrop) closeDetail(); });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && pdBackdrop.classList.contains('open')) closeDetail();
+      });
+      document.body.appendChild(pdBackdrop);
+    }
+
+    var panel = el('div', 'pd-panel');
+    panel.setAttribute('role', 'dialog');
+    panel.setAttribute('aria-modal', 'true');
+    panel.setAttribute('aria-label', pr.name);
+
+    var close = el('button', 'pd-close', '✕');
+    close.type = 'button';
+    close.setAttribute('aria-label', lang === 'fr' ? 'Fermer' : 'Close');
+    close.addEventListener('click', closeDetail);
+    panel.appendChild(close);
+
+    var cat = DATA.projectFilters.filter(function (f) { return f.id === pr.category; })[0];
+    panel.appendChild(el('div', 'pd-kicker', cat ? t(cat.label) : pr.category));
+    panel.appendChild(el('h3', 'pd-title', pr.name));
+    if (d.role) panel.appendChild(el('div', 'pd-role', t(d.role)));
+
+    if (d.metrics && d.metrics.length) {
+      var mw = el('div', 'pd-metrics');
+      d.metrics.forEach(function (m) {
+        mw.appendChild(el('div', 'pd-metric', '<b>' + m.value + '</b><span>' + t(m.label) + '</span>'));
+      });
+      panel.appendChild(mw);
+    }
+
+    if (d.context) {
+      panel.appendChild(el('h4', null, lang === 'fr' ? 'Contexte' : 'Context'));
+      panel.appendChild(el('p', null, t(d.context)));
+    }
+
+    if (d.highlights && d.highlights.length) {
+      panel.appendChild(el('h4', null, lang === 'fr' ? "Ce que j'ai fait" : 'What I did'));
+      var ul = el('ul', 'pd-list');
+      d.highlights.forEach(function (h) { ul.appendChild(el('li', null, t(h))); });
+      panel.appendChild(ul);
+    }
+
+    if (d.stack && d.stack.length) {
+      panel.appendChild(el('h4', null, 'Stack'));
+      var sw = el('div', 'pd-stack');
+      d.stack.forEach(function (s) { sw.appendChild(el('span', null, s)); });
+      panel.appendChild(sw);
+    }
+
+    if (d.note) {
+      var note = el('div', 'pd-note');
+      note.appendChild(el('p', null, t(d.note)));
+      panel.appendChild(note);
+    }
+
+    if (pr.links && pr.links.length) {
+      var lw = el('div', 'pd-links');
+      pr.links.forEach(function (l) {
+        var a = el('a', null, l.label + ' ' + ICONS.ext);
+        a.href = l.url; a.target = '_blank'; a.rel = 'noopener';
+        lw.appendChild(a);
+      });
+      panel.appendChild(lw);
+    }
+
+    pdBackdrop.innerHTML = '';
+    pdBackdrop.appendChild(panel);
+    pdBackdrop.classList.add('open');
+    document.body.classList.add('pd-open');
+    close.focus();
   }
 
   function renderEducation() {

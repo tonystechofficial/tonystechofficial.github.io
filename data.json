@@ -2,48 +2,252 @@
   "profile": {
     "name": "Tony Duong",
     "handle": "astowny",
-    "role": { "fr": "Ingénieur Fullstack & IA", "en": "Fullstack & AI Engineer" },
+    "role": {
+      "fr": "Ingénieur Fullstack & IA",
+      "en": "Fullstack & AI Engineer"
+    },
     "tagline": {
       "fr": "Je conçois des plateformes web modernes, des systèmes d'IA et des architectures décentralisées — du cadrage d'architecture jusqu'à la mise en production.",
       "en": "I design modern web platforms, AI systems and decentralized architectures — from architecture scoping all the way to production."
     },
-    "location": { "fr": "Bordeaux, France", "en": "Bordeaux, France" },
-    "experience": { "fr": "7 ans d'expérience", "en": "7 years of experience" },
+    "location": {
+      "fr": "Bordeaux, France",
+      "en": "Bordeaux, France"
+    },
+    "experience": {
+      "fr": "7 ans d'expérience",
+      "en": "7 years of experience"
+    },
     "email": "astowny@gmail.com",
     "phone": "07 68 01 20 72",
     "links": [
-      { "label": "GitHub", "url": "https://github.com/astowny", "icon": "github" },
-      { "label": "Email", "url": "mailto:astowny@gmail.com", "icon": "mail" }
+      {
+        "label": "GitHub",
+        "url": "https://github.com/astowny",
+        "icon": "github"
+      },
+      {
+        "label": "Email",
+        "url": "mailto:astowny@gmail.com",
+        "icon": "mail"
+      }
     ]
   },
   "stats": [
-    { "value": "7", "label": { "fr": "ans d'expérience", "en": "years of experience" } },
-    { "value": "150+", "label": { "fr": "dépôts GitHub", "en": "GitHub repositories" } },
-    { "value": "20+", "label": { "fr": "projets cloud déployés", "en": "cloud projects shipped" } },
-    { "value": "5", "label": { "fr": "formations enseignées", "en": "courses taught" } }
+    {
+      "value": "7",
+      "label": {
+        "fr": "ans d'expérience",
+        "en": "years of experience"
+      }
+    },
+    {
+      "value": "150+",
+      "label": {
+        "fr": "dépôts GitHub",
+        "en": "GitHub repositories"
+      }
+    },
+    {
+      "value": "20+",
+      "label": {
+        "fr": "projets cloud déployés",
+        "en": "cloud projects shipped"
+      }
+    },
+    {
+      "value": "5",
+      "label": {
+        "fr": "formations enseignées",
+        "en": "courses taught"
+      }
+    }
   ],
   "about": {
     "fr": "Ingénieur Fullstack & IA avec 7 ans d'expérience, à l'aise du cadrage d'architecture jusqu'à la mise en production. Je conçois des plateformes web modernes, des systèmes d'IA (vision, NLP, synthèse vocale), des agents et des architectures décentralisées (Web3), avec une exigence d'architecture propre (hexagonale, DDD), de tests et de maintenabilité. R&D intensive : 150+ dépôts GitHub et 20+ projets cloud déployés. Sensibilité forte à la gouvernance et à la conformité de l'IA (EU AI Act, NIST AI RMF, ISO/IEC 42001).",
     "en": "Fullstack & AI engineer with 7 years of experience, comfortable from architecture scoping to production deployment. I design modern web platforms, AI systems (vision, NLP, speech synthesis), agents and decentralized architectures (Web3), with a strong emphasis on clean architecture (hexagonal, DDD), testing and maintainability. Intensive R&D: 150+ GitHub repositories and 20+ cloud projects shipped. Strong focus on AI governance and compliance (EU AI Act, NIST AI RMF, ISO/IEC 42001)."
   },
   "skills": [
-    { "category": { "fr": "IA & Data", "en": "AI & Data" }, "items": ["Machine Learning", "Deep Learning", "NLP", "Computer Vision", "TTS", "TensorFlow", "scikit-learn", "YOLO", "Pandas", "GPT / Transformers", "RAG & Agentic AI", "Google ADK", "Gemini API", "Streamlit"] },
-    { "category": { "fr": "Gouvernance IA", "en": "AI Governance" }, "items": ["EU AI Act", "NIST AI RMF", "ISO/IEC 42001", "Éthique IA"] },
-    { "category": { "fr": "Frontend", "en": "Frontend" }, "items": ["Vue.js 2 / 3", "Angular", "React.js", "React Native", "Next.js 15", "Nuxt", "TypeScript", "SASS", "TailwindCSS"] },
-    { "category": { "fr": "Backend", "en": "Backend" }, "items": ["Python", "FastAPI", "Django", "Flask", "Node.js", "NestJS", "Hono", "API REST", "Microservices", "OAuth2"] },
-    { "category": { "fr": "Architecture", "en": "Architecture" }, "items": ["Hexagonale", "DDD", "TDD", "BDD"] },
-    { "category": { "fr": "Web3 & Blockchain", "en": "Web3 & Blockchain" }, "items": ["Smart contracts", "Minima", "EVM (ETH / BSC / Polygon)", "DeFi", "Tokenomics", "THORChain"] },
-    { "category": { "fr": "Données", "en": "Data" }, "items": ["SQL", "PostgreSQL", "TimescaleDB", "MongoDB", "ElasticSearch", "Supabase", "Firebase"] },
-    { "category": { "fr": "Scraping & ETL", "en": "Scraping & ETL" }, "items": ["BeautifulSoup", "Selenium", "Apache Spark", "Pipelines ETL"] },
-    { "category": { "fr": "CMS & E-commerce", "en": "CMS & E-commerce" }, "items": ["WordPress", "Elementor", "WooCommerce", "PHP", "SEO"] },
-    { "category": { "fr": "DevOps & Cloud", "en": "DevOps & Cloud" }, "items": ["Docker", "Kubernetes", "Jenkins", "CI/CD", "Git", "GCP", "AWS", "Azure", "Vercel", "Cloudflare", "VPS"] },
-    { "category": { "fr": "Outils", "en": "Tools" }, "items": ["MCP", "Make.com", "Bubble.io", "Appsmith", "StackBlitz", "Replit"] }
+    {
+      "category": {
+        "fr": "IA & Data",
+        "en": "AI & Data"
+      },
+      "items": [
+        "Machine Learning",
+        "Deep Learning",
+        "NLP",
+        "Computer Vision",
+        "TTS",
+        "TensorFlow",
+        "scikit-learn",
+        "YOLO",
+        "Pandas",
+        "GPT / Transformers",
+        "RAG & Agentic AI",
+        "Google ADK",
+        "Gemini API",
+        "Streamlit"
+      ]
+    },
+    {
+      "category": {
+        "fr": "Gouvernance IA",
+        "en": "AI Governance"
+      },
+      "items": [
+        "EU AI Act",
+        "NIST AI RMF",
+        "ISO/IEC 42001",
+        "Éthique IA"
+      ]
+    },
+    {
+      "category": {
+        "fr": "Frontend",
+        "en": "Frontend"
+      },
+      "items": [
+        "Vue.js 2 / 3",
+        "Angular",
+        "React.js",
+        "React Native",
+        "Next.js 15",
+        "Nuxt",
+        "TypeScript",
+        "SASS",
+        "TailwindCSS"
+      ]
+    },
+    {
+      "category": {
+        "fr": "Backend",
+        "en": "Backend"
+      },
+      "items": [
+        "Python",
+        "FastAPI",
+        "Django",
+        "Flask",
+        "Node.js",
+        "NestJS",
+        "Hono",
+        "API REST",
+        "Microservices",
+        "OAuth2"
+      ]
+    },
+    {
+      "category": {
+        "fr": "Architecture",
+        "en": "Architecture"
+      },
+      "items": [
+        "Hexagonale",
+        "DDD",
+        "TDD",
+        "BDD"
+      ]
+    },
+    {
+      "category": {
+        "fr": "Web3 & Blockchain",
+        "en": "Web3 & Blockchain"
+      },
+      "items": [
+        "Smart contracts",
+        "Minima",
+        "EVM (ETH / BSC / Polygon)",
+        "DeFi",
+        "Tokenomics",
+        "THORChain"
+      ]
+    },
+    {
+      "category": {
+        "fr": "Données",
+        "en": "Data"
+      },
+      "items": [
+        "SQL",
+        "PostgreSQL",
+        "TimescaleDB",
+        "MongoDB",
+        "ElasticSearch",
+        "Supabase",
+        "Firebase"
+      ]
+    },
+    {
+      "category": {
+        "fr": "Scraping & ETL",
+        "en": "Scraping & ETL"
+      },
+      "items": [
+        "BeautifulSoup",
+        "Selenium",
+        "Apache Spark",
+        "Pipelines ETL"
+      ]
+    },
+    {
+      "category": {
+        "fr": "CMS & E-commerce",
+        "en": "CMS & E-commerce"
+      },
+      "items": [
+        "WordPress",
+        "Elementor",
+        "WooCommerce",
+        "PHP",
+        "SEO"
+      ]
+    },
+    {
+      "category": {
+        "fr": "DevOps & Cloud",
+        "en": "DevOps & Cloud"
+      },
+      "items": [
+        "Docker",
+        "Kubernetes",
+        "Jenkins",
+        "CI/CD",
+        "Git",
+        "GCP",
+        "AWS",
+        "Azure",
+        "Vercel",
+        "Cloudflare",
+        "VPS"
+      ]
+    },
+    {
+      "category": {
+        "fr": "Outils",
+        "en": "Tools"
+      },
+      "items": [
+        "MCP",
+        "Make.com",
+        "Bubble.io",
+        "Appsmith",
+        "StackBlitz",
+        "Replit"
+      ]
+    }
   ],
   "experience": [
     {
-      "role": { "fr": "Associé & Tech Lead", "en": "Partner & Tech Lead" },
+      "role": {
+        "fr": "Associé & Tech Lead",
+        "en": "Partner & Tech Lead"
+      },
       "company": "Econumerica",
-      "period": { "fr": "Janv. 2024 — Aujourd'hui", "en": "Jan. 2024 — Present" },
+      "period": {
+        "fr": "Janv. 2024 — Aujourd'hui",
+        "en": "Jan. 2024 — Present"
+      },
       "current": true,
       "bullets": {
         "fr": [
@@ -61,12 +265,25 @@
           "Containerized deployments (Docker) on VPS, hybrid environments (AWS S3) and test envs."
         ]
       },
-      "tags": ["Angular", "TypeScript", "DDD", "Python", "TTS", "Docker"]
+      "tags": [
+        "Angular",
+        "TypeScript",
+        "DDD",
+        "Python",
+        "TTS",
+        "Docker"
+      ]
     },
     {
-      "role": { "fr": "Développeur JavaScript", "en": "JavaScript Developer" },
+      "role": {
+        "fr": "Développeur JavaScript",
+        "en": "JavaScript Developer"
+      },
       "company": "Amiltone",
-      "period": { "fr": "Mai 2022 — Mai 2023", "en": "May 2022 — May 2023" },
+      "period": {
+        "fr": "Mai 2022 — Mai 2023",
+        "en": "May 2022 — May 2023"
+      },
       "bullets": {
         "fr": [
           "Développement fullstack (Vue.js 3, TypeScript, Node.js, SASS).",
@@ -79,12 +296,23 @@
           "ElasticSearch integration & maintenance; architecture, code reviews and refactoring."
         ]
       },
-      "tags": ["Vue.js 3", "TypeScript", "Node.js", "ElasticSearch"]
+      "tags": [
+        "Vue.js 3",
+        "TypeScript",
+        "Node.js",
+        "ElasticSearch"
+      ]
     },
     {
-      "role": { "fr": "Développeur Web Junior", "en": "Junior Web Developer" },
+      "role": {
+        "fr": "Développeur Web Junior",
+        "en": "Junior Web Developer"
+      },
       "company": "TEHTRIS",
-      "period": { "fr": "Avr. 2020 — Mars 2022", "en": "Apr. 2020 — Mar. 2022" },
+      "period": {
+        "fr": "Avr. 2020 — Mars 2022",
+        "en": "Apr. 2020 — Mar. 2022"
+      },
       "bullets": {
         "fr": [
           "Nouvelles fonctionnalités Vue.js 2 / 3 + Vuetify (TypeScript, SASS).",
@@ -97,12 +325,23 @@
           "Agile sprints within a team that grew from 2 to 10 people."
         ]
       },
-      "tags": ["Vue.js", "Vuetify", "TypeScript", "Cybersecurity"]
+      "tags": [
+        "Vue.js",
+        "Vuetify",
+        "TypeScript",
+        "Cybersecurity"
+      ]
     },
     {
-      "role": { "fr": "Développeur Freelance", "en": "Freelance Developer" },
+      "role": {
+        "fr": "Développeur Freelance",
+        "en": "Freelance Developer"
+      },
       "company": "Tony's Tech",
-      "period": { "fr": "Mars 2020 — Oct. 2023", "en": "Mar. 2020 — Oct. 2023" },
+      "period": {
+        "fr": "Mars 2020 — Oct. 2023",
+        "en": "Mar. 2020 — Oct. 2023"
+      },
       "bullets": {
         "fr": [
           "7 sites vitrines et une plateforme e-commerce sous WordPress (Elementor, WooCommerce, JS/PHP).",
@@ -115,12 +354,24 @@
           "Full project cycle: UI, dev, SEO, hosting, production monitoring."
         ]
       },
-      "tags": ["WordPress", "Elementor", "WooCommerce", "PHP", "SEO"]
+      "tags": [
+        "WordPress",
+        "Elementor",
+        "WooCommerce",
+        "PHP",
+        "SEO"
+      ]
     },
     {
-      "role": { "fr": "Développeur Web — Alternance", "en": "Web Developer — Apprenticeship" },
+      "role": {
+        "fr": "Développeur Web — Alternance",
+        "en": "Web Developer — Apprenticeship"
+      },
       "company": "Solvarea",
-      "period": { "fr": "Sept. 2018 — Sept. 2019", "en": "Sep. 2018 — Sep. 2019" },
+      "period": {
+        "fr": "Sept. 2018 — Sept. 2019",
+        "en": "Sep. 2018 — Sep. 2019"
+      },
       "bullets": {
         "fr": [
           "Maintenance de l'intranet et développement du site externe (Symfony).",
@@ -131,297 +382,676 @@
           "Automated data-collection systems (Vue.js) and CV application systems (Google Apps Script)."
         ]
       },
-      "tags": ["Symfony", "Vue.js", "Google Apps Script"]
+      "tags": [
+        "Symfony",
+        "Vue.js",
+        "Google Apps Script"
+      ]
     }
   ],
   "projectFilters": [
-    { "id": "all", "label": { "fr": "Tous", "en": "All" } },
-    { "id": "live", "label": { "fr": "● En ligne", "en": "● Live" } },
-    { "id": "featured", "label": { "fr": "Phares", "en": "Flagship" } },
-    { "id": "web3", "label": { "fr": "Web3 & DeFi", "en": "Web3 & DeFi" } },
-    { "id": "ai", "label": { "fr": "Agents IA & LLM", "en": "AI Agents & LLM" } },
-    { "id": "vision", "label": { "fr": "Computer Vision", "en": "Computer Vision" } },
-    { "id": "saas", "label": { "fr": "SaaS & Produits", "en": "SaaS & Products" } }
+    {
+      "id": "all",
+      "label": {
+        "fr": "Tous",
+        "en": "All"
+      }
+    },
+    {
+      "id": "live",
+      "label": {
+        "fr": "● En ligne",
+        "en": "● Live"
+      }
+    },
+    {
+      "id": "featured",
+      "label": {
+        "fr": "Phares",
+        "en": "Flagship"
+      }
+    },
+    {
+      "id": "web3",
+      "label": {
+        "fr": "Web3 & DeFi",
+        "en": "Web3 & DeFi"
+      }
+    },
+    {
+      "id": "ai",
+      "label": {
+        "fr": "Agents IA & LLM",
+        "en": "AI Agents & LLM"
+      }
+    },
+    {
+      "id": "vision",
+      "label": {
+        "fr": "Computer Vision",
+        "en": "Computer Vision"
+      }
+    },
+    {
+      "id": "saas",
+      "label": {
+        "fr": "SaaS & Produits",
+        "en": "SaaS & Products"
+      }
+    },
+    {
+      "id": "client",
+      "label": {
+        "fr": "Missions clients",
+        "en": "Client work"
+      }
+    }
   ],
   "projects": [
     {
       "name": "DAO Universalis",
       "featured": true,
       "category": "web3",
-      "tagline": { "fr": "dApp de gouvernance Web3", "en": "Web3 governance dApp" },
+      "tagline": {
+        "fr": "dApp de gouvernance Web3",
+        "en": "Web3 governance dApp"
+      },
       "description": {
         "fr": "Stack d'une DAO décentralisée sur blockchain Minima : backend NestJS hexagonal, dApps user & admin, smart contracts, intégration DeFi, tokenomics (tokens MERCI), gouvernance sociocratique. Orchestrée via un dépôt parapluie multi-submodules.",
         "en": "Full stack of a decentralized DAO on the Minima blockchain: hexagonal NestJS backend, user & admin dApps, smart contracts, DeFi integration, tokenomics (MERCI tokens), sociocratic governance. Orchestrated through an umbrella multi-submodule repo."
       },
-      "tags": ["Minima", "NestJS", "Smart contracts", "DeFi", "Tokenomics", "MongoDB"],
+      "tags": [
+        "Minima",
+        "NestJS",
+        "Smart contracts",
+        "DeFi",
+        "Tokenomics",
+        "MongoDB"
+      ],
       "links": []
     },
     {
       "name": "Deep Fake Detector",
       "featured": true,
       "category": "vision",
-      "tagline": { "fr": "Computer Vision — CNN", "en": "Computer Vision — CNN" },
+      "tagline": {
+        "fr": "Computer Vision — CNN",
+        "en": "Computer Vision — CNN"
+      },
       "description": {
         "fr": "Modèle CNN de détection de portraits deepfake : pipeline d'inférence, prétraitement, évaluation et application déployée.",
         "en": "CNN model for detecting deepfake portraits: inference pipeline, preprocessing, evaluation and a deployed application."
       },
-      "tags": ["TensorFlow", "CNN", "Computer Vision", "Python"],
-      "links": [{ "label": "Code", "url": "https://github.com/astowny/deepfake-detector" }]
+      "tags": [
+        "TensorFlow",
+        "CNN",
+        "Computer Vision",
+        "Python"
+      ],
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/astowny/deepfake-detector"
+        }
+      ]
     },
     {
       "name": "AI Governance — M2 Research",
       "featured": true,
       "category": "ai",
-      "tagline": { "fr": "Management & gouvernance de l'IA", "en": "AI management & governance" },
+      "tagline": {
+        "fr": "Management & gouvernance de l'IA",
+        "en": "AI management & governance"
+      },
       "description": {
         "fr": "Mémoire de recherche sur les cadres de conformité et d'éthique de l'IA : EU AI Act, NIST AI RMF, ISO/IEC 42001. Implémentation associée (notebook ai-risk-management-framework).",
         "en": "Research thesis on AI compliance and ethics frameworks: EU AI Act, NIST AI RMF, ISO/IEC 42001. With an accompanying implementation (ai-risk-management-framework notebook)."
       },
-      "tags": ["EU AI Act", "NIST AI RMF", "ISO/IEC 42001", "Research"],
+      "tags": [
+        "EU AI Act",
+        "NIST AI RMF",
+        "ISO/IEC 42001",
+        "Research"
+      ],
       "links": []
     },
     {
       "name": "EVM Event Indexer",
       "category": "web3",
-      "tagline": { "fr": "Indexeur multi-chaînes", "en": "Multi-chain indexer" },
+      "tagline": {
+        "fr": "Indexeur multi-chaînes",
+        "en": "Multi-chain indexer"
+      },
       "description": {
         "fr": "Indexeur d'événements EVM construit from-scratch (BSC, Ethereum, Polygon, Arbitrum, Base, Avalanche), stockage Postgres + TimescaleDB, exposition via une API Hono monétisée.",
         "en": "EVM event indexer built from scratch (BSC, Ethereum, Polygon, Arbitrum, Base, Avalanche), Postgres + TimescaleDB storage, exposed through a monetized Hono API."
       },
-      "tags": ["TypeScript", "Hono", "Postgres", "TimescaleDB", "EVM"],
+      "tags": [
+        "TypeScript",
+        "Hono",
+        "Postgres",
+        "TimescaleDB",
+        "EVM"
+      ],
       "links": []
     },
     {
       "name": "SwapKit Aggregator API",
       "category": "web3",
-      "tagline": { "fr": "DEX cross-chain", "en": "Cross-chain DEX" },
+      "tagline": {
+        "fr": "DEX cross-chain",
+        "en": "Cross-chain DEX"
+      },
       "description": {
         "fr": "API d'agrégation DEX cross-chain : un seul quote & execute, swap natif BTC ↔ ETH via THORChain & MayaChain.",
         "en": "Cross-chain DEX aggregation API: a single quote & execute, native BTC ↔ ETH swap via THORChain & MayaChain."
       },
-      "tags": ["TypeScript", "THORChain", "MayaChain"],
+      "tags": [
+        "TypeScript",
+        "THORChain",
+        "MayaChain"
+      ],
       "links": []
     },
     {
       "name": "Bank Transfers Suite",
       "category": "web3",
-      "tagline": { "fr": "Flux bancaires & back-office", "en": "Bank flows & back-office" },
+      "tagline": {
+        "fr": "Flux bancaires & back-office",
+        "en": "Bank flows & back-office"
+      },
       "description": {
         "fr": "Stack complète de virements bancaires : backend PHP, front admin TypeScript, back-office Appsmith, intégration paiement VADS / PayZen.",
         "en": "Full bank-transfer stack: PHP backend, TypeScript admin front, Appsmith back-office, VADS / PayZen payment integration."
       },
-      "tags": ["PHP", "TypeScript", "Appsmith", "VADS / PayZen"],
+      "tags": [
+        "PHP",
+        "TypeScript",
+        "Appsmith",
+        "VADS / PayZen"
+      ],
       "links": []
     },
     {
       "name": "Strix",
       "category": "ai",
-      "tagline": { "fr": "Agents IA pour pentest — Open source", "en": "AI agents for pentesting — Open source" },
+      "tagline": {
+        "fr": "Agents IA pour pentest — Open source",
+        "en": "AI agents for pentesting — Open source"
+      },
       "description": {
         "fr": "Agents IA open-source orientés tests d'intrusion / sécurité offensive. Architecture multi-agents Python.",
         "en": "Open-source AI agents for penetration testing / offensive security. Python multi-agent architecture."
       },
-      "tags": ["Python", "Agents", "Security"],
+      "tags": [
+        "Python",
+        "Agents",
+        "Security"
+      ],
       "links": []
     },
     {
       "name": "OpenClaw",
       "category": "ai",
-      "tagline": { "fr": "Assistant IA cross-OS", "en": "Cross-OS AI assistant" },
+      "tagline": {
+        "fr": "Assistant IA cross-OS",
+        "en": "Cross-OS AI assistant"
+      },
       "description": {
         "fr": "Assistant IA personnel portable fonctionnant sur Windows, macOS et Linux.",
         "en": "Portable personal AI assistant running on Windows, macOS and Linux."
       },
-      "tags": ["TypeScript", "LLM", "Cross-platform"],
+      "tags": [
+        "TypeScript",
+        "LLM",
+        "Cross-platform"
+      ],
       "links": []
     },
     {
       "name": "Google ADK Box Agent",
       "category": "ai",
-      "tagline": { "fr": "Google Agent SDK", "en": "Google Agent SDK" },
+      "tagline": {
+        "fr": "Google Agent SDK",
+        "en": "Google Agent SDK"
+      },
       "description": {
         "fr": "Exemple d'agent Box construit avec le Google Agent Development Kit : intégration d'outils & orchestration.",
         "en": "Box agent example built with the Google Agent Development Kit: tool integration & orchestration."
       },
-      "tags": ["Python", "Google ADK", "Tool use"],
+      "tags": [
+        "Python",
+        "Google ADK",
+        "Tool use"
+      ],
       "links": []
     },
     {
       "name": "CV ATS Optimizer",
       "category": "ai",
-      "tagline": { "fr": "Optimisation CV face aux ATS", "en": "ATS-aware résumé optimizer" },
+      "tagline": {
+        "fr": "Optimisation CV face aux ATS",
+        "en": "ATS-aware résumé optimizer"
+      },
       "description": {
         "fr": "Outil IA pour optimiser les CV face aux ATS (Applicant Tracking Systems).",
         "en": "AI tool to optimize résumés against ATS (Applicant Tracking Systems)."
       },
-      "tags": ["JavaScript", "AI", "Tooling"],
+      "tags": [
+        "JavaScript",
+        "AI",
+        "Tooling"
+      ],
       "links": [
-        { "label": "Live", "url": "https://cv-ats-optimizer.vercel.app" },
-        { "label": "Code", "url": "https://github.com/astowny/cv-ats-optimizer" }
+        {
+          "label": "Live",
+          "url": "https://cv-ats-optimizer.vercel.app"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/astowny/cv-ats-optimizer"
+        }
       ]
     },
     {
       "name": "SmartQuote GenAI",
       "category": "ai",
-      "tagline": { "fr": "Générateur de devis (Gemini)", "en": "Quote generator (Gemini)" },
+      "tagline": {
+        "fr": "Générateur de devis (Gemini)",
+        "en": "Quote generator (Gemini)"
+      },
       "description": {
         "fr": "Générateur de devis intelligent avec sélection de templates et assistance IA à la rédaction.",
         "en": "Smart quote generator with template selection and AI-assisted writing."
       },
-      "tags": ["Gemini", "Productivity", "Applet"],
+      "tags": [
+        "Gemini",
+        "Productivity",
+        "Applet"
+      ],
       "links": [
-        { "label": "AI Studio", "url": "https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221M6T42oeW_FXhr7rSq5ZYykoX-Lt4a_W3%22%5D,%22action%22:%22open%22,%22userId%22:%22101201243640611957290%22,%22resourceKeys%22:%7B%7D%7D" },
-        { "label": "Code", "url": "https://github.com/astowny/devis-generator-from-gemini" }
+        {
+          "label": "AI Studio",
+          "url": "https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221M6T42oeW_FXhr7rSq5ZYykoX-Lt4a_W3%22%5D,%22action%22:%22open%22,%22userId%22:%22101201243640611957290%22,%22resourceKeys%22:%7B%7D%7D"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/astowny/devis-generator-from-gemini"
+        }
       ]
     },
     {
       "name": "Product Studio AI",
       "category": "ai",
-      "tagline": { "fr": "Édition photo produit (Gemini)", "en": "Product photo editing (Gemini)" },
+      "tagline": {
+        "fr": "Édition photo produit (Gemini)",
+        "en": "Product photo editing (Gemini)"
+      },
       "description": {
         "fr": "Édition photo professionnelle et nettoyage de photos produit, propulsé par Gemini 2.5 Flash Image.",
         "en": "Professional photo editing and product photo cleanup, powered by Gemini 2.5 Flash Image."
       },
-      "tags": ["Gemini", "Image", "Applet"],
+      "tags": [
+        "Gemini",
+        "Image",
+        "Applet"
+      ],
       "links": [
-        { "label": "AI Studio", "url": "https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%2212AyZ3MxvglvC2CXzUFNVzzq5uAq5yjhI%22%5D,%22action%22:%22open%22,%22userId%22:%22101201243640611957290%22,%22resourceKeys%22:%7B%7D%7D" }
+        {
+          "label": "AI Studio",
+          "url": "https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%2212AyZ3MxvglvC2CXzUFNVzzq5uAq5yjhI%22%5D,%22action%22:%22open%22,%22userId%22:%22101201243640611957290%22,%22resourceKeys%22:%7B%7D%7D"
+        }
       ]
     },
     {
       "name": "SocialForge",
       "category": "ai",
-      "tagline": { "fr": "Contenu social cross-platform", "en": "Cross-platform social content" },
+      "tagline": {
+        "fr": "Contenu social cross-platform",
+        "en": "Cross-platform social content"
+      },
       "description": {
         "fr": "Générateur de contenu cross-platform : drafts de posts + images dédiées pour LinkedIn, X et Instagram.",
         "en": "Cross-platform content generator: post drafts + dedicated images for LinkedIn, X and Instagram."
       },
-      "tags": ["Gemini", "Social", "Applet"],
+      "tags": [
+        "Gemini",
+        "Social",
+        "Applet"
+      ],
       "links": [
-        { "label": "AI Studio", "url": "https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%2210A-n1EwyfU_0X8hDwLWDYrOM0DgDsRlm%22%5D,%22action%22:%22open%22,%22userId%22:%22101201243640611957290%22,%22resourceKeys%22:%7B%7D%7D" }
+        {
+          "label": "AI Studio",
+          "url": "https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%2210A-n1EwyfU_0X8hDwLWDYrOM0DgDsRlm%22%5D,%22action%22:%22open%22,%22userId%22:%22101201243640611957290%22,%22resourceKeys%22:%7B%7D%7D"
+        }
       ]
     },
     {
       "name": "SVG Generator",
       "category": "ai",
-      "tagline": { "fr": "Texte → SVG vectoriel", "en": "Text → vector SVG" },
+      "tagline": {
+        "fr": "Texte → SVG vectoriel",
+        "en": "Text → vector SVG"
+      },
       "description": {
         "fr": "Décris un objet, une icône ou une scène — l'app le rend en SVG vectoriel.",
         "en": "Describe an object, icon or scene — the app renders it as vector SVG."
       },
-      "tags": ["Gemini", "Vector", "Applet"],
+      "tags": [
+        "Gemini",
+        "Vector",
+        "Applet"
+      ],
       "links": [
-        { "label": "AI Studio", "url": "https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221AO2uR6OXFcfxpbY50UNzUxm7BpPN8ynz%22%5D,%22action%22:%22open%22,%22userId%22:%22101201243640611957290%22,%22resourceKeys%22:%7B%7D%7D" },
-        { "label": "Code", "url": "https://github.com/astowny/svg-generator" }
+        {
+          "label": "AI Studio",
+          "url": "https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221AO2uR6OXFcfxpbY50UNzUxm7BpPN8ynz%22%5D,%22action%22:%22open%22,%22userId%22:%22101201243640611957290%22,%22resourceKeys%22:%7B%7D%7D"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/astowny/svg-generator"
+        }
       ]
     },
     {
       "name": "SplitBill AI",
       "category": "ai",
-      "tagline": { "fr": "Répartition d'additions", "en": "Bill splitting" },
+      "tagline": {
+        "fr": "Répartition d'additions",
+        "en": "Bill splitting"
+      },
       "description": {
         "fr": "App d'IA pour répartir automatiquement les additions entre amis.",
         "en": "AI app to automatically split bills between friends."
       },
-      "tags": ["AI", "Utility"],
-      "links": [{ "label": "Code", "url": "https://github.com/astowny/splitbill-ai" }]
+      "tags": [
+        "AI",
+        "Utility"
+      ],
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/astowny/splitbill-ai"
+        }
+      ]
     },
     {
       "name": "Recruitment Sandbox",
       "category": "ai",
-      "tagline": { "fr": "IA générative pour le recrutement", "en": "Generative AI for hiring" },
+      "tagline": {
+        "fr": "IA générative pour le recrutement",
+        "en": "Generative AI for hiring"
+      },
       "description": {
         "fr": "Outil génératif d'IA pour le recrutement et le tri de candidatures.",
         "en": "Generative AI tool for recruitment and candidate screening."
       },
-      "tags": ["TypeScript", "AI", "HR"],
-      "links": [{ "label": "Code", "url": "https://github.com/astowny/recruitment-sandbox" }]
+      "tags": [
+        "TypeScript",
+        "AI",
+        "HR"
+      ],
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/astowny/recruitment-sandbox"
+        }
+      ]
     },
     {
       "name": "Monteur IA",
       "category": "ai",
-      "tagline": { "fr": "Montage vidéo assisté par IA", "en": "AI-assisted video editing" },
+      "tagline": {
+        "fr": "Montage vidéo assisté par IA",
+        "en": "AI-assisted video editing"
+      },
       "description": {
         "fr": "Outil de montage vidéo assisté par IA.",
         "en": "AI-assisted video editing tool."
       },
-      "tags": ["Python", "AI", "Video"],
-      "links": [{ "label": "Code", "url": "https://github.com/astowny/monteur-ia" }]
+      "tags": [
+        "Python",
+        "AI",
+        "Video"
+      ],
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/astowny/monteur-ia"
+        }
+      ]
     },
     {
       "name": "Skilance",
       "featured": true,
       "category": "saas",
-      "tagline": { "fr": "Marketplace freelance — 0% commission", "en": "Freelance marketplace — 0% fee" },
+      "tagline": {
+        "fr": "Marketplace freelance — 0% commission",
+        "en": "Freelance marketplace — 0% fee"
+      },
       "description": {
         "fr": "Marketplace freelance à 0 % de commission, sur un modèle d'abonnement plat.",
         "en": "Freelance marketplace with 0% commission, on a flat subscription model."
       },
-      "tags": ["JavaScript", "Marketplace", "SaaS"],
-      "links": [{ "label": "Live", "url": "https://skilance.devanchor.company" }]
+      "tags": [
+        "JavaScript",
+        "Marketplace",
+        "SaaS"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://skilance.devanchor.company"
+        }
+      ]
     },
     {
       "name": "Portfolio Builder",
       "category": "saas",
-      "tagline": { "fr": "Builder Next.js 15", "en": "Next.js 15 builder" },
+      "tagline": {
+        "fr": "Builder Next.js 15",
+        "en": "Next.js 15 builder"
+      },
       "description": {
         "fr": "Builder de portfolios niche-curated : Next.js 15 + Postgres + Vercel, templates Default & Minimal, angle ENS / Web3.",
         "en": "Niche-curated portfolio builder: Next.js 15 + Postgres + Vercel, Default & Minimal templates, ENS / Web3 angle."
       },
-      "tags": ["Next.js 15", "Postgres", "Vercel", "Web3 / ENS"],
+      "tags": [
+        "Next.js 15",
+        "Postgres",
+        "Vercel",
+        "Web3 / ENS"
+      ],
       "links": []
     },
     {
       "name": "InfoGenius",
       "category": "saas",
-      "tagline": { "fr": "Plateforme contenu IA", "en": "AI content platform" },
+      "tagline": {
+        "fr": "Plateforme contenu IA",
+        "en": "AI content platform"
+      },
       "description": {
         "fr": "Plateforme d'information / contenu propulsée par IA.",
         "en": "AI-powered information / content platform."
       },
-      "tags": ["TypeScript", "AI", "SaaS"],
-      "links": [{ "label": "Code", "url": "https://github.com/astowny/infogenius" }]
+      "tags": [
+        "TypeScript",
+        "AI",
+        "SaaS"
+      ],
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/astowny/infogenius"
+        }
+      ]
     },
     {
       "name": "Sites WordPress & E-commerce",
       "category": "saas",
-      "tagline": { "fr": "Freelance — WordPress / WooCommerce", "en": "Freelance — WordPress / WooCommerce" },
+      "tagline": {
+        "fr": "Freelance — WordPress / WooCommerce",
+        "en": "Freelance — WordPress / WooCommerce"
+      },
       "description": {
         "fr": "7 sites vitrines et une boutique e-commerce livrés en freelance : WordPress + Elementor, intégration WooCommerce (catalogue, paiement, tunnel d'achat), SEO et hébergement.",
         "en": "7 showcase websites and an e-commerce store delivered as a freelancer: WordPress + Elementor, WooCommerce integration (catalog, payment, checkout funnel), SEO and hosting."
       },
-      "tags": ["WordPress", "Elementor", "WooCommerce", "PHP", "SEO"],
+      "tags": [
+        "WordPress",
+        "Elementor",
+        "WooCommerce",
+        "PHP",
+        "SEO"
+      ],
       "links": []
     },
     {
       "name": "SaaS Useful Tools",
       "category": "saas",
-      "tagline": { "fr": "Boîte à outils SaaS", "en": "SaaS toolbox" },
+      "tagline": {
+        "fr": "Boîte à outils SaaS",
+        "en": "SaaS toolbox"
+      },
       "description": {
         "fr": "Boîte à outils SaaS — utilitaires divers pour devs et créateurs.",
         "en": "SaaS toolbox — assorted utilities for developers and creators."
       },
-      "tags": ["JavaScript", "SaaS", "Tools"],
+      "tags": [
+        "JavaScript",
+        "SaaS",
+        "Tools"
+      ],
       "links": [
-        { "label": "Live", "url": "https://saas-useful-tools.vercel.app" },
-        { "label": "Code", "url": "https://github.com/astowny/saas-useful-tools" }
+        {
+          "label": "Live",
+          "url": "https://saas-useful-tools.vercel.app"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/astowny/saas-useful-tools"
+        }
+      ]
+    },
+    {
+      "name": "Prospeneo — Facilogi",
+      "featured": false,
+      "category": "client",
+      "tagline": {
+        "fr": "CRM immobilier SaaS + app mobile",
+        "en": "Real-estate SaaS CRM + mobile app"
+      },
+      "description": {
+        "fr": "Contributions frontend au CRM immobilier de Facilogi : plateforme SaaS de gestion de transactions, prospection et diffusion d'annonces, accompagnée d'une application mobile hybride (wrappers natifs Android/iOS). Intervention Vue 3 / TypeScript sur des fonctionnalités ciblées, dont l'édition d'adresse e-mail, dans un cadre de sous-traitance orchestré par Econumerica.",
+        "en": "Frontend contributions to Facilogi's real-estate CRM: a SaaS platform for transaction management, prospecting and listing syndication, paired with a hybrid mobile app (native Android/iOS wrappers). Vue 3 / TypeScript work on targeted features, including email address editing, as part of an Econumerica-led subcontracting setup."
+      },
+      "tags": [
+        "Vue 3",
+        "TypeScript",
+        "Sass",
+        "Mobile hybride"
+      ],
+      "links": [
+        {
+          "label": "Site",
+          "url": "https://www.prospeneo.com/"
+        },
+        {
+          "label": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.facilogi.prospeneo&hl=fr"
+        }
+      ]
+    },
+    {
+      "name": "Holitime",
+      "featured": false,
+      "category": "client",
+      "tagline": {
+        "fr": "Prise de rendez-vous pour praticiens",
+        "en": "Appointment booking for practitioners"
+      },
+      "description": {
+        "fr": "Contributions frontend à Holitime, plateforme de prise de rendez-vous en ligne pour praticiens du bien-être et des médecines complémentaires. Corrections de bugs et adaptations responsive (Vue / TypeScript / SCSS) sur les parcours de réservation, la page profil, la gestion des adresses de cabinet et les disponibilités des praticiens.",
+        "en": "Frontend contributions to Holitime, an online appointment-booking platform for wellness and complementary-medicine practitioners. Bug fixes and responsive work (Vue / TypeScript / SCSS) across the booking flow, profile page, practice address management and practitioner availability."
+      },
+      "tags": [
+        "Vue",
+        "TypeScript",
+        "SCSS",
+        "Responsive"
+      ],
+      "links": [
+        {
+          "label": "Site",
+          "url": "https://holitime.org/"
+        }
+      ]
+    },
+    {
+      "name": "Natixar",
+      "featured": false,
+      "category": "client",
+      "tagline": {
+        "fr": "Comptabilité carbone industrielle",
+        "en": "Industrial carbon accounting"
+      },
+      "description": {
+        "fr": "Développeur frontend au sein de l'équipe du dashboard Natixar, plateforme SaaS de comptabilité carbone pour l'industrie (émissions Scopes 1, 2 & 3). Stack React 18 / TypeScript / Vite avec Material UI et ApexCharts : filtres d'émissions, tableau des Scopes, sections de visualisation et adaptation mobile. 39 commits et 4 pull requests fusionnées sur un dépôt à 12 contributeurs.",
+        "en": "Frontend developer within the Natixar dashboard team, a SaaS carbon-accounting platform for industry (Scope 1, 2 & 3 emissions). React 18 / TypeScript / Vite stack with Material UI and ApexCharts: emission filters, Scope table, chart sections and mobile adaptation. 39 commits and 4 merged pull requests on a 12-contributor repository."
+      },
+      "tags": [
+        "React 18",
+        "TypeScript",
+        "Vite",
+        "Material UI",
+        "ApexCharts"
+      ],
+      "links": [
+        {
+          "label": "Site",
+          "url": "https://www.natixar.com/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Natixar/natixar-frontend"
+        }
       ]
     }
   ],
   "education": [
     {
-      "title": { "fr": "Master Chef de projet IA & Big Data", "en": "MSc — AI & Big Data Project Manager" },
+      "title": {
+        "fr": "Master Chef de projet IA & Big Data",
+        "en": "MSc — AI & Big Data Project Manager"
+      },
       "school": "IA School",
-      "detail": { "fr": "ML · Deep Learning · NLP · Computer Vision · Gouvernance IA", "en": "ML · Deep Learning · NLP · Computer Vision · AI Governance" }
+      "detail": {
+        "fr": "ML · Deep Learning · NLP · Computer Vision · Gouvernance IA",
+        "en": "ML · Deep Learning · NLP · Computer Vision · AI Governance"
+      }
     },
     {
-      "title": { "fr": "Diplôme professionnel DAWIN", "en": "DAWIN Professional Diploma" },
+      "title": {
+        "fr": "Diplôme professionnel DAWIN",
+        "en": "DAWIN Professional Diploma"
+      },
       "school": "IUT Bordeaux",
-      "detail": { "fr": "Développement web, mobile & fullstack", "en": "Web, mobile & fullstack development" }
+      "detail": {
+        "fr": "Développement web, mobile & fullstack",
+        "en": "Web, mobile & fullstack development"
+      }
     },
     {
-      "title": { "fr": "DUT Informatique", "en": "DUT Computer Science" },
+      "title": {
+        "fr": "DUT Informatique",
+        "en": "DUT Computer Science"
+      },
       "school": "IUT Bordeaux",
-      "detail": { "fr": "Algorithmique · C/C++ · SQL · génie logiciel", "en": "Algorithms · C/C++ · SQL · software engineering" }
+      "detail": {
+        "fr": "Algorithmique · C/C++ · SQL · génie logiciel",
+        "en": "Algorithms · C/C++ · SQL · software engineering"
+      }
     }
   ],
   "teaching": {
@@ -437,12 +1067,54 @@
     ]
   },
   "languages": [
-    { "name": { "fr": "Français", "en": "French" }, "level": { "fr": "Natif", "en": "Native" }, "value": 100 },
-    { "name": { "fr": "Anglais", "en": "English" }, "level": { "fr": "Courant (technique & pro)", "en": "Fluent (technical & professional)" }, "value": 85 },
-    { "name": { "fr": "Vietnamien", "en": "Vietnamese" }, "level": { "fr": "Notions", "en": "Basics" }, "value": 30 }
+    {
+      "name": {
+        "fr": "Français",
+        "en": "French"
+      },
+      "level": {
+        "fr": "Natif",
+        "en": "Native"
+      },
+      "value": 100
+    },
+    {
+      "name": {
+        "fr": "Anglais",
+        "en": "English"
+      },
+      "level": {
+        "fr": "Courant (technique & pro)",
+        "en": "Fluent (technical & professional)"
+      },
+      "value": 85
+    },
+    {
+      "name": {
+        "fr": "Vietnamien",
+        "en": "Vietnamese"
+      },
+      "level": {
+        "fr": "Notions",
+        "en": "Basics"
+      },
+      "value": 30
+    }
   ],
   "interests": {
-    "fr": ["IA & R&D", "Programmation", "Guitare", "Enseignement", "Résolution de problèmes"],
-    "en": ["AI & R&D", "Programming", "Guitar", "Teaching", "Problem solving"]
+    "fr": [
+      "IA & R&D",
+      "Programmation",
+      "Guitare",
+      "Enseignement",
+      "Résolution de problèmes"
+    ],
+    "en": [
+      "AI & R&D",
+      "Programming",
+      "Guitar",
+      "Teaching",
+      "Problem solving"
+    ]
   }
 }

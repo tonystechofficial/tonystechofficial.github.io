@@ -589,8 +589,8 @@
         "en": "AI management & governance"
       },
       "description": {
-        "fr": "Mémoire de recherche sur les cadres de conformité et d'éthique de l'IA : EU AI Act, NIST AI RMF, ISO/IEC 42001. Implémentation associée (notebook ai-risk-management-framework).",
-        "en": "Research thesis on AI compliance and ethics frameworks: EU AI Act, NIST AI RMF, ISO/IEC 42001. With an accompanying implementation (ai-risk-management-framework notebook)."
+        "fr": "Mémoire de recherche sur les cadres de conformité et d'éthique de l'IA : EU AI Act, NIST AI RMF, ISO/IEC 42001. Notebook d'application associé, sur données de recensement.",
+        "en": "Research thesis on AI compliance and ethics frameworks: EU AI Act, NIST AI RMF, ISO/IEC 42001. With a companion application notebook, on census data."
       },
       "tags": [
         "EU AI Act",
@@ -598,7 +598,12 @@
         "ISO/IEC 42001",
         "Research"
       ],
-      "links": []
+      "links": [
+        {
+          "label": "Notebook",
+          "url": "https://github.com/astowny/ai-risk-management-framework-application"
+        }
+      ]
     },
     {
       "name": "EVM Event Indexer",
@@ -654,60 +659,6 @@
         "TypeScript",
         "Appsmith",
         "VADS / PayZen"
-      ],
-      "links": []
-    },
-    {
-      "name": "Strix",
-      "category": "ai",
-      "tagline": {
-        "fr": "Agents IA pour pentest — Open source",
-        "en": "AI agents for pentesting — Open source"
-      },
-      "description": {
-        "fr": "Agents IA open-source orientés tests d'intrusion / sécurité offensive. Architecture multi-agents Python.",
-        "en": "Open-source AI agents for penetration testing / offensive security. Python multi-agent architecture."
-      },
-      "tags": [
-        "Python",
-        "Agents",
-        "Security"
-      ],
-      "links": []
-    },
-    {
-      "name": "OpenClaw",
-      "category": "ai",
-      "tagline": {
-        "fr": "Assistant IA cross-OS",
-        "en": "Cross-OS AI assistant"
-      },
-      "description": {
-        "fr": "Assistant IA personnel portable fonctionnant sur Windows, macOS et Linux.",
-        "en": "Portable personal AI assistant running on Windows, macOS and Linux."
-      },
-      "tags": [
-        "TypeScript",
-        "LLM",
-        "Cross-platform"
-      ],
-      "links": []
-    },
-    {
-      "name": "Google ADK Box Agent",
-      "category": "ai",
-      "tagline": {
-        "fr": "Google Agent SDK",
-        "en": "Google Agent SDK"
-      },
-      "description": {
-        "fr": "Exemple d'agent Box construit avec le Google Agent Development Kit : intégration d'outils & orchestration.",
-        "en": "Box agent example built with the Google Agent Development Kit: tool integration & orchestration."
-      },
-      "tags": [
-        "Python",
-        "Google ADK",
-        "Tool use"
       ],
       "links": []
     },
@@ -812,55 +763,6 @@
       ]
     },
     {
-      "name": "SVG Generator",
-      "category": "ai",
-      "tagline": {
-        "fr": "Texte → SVG vectoriel",
-        "en": "Text → vector SVG"
-      },
-      "description": {
-        "fr": "Décris un objet, une icône ou une scène — l'app le rend en SVG vectoriel.",
-        "en": "Describe an object, icon or scene — the app renders it as vector SVG."
-      },
-      "tags": [
-        "Gemini",
-        "Vector",
-        "Applet"
-      ],
-      "links": [
-        {
-          "label": "AI Studio",
-          "url": "https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221AO2uR6OXFcfxpbY50UNzUxm7BpPN8ynz%22%5D,%22action%22:%22open%22,%22userId%22:%22101201243640611957290%22,%22resourceKeys%22:%7B%7D%7D"
-        },
-        {
-          "label": "Code",
-          "url": "https://github.com/astowny/svg-generator"
-        }
-      ]
-    },
-    {
-      "name": "SplitBill AI",
-      "category": "ai",
-      "tagline": {
-        "fr": "Répartition d'additions",
-        "en": "Bill splitting"
-      },
-      "description": {
-        "fr": "App d'IA pour répartir automatiquement les additions entre amis.",
-        "en": "AI app to automatically split bills between friends."
-      },
-      "tags": [
-        "AI",
-        "Utility"
-      ],
-      "links": [
-        {
-          "label": "Code",
-          "url": "https://github.com/astowny/splitbill-ai"
-        }
-      ]
-    },
-    {
       "name": "Recruitment Sandbox",
       "category": "ai",
       "tagline": {
@@ -925,8 +827,8 @@
       ],
       "links": [
         {
-          "label": "Live",
-          "url": "https://skilance.devanchor.company"
+          "label": "Code",
+          "url": "https://github.com/astowny/skilance"
         }
       ]
     },

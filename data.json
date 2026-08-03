@@ -440,6 +440,13 @@
       }
     },
     {
+      "id": "design",
+      "label": {
+        "fr": "Design & documents",
+        "en": "Design & documents"
+      }
+    },
+    {
       "id": "saas",
       "label": {
         "fr": "SaaS & Produits",
@@ -1861,6 +1868,186 @@
           "PostgreSQL",
           "Redis"
         ]
+      }
+    },
+    {
+      "name": "Chaînes de déploiement multi-environnements",
+      "featured": false,
+      "category": "infra",
+      "tagline": {
+        "fr": "Trois environnements, trois mécanismes de livraison",
+        "en": "Three environments, three delivery mechanisms"
+      },
+      "description": {
+        "fr": "Livraison automatisée d'un produit réparti sur plusieurs dépôts vers trois environnements — développement, recette et production — chaque cible imposant son propre mécanisme : déclenchement au push, dépôt de fichier surveillé, ou gestionnaire de processus local.",
+        "en": "Automated delivery of a multi-repository product to three environments — development, staging and production — each target imposing its own mechanism: push-triggered deployment, watched file drop, or a local process manager."
+      },
+      "tags": [
+        "CI au push",
+        "SFTP + watcher",
+        "systemd",
+        "pm2",
+        "Docker",
+        "Bash"
+      ],
+      "links": [],
+      "details": {
+        "role": {
+          "fr": "Conception et exploitation",
+          "en": "Design and operations"
+        },
+        "context": {
+          "fr": "Un produit en quatre dépôts, trois environnements, et des cibles hétérogènes : un backend derrière un proxy inverse, et des applications embarquées qui s'installent sur des nœuds réseau et non sur un serveur web. Une seule chaîne de déploiement ne pouvait pas couvrir les trois.",
+          "en": "A four-repository product, three environments, and heterogeneous targets: a backend behind a reverse proxy, and embedded apps installed onto network nodes rather than a web server. One pipeline could not cover all three."
+        },
+        "metrics": [
+          {
+            "value": "3",
+            "label": {
+              "fr": "environnements servis",
+              "en": "environments served"
+            }
+          },
+          {
+            "value": "4",
+            "label": {
+              "fr": "dépôts livrés",
+              "en": "repositories delivered"
+            }
+          },
+          {
+            "value": "3",
+            "label": {
+              "fr": "mécanismes distincts",
+              "en": "distinct mechanisms"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "Déploiement déclenché au push sur la branche principale pour l'environnement de recette — donc un ordre de livraison imposé : jamais pousser un changement qui exige une étape préalable non faite, migration ou variable d'environnement.",
+            "en": "Push-to-main triggers the staging deployment — which imposes a release order: never push a change that needs an unfinished prerequisite, migration or env var."
+          },
+          {
+            "fr": "Livraison des applications embarquées par dépôt de fichier surveillé : un compte restreint dépose l'archive et un marqueur, un service distant détecte et installe. Aucun accès interactif au serveur cible n'est nécessaire.",
+            "en": "Embedded apps delivered through a watched file drop: a restricted account uploads the archive plus a marker, a remote service detects it and installs. No interactive access to the target server required."
+          },
+          {
+            "fr": "Deux builds séparés par environnement, et non un seul rejoué : l'URL du backend est figée à la compilation, donc livrer le build de recette sur l'environnement de développement le ferait interroger la recette. Noms d'application distincts pour que les deux coexistent sur le même nœud sans s'écraser.",
+            "en": "Two separate builds per environment rather than one replayed: the backend URL is baked at build time, so shipping the staging build to development would make it call staging. Distinct app names so both coexist on one node without overwriting."
+          },
+          {
+            "fr": "Incrément de version automatique au push, ce qui garde le numéro déployé traçable au commit — un même numéro portant deux codes différents est un piège rencontré et corrigé.",
+            "en": "Automatic version bump on push, keeping the deployed number traceable to a commit — one number covering two different codebases is a trap met and fixed."
+          },
+          {
+            "fr": "Vérifications post-déploiement systématiques : version servie par l'API, version réellement installée sur les nœuds, et présence du code attendu dans le binaire compilé — un code de sortie nul ne prouve pas qu'une livraison a abouti.",
+            "en": "Systematic post-deploy checks: version served by the API, version actually installed on nodes, and the expected code present in the compiled bundle — a zero exit code does not prove a release landed."
+          }
+        ],
+        "stack": [
+          "Bash",
+          "systemd",
+          "pm2",
+          "Docker",
+          "SFTP chrooté",
+          "Hooks git"
+        ],
+        "note": {
+          "fr": "Le déclenchement au push sur un environnement où un client teste en continu est un choix assumé, à condition d'une barrière de qualité locale AVANT le commit : le dernier moment utile pour attraper une erreur est là, pas après.",
+          "en": "Push-triggered deployment to an environment where a client tests continuously is a deliberate choice, on one condition: a local quality gate BEFORE the commit — the last useful moment to catch a mistake is there, not after."
+        }
+      }
+    },
+    {
+      "name": "Documents de livraison sous charte graphique",
+      "featured": false,
+      "category": "design",
+      "tagline": {
+        "fr": "Le HTML est la source, le PDF le livrable",
+        "en": "HTML is the source, the PDF the deliverable"
+      },
+      "description": {
+        "fr": "Chaîne de production de documents clients — rapports, points d'étape, comptes rendus d'incident — mis en page sous la charte graphique du client à partir de sources HTML, avec un vérificateur qui détecte les PDF ayant dérivé de leur source.",
+        "en": "Client document pipeline — reports, status updates, incident write-ups — laid out in the client's brand identity from HTML sources, with a checker that detects PDFs which have drifted from their source."
+      },
+      "tags": [
+        "CSS d'impression",
+        "Charte graphique",
+        "Rendu sans interface",
+        "Node ESM",
+        "Typographie"
+      ],
+      "links": [],
+      "details": {
+        "role": {
+          "fr": "Conception de la chaîne et mise en page",
+          "en": "Pipeline design and layout"
+        },
+        "context": {
+          "fr": "Des documents transmis à un client doivent porter sa charte, rester modifiables et ne jamais être périmés par rapport à leur source. Un traitement de texte ne tient aucune de ces trois promesses ; du HTML versionné les tient toutes.",
+          "en": "Documents handed to a client must carry their brand, stay editable, and never fall out of date with their source. A word processor keeps none of those three promises; versioned HTML keeps all three."
+        },
+        "metrics": [
+          {
+            "value": "4",
+            "label": {
+              "fr": "familles de documents",
+              "en": "document families"
+            }
+          },
+          {
+            "value": "15",
+            "label": {
+              "fr": "sources mises en page",
+              "en": "laid-out sources"
+            }
+          },
+          {
+            "value": "5",
+            "label": {
+              "fr": "polices embarquées",
+              "en": "embedded fonts"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "Charte appliquée par une feuille de style dédiée — couleurs, typographie, logo et polices embarquées — partagée par tous les documents : la mise en page ne se refait pas à chaque rapport.",
+            "en": "Brand applied through a dedicated stylesheet — colours, typography, logo and embedded fonts — shared by every document: layout is not redone per report."
+          },
+          {
+            "fr": "Rendu par navigateur sans interface, donc reproductible en ligne de commande et sans intervention manuelle.",
+            "en": "Rendered by a headless browser, so reproducible from the command line with no manual step."
+          },
+          {
+            "fr": "Marge de page à zéro et marge reportée en padding du conteneur : sans cela le navigateur ne peint pas la zone hors du bloc de page et un fond coloré flotte sur des marges blanches.",
+            "en": "Zero page margin with the margin moved into container padding: otherwise the browser leaves the area outside the page box unpainted and a coloured background floats on white margins."
+          },
+          {
+            "fr": "Fonds d'impression forcés, faute de quoi le navigateur les supprime pour économiser l'encre — et les blocs qui forment une unité de lecture ne se coupent jamais entre deux pages.",
+            "en": "Print backgrounds forced, otherwise the browser strips them to save ink — and blocks that form a reading unit never break across pages."
+          },
+          {
+            "fr": "Vérificateur de dérive en lecture seule : la règle « régénérer les deux ensemble » était écrite mais rien ne la contrôlait, donc un client pouvait recevoir un PDF périmé sans que personne ne le sache.",
+            "en": "Read-only drift checker: the rule 'regenerate both together' was written but nothing enforced it, so a client could receive a stale PDF unnoticed."
+          },
+          {
+            "fr": "Et il refuse VOLONTAIREMENT de générer : deux familles de PDF suivent des conventions opposées — dérivés régénérables d'un côté, livrables tenus à la main et versionnés de l'autre. Les confondre détruirait du travail.",
+            "en": "And it deliberately refuses to generate: two PDF families follow opposite conventions — regenerable derivatives on one side, hand-maintained versioned deliverables on the other. Conflating them would destroy work."
+          }
+        ],
+        "stack": [
+          "HTML",
+          "CSS d'impression",
+          "Node ESM",
+          "Navigateur sans interface",
+          "Bash"
+        ],
+        "note": {
+          "fr": "Client non nommé. Le principe est transposable à toute charte : la source reste éditable et versionnée, le PDF n'est qu'une projection.",
+          "en": "Client not named. The approach transfers to any brand: the source stays editable and versioned, the PDF is only a projection."
+        }
       }
     },
     {

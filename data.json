@@ -1011,7 +1011,7 @@
         "en": "Multilingual GPS navigation app"
       },
       "description": {
-        "fr": "Application mobile de navigation développée en React Native : guidage tour par tour via Mapbox Navigation, cartes @rnmapbox, géolocalisation temps réel, instructions énoncées en synthèse vocale, connexion Google et interface stylée avec NativeWind. Le backend Express / MongoDB assure l'authentification JWT, le géocodage, l'envoi d'e-mails et l'hébergement des médias sur Cloudinary. Deux tableaux de bord web complètent le produit, l'un administrateur, l'autre utilisateur. La chaîne de build conteneurisée produit un APK universel et ses variantes par architecture — arm64-v8a, armeabi-v7a, x86 et x86_64.",
+        "fr": "GPS qui vous guide avec une voix humaine enregistrée, dans des langues qu'aucun moteur de synthèse vocale ne couvre correctement. Le produit tient en trois surfaces : une application React Native de navigation tour par tour sur Mapbox, un espace où des locuteurs enregistrent les phrases de guidage dans leur langue depuis un lien nominatif, et un espace d'administration qui distribue ces liens, gère le référentiel de phrases et valide les enregistrements — une fois validés, ils rejoignent automatiquement les voix disponibles et deviennent audibles pendant un itinéraire. La difficulté est là : Mapbox dicte « dans 200 mètres, tournez à droite », phrase qu'on ne peut pas enregistrer dans toutes ses variantes. L'application la découpe, arrondit la distance sur une valeur enregistrée, retrouve chaque fragment dans le référentiel et rejoue l'audio bout à bout, avec repli sur la synthèse vocale quand rien ne correspond. Backend Express / MongoDB, audio sur Cloudinary, cache local pour tenir hors réseau.",
         "en": "React Native navigation app: turn-by-turn guidance through Mapbox Navigation, @rnmapbox maps, real-time geolocation, spoken instructions via text-to-speech, Google sign-in and a NativeWind-styled interface. The Express / MongoDB backend handles JWT authentication, geocoding, transactional email and Cloudinary media hosting. Two web dashboards complete the product, one for administrators and one for users. A containerised build pipeline produces a universal APK plus per-architecture variants — arm64-v8a, armeabi-v7a, x86 and x86_64."
       },
       "tags": [
@@ -1069,28 +1069,48 @@
             "en": "Turn-by-turn guided navigation with destination search, map and a camera following position in real time."
           },
           {
-            "fr": "Guidage vocal multilingue : choix de la langue de l'interface, options de langue, et choix de la voix qui énonce les instructions.",
-            "en": "Multilingual voice guidance: interface language selection, language options, and choice of the voice that speaks the instructions."
+            "fr": "Mobile — guidage en voix humaine : choix de la langue, puis choix de la voix parmi celles enregistrées pour cette langue.",
+            "en": "Mobile — human-voice guidance: pick a language, then pick a voice among those recorded for it."
           },
           {
-            "fr": "Instructions audio servies depuis des enregistrements, avec cache local — le guidage continue quand le réseau décroche.",
-            "en": "Audio instructions served from recordings, with a local cache — guidance keeps working when the network drops."
+            "fr": "Mobile — consignes reconstituées à la volée : l'instruction Mapbox est découpée, la distance arrondie à une valeur enregistrée, chaque fragment retrouvé dans le référentiel, puis les extraits audio sont rejoués bout à bout.",
+            "en": "Mobile — instructions rebuilt on the fly: the Mapbox instruction is split, the distance rounded to a recorded value, each fragment matched in the phrase catalogue, then the audio clips are played back end to end."
           },
           {
-            "fr": "Parcours d'accueil puis compte complet : inscription, connexion, vérification par code à usage unique, mot de passe oublié et réinitialisation.",
-            "en": "Onboarding flow then a full account: sign-up, sign-in, one-time-code verification, forgotten password and reset."
+            "fr": "Mobile — repli automatique sur la synthèse vocale quand aucune formulation enregistrée ne couvre la consigne.",
+            "en": "Mobile — automatic fallback to text-to-speech when no recorded phrasing covers the instruction."
           },
           {
-            "fr": "Connexion Google et sélection de l'indicatif pays pour les numéros de téléphone.",
-            "en": "Google sign-in and country-code selection for phone numbers."
+            "fr": "Mobile — cache audio local : les voix sont téléchargées une fois puis rejouées sans réseau.",
+            "en": "Mobile — local audio cache: voices are downloaded once, then replayed with no network."
           },
           {
-            "fr": "Choix d'une catégorie et création de listes de points, avec envoi de photos.",
-            "en": "Category selection and creation of point lists, with photo upload."
+            "fr": "Mobile — favoris de lieux classés par catégories et historique des recherches récentes.",
+            "en": "Mobile — bookmarked places organised by category, and a recent-search history."
           },
           {
-            "fr": "Tableaux de bord web complémentaires, l'un pour l'administration, l'autre pour l'utilisateur.",
-            "en": "Companion web dashboards, one for administration and one for the user."
+            "fr": "Mobile — compte complet : accueil guidé, inscription, connexion, vérification par code à usage unique, mot de passe oublié, connexion Google et sélection de l'indicatif pays.",
+            "en": "Mobile — full account: onboarding, sign-up, sign-in, one-time-code verification, forgotten password, Google sign-in and country-code selection."
+          },
+          {
+            "fr": "Espace locuteur — accès par un lien d'enregistrement nominatif, puis enregistrement des phrases du référentiel une par une directement dans le navigateur, avec réécoute avant envoi.",
+            "en": "Speaker area — access through a personal recording link, then recording the catalogue phrases one by one straight in the browser, with playback before submitting."
+          },
+          {
+            "fr": "Administration — génération et suivi des liens d'enregistrement, par locuteur et par langue.",
+            "en": "Admin — generating and tracking recording links, per speaker and per language."
+          },
+          {
+            "fr": "Administration — référentiel des phrases de guidage par langue, dont les formulations à variables (distances, noms de rue) et celles propres à Mapbox.",
+            "en": "Admin — guidance-phrase catalogue per language, including variable phrasings (distances, street names) and Mapbox-specific ones."
+          },
+          {
+            "fr": "Administration — validation des enregistrements : une fois validé, l'enregistrement rejoint automatiquement les voix disponibles de sa langue et devient audible dans l'application.",
+            "en": "Admin — recording validation: once approved, a recording automatically joins the available voices for its language and becomes audible in the app."
+          },
+          {
+            "fr": "Administration — activation ou désactivation d'une langue, qui commande sa présence dans l'application mobile.",
+            "en": "Admin — enabling or disabling a language, which controls whether it appears in the mobile app."
           }
         ],
         "highlights": [
@@ -1121,6 +1141,10 @@
           {
             "fr": "Backend Express / MongoDB : authentification JWT, connexion Google, géocodage, e-mails transactionnels et médias sur Cloudinary.",
             "en": "Express / MongoDB backend: JWT authentication, Google sign-in, geocoding, transactional email and Cloudinary media."
+          },
+          {
+            "fr": "Chaîne complète de la voix personnalisée, de bout en bout : lien d'enregistrement nominatif, capture audio dans le navigateur, traitement et dépôt sur Cloudinary, validation par un administrateur, puis mise à disposition automatique de la voix dans l'application — sans intervention manuelle entre la validation et l'écoute en itinéraire.",
+            "en": "The custom-voice chain end to end: personal recording link, in-browser audio capture, processing and upload to Cloudinary, admin validation, then automatic publication of the voice into the app — with no manual step between approval and hearing it on a route."
           },
           {
             "fr": "Deux tableaux de bord web — administrateur et utilisateur — servis en production par Nginx, avec un mode développement à rechargement à chaud.",

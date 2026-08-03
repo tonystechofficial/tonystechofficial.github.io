@@ -1264,12 +1264,40 @@
           {
             "fr": "Profil, réglages, support et page à propos, sous une barre de navigation basse.",
             "en": "Profile, settings, support and about pages, under a bottom navigation bar."
+          },
+          {
+            "fr": "Application bilingue français / anglais.",
+            "en": "Bilingual French / English app."
           }
         ],
         "highlights": [
           {
             "fr": "Application construite en Vue 3 / TypeScript et empaquetée par Capacitor pour Android et iOS. Une piste React Native / Expo avait été montée en parallèle : elle n'a pas dépassé l'échafaudage et a été écartée.",
             "en": "Built in Vue 3 / TypeScript and packaged by Capacitor for Android and iOS. A React Native / Expo track was scaffolded alongside it, never went past the skeleton, and was dropped."
+          },
+          {
+            "fr": "Accès aux données découpé en services par domaine — événements, invités, prestataires, matériel, programme, équipe, stockage — plutôt qu'un client d'API unique appelé depuis les vues.",
+            "en": "Data access split into per-domain services — events, guests, providers, materials, schedule, team, storage — rather than a single API client called straight from the views."
+          },
+          {
+            "fr": "Schéma Supabase écrit et versionné en SQL : création des tables, politiques RLS, table des membres d'équipe, champs de profil, prestataires, tables de support, bucket de stockage, plus des migrations datées.",
+            "en": "Supabase schema written and versioned in SQL: table creation, RLS policies, team-members table, profile fields, providers, support tables, storage bucket, plus dated migrations."
+          },
+          {
+            "fr": "Edge Function Deno pour les e-mails transactionnels, déployée sur l'instance Supabase auto-hébergée, avec sa propre documentation de mise en place.",
+            "en": "Deno Edge Function for transactional email, deployed to the self-hosted Supabase instance, with its own setup documentation."
+          },
+          {
+            "fr": "Google OAuth remis en état sur une instance auto-hébergée — la redirection ne revient pas d'elle-même quand Supabase n'est pas hébergé chez l'éditeur.",
+            "en": "Google OAuth made to work on a self-hosted instance — the redirect does not come back on its own when Supabase is not vendor-hosted."
+          },
+          {
+            "fr": "Livraison automatisée par GitHub Actions, et pile documentée pas à pas : déploiement Docker Compose, Edge Functions, correctifs CORS et modèles d'e-mails.",
+            "en": "Automated delivery through GitHub Actions, with the stack documented step by step: Docker Compose deployment, Edge Functions, CORS fixes and email templates."
+          },
+          {
+            "fr": "Pile de modales gérée par un store dédié : sur mobile, une modale ouverte au-dessus d'une autre doit se refermer dans le bon ordre, y compris au bouton retour.",
+            "en": "Modal stack handled by a dedicated store: on mobile, a modal opened over another must close in the right order, including on the back button."
           },
           {
             "fr": "Écran de démarrage intelligent qui route selon l'état d'authentification, avec transition de couleur.",
@@ -1378,34 +1406,58 @@
         ],
         "features": [
           {
-            "fr": "Lecture de textes par chapitres, avec en-tête de chapitre et guide d'étude.",
-            "en": "Chapter-by-chapter reading, with a chapter header and a study guide."
+            "fr": "Neuf chapitres d'étude — préface, pourquoi étudier, étude des mots, cohérence, protéger la révélation, compter sur Dieu, le temps, l'équilibre, conclusion — plus un guide d'étude transversal.",
+            "en": "Nine study chapters — preface, why study, word study, coherence, protecting revelation, counting on God, time, balance, conclusion — plus a cross-cutting study guide."
           },
           {
-            "fr": "Parcours thématiques, chacun associant un défi et sa sélection de versets.",
-            "en": "Themed tracks, each pairing a challenge with its own set of verses."
+            "fr": "Six parcours thématiques, chacun avec sa page de défi et sa sélection de versets associée.",
+            "en": "Six themed tracks, each with its own challenge page and matching set of verses."
           },
           {
-            "fr": "Outils de lecture : surlignage du texte, réglage de la taille de police, zoom sur le contenu et thème clair ou sombre.",
-            "en": "Reading tools: text highlighting, font-size control, content zoom and a light or dark theme."
+            "fr": "Application entièrement traduite en trois langues — français, anglais, espagnol — contenu des chapitres et des parcours compris, pas seulement l'interface.",
+            "en": "Fully translated into three languages — French, English, Spanish — including chapter and track content, not just the interface."
           },
           {
-            "fr": "Marque-pages pour retrouver ses passages, et sélecteur de langue relié à i18next.",
-            "en": "Bookmarks to find passages again, and a language selector wired to i18next."
+            "fr": "Surlignage du texte conservé d'une session à l'autre : les passages marqués sont stockés sur l'appareil et retrouvés au retour.",
+            "en": "Text highlighting that survives sessions: marked passages are stored on the device and restored on return."
           },
           {
-            "fr": "Formulaire de don et formulaire d'avis intégrés à l'application.",
-            "en": "Donation form and review form built into the app."
+            "fr": "Outils de lecture : réglage de la taille de police, zoom sur le contenu, thème clair ou sombre, et marque-pages.",
+            "en": "Reading tools: font-size control, content zoom, light or dark theme, and bookmarks."
           },
           {
-            "fr": "Gestion du bouton retour matériel d'Android, indispensable pour une application embarquée dans une webview.",
-            "en": "Android hardware back-button handling, essential for an app embedded in a webview."
+            "fr": "Partage natif d'un passage vers les applications du téléphone.",
+            "en": "Native sharing of a passage to the phone's other apps."
+          },
+          {
+            "fr": "Formulaire de don et formulaire d'avis, adossés à un envoi d'e-mails transactionnels.",
+            "en": "Donation form and review form, backed by transactional email delivery."
+          },
+          {
+            "fr": "Installable aussi en application web (manifeste PWA, jeu d'icônes de 48 à 512 pixels), en plus des versions App Store et Google Play.",
+            "en": "Also installable as a web app (PWA manifest, icon set from 48 to 512 pixels), on top of the App Store and Google Play builds."
+          },
+          {
+            "fr": "Gestion du bouton retour matériel d'Android — sans elle, une application embarquée dans une webview quitte l'écran au lieu de revenir en arrière.",
+            "en": "Android hardware back-button handling — without it, an app embedded in a webview exits instead of going back."
           }
         ],
         "highlights": [
           {
-            "fr": "Publiée sur l'App Store et sur Google Play — build de release signé, keystore et variables d'environnement gérés hors du dépôt.",
-            "en": "Published on both the App Store and Google Play — signed release build, keystore and environment variables kept out of the repository."
+            "fr": "Contenu traduit en trois langues avec i18next : les chapitres et les parcours vivent dans des modules TypeScript par langue, pas dans des fichiers de traduction plats — c'est ce qui permet de porter du texte long sans le casser.",
+            "en": "Content translated into three languages with i18next: chapters and tracks live in per-language TypeScript modules rather than flat translation files — which is what makes carrying long-form text sustainable."
+          },
+          {
+            "fr": "Surlignage persistant : sélection du texte, stockage local des passages marqués et restitution à la réouverture.",
+            "en": "Persistent highlighting: text selection, local storage of marked passages and restoration on reopening."
+          },
+          {
+            "fr": "Migration de l'envoi d'e-mails de SendGrid vers Brevo, avec repli sur l'ancienne clé le temps de la bascule.",
+            "en": "Email delivery migrated from SendGrid to Brevo, with a fallback to the old key during the switchover."
+          },
+          {
+            "fr": "Publiée sur l'App Store et sur Google Play, avec build de release signé, script d'empaquetage mobile et versions suivies jusqu'à la 2.2.",
+            "en": "Published on both the App Store and Google Play, with a signed release build, a mobile packaging script and versions tracked up to 2.2."
           },
           {
             "fr": "Migration de Cordova vers Capacitor, dont le retrait de l'ancien écran de démarrage natif au profit du plugin.",
@@ -1567,6 +1619,10 @@
             "en": "On the Vue 3 / TypeScript web side: targeted features, including email address editing on contact records."
           },
           {
+            "fr": "Application mobile bâtie en couches : un domaine « App » — cas d'usage Contacts, Propriétés, Bâtiments, Adresses, Utilisateurs, modèles, contrats et conteneur d'injection de dépendances — séparé d'une couche « Mobile » de plus de 80 écrans. L'interface ne parle jamais directement à l'API.",
+            "en": "Layered mobile app: an 'App' domain — Contacts, Properties, Buildings, Addresses and Users use cases, models, contracts and a dependency-injection container — kept apart from a 'Mobile' layer of 80-plus screens. The UI never talks to the API directly."
+          },
+          {
             "fr": "Liste des contacts reprise pour un affichage par sections, avec ajout de contacts au sein de chaque section.",
             "en": "Contact list reworked into a sectioned display, with contacts added within each section."
           },
@@ -1575,8 +1631,8 @@
             "en": "List moved to server-side pagination with load-more on scroll: a full contact book cannot be fetched in one go on mobile."
           },
           {
-            "fr": "Filtres de la liste des contacts remis en état.",
-            "en": "Contact list filters fixed."
+            "fr": "Filtres de la liste des contacts remis en état, dans les filtres légers du cas d'usage Contacts — ceux qui se combinent avec la pagination sans repasser par le serveur à chaque frappe.",
+            "en": "Contact list filters fixed, in the Contacts use case's light filters — the ones that combine with pagination without hitting the server on every keystroke."
           },
           {
             "fr": "Champs et adaptateurs d'API alignés — la correspondance entre les charges utiles renvoyées par l'API et les modèles consommés par l'interface.",

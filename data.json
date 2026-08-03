@@ -426,6 +426,13 @@
       }
     },
     {
+      "id": "mobile",
+      "label": {
+        "fr": "Applications mobiles",
+        "en": "Mobile apps"
+      }
+    },
+    {
       "id": "vision",
       "label": {
         "fr": "Computer Vision",
@@ -646,6 +653,10 @@
     {
       "name": "Bank Transfers Suite",
       "category": "web3",
+      "categories": [
+        "web3",
+        "mobile"
+      ],
       "tagline": {
         "fr": "Flux bancaires & back-office",
         "en": "Bank flows & back-office"
@@ -922,22 +933,96 @@
       ]
     },
     {
+      "name": "Daka GPS",
+      "featured": true,
+      "category": "mobile",
+      "tagline": {
+        "fr": "Navigation GPS mobile multilingue",
+        "en": "Multilingual GPS navigation app"
+      },
+      "description": {
+        "fr": "Application mobile de navigation développée en React Native : guidage tour par tour via Mapbox Navigation, cartes @rnmapbox, géolocalisation temps réel, instructions énoncées en synthèse vocale, connexion Google et interface stylée avec NativeWind. Le backend Express / MongoDB assure l'authentification JWT, le géocodage, l'envoi d'e-mails et l'hébergement des médias sur Cloudinary. Deux tableaux de bord web complètent le produit, l'un administrateur, l'autre utilisateur. La chaîne de build conteneurisée produit un APK universel et ses variantes par architecture — arm64-v8a, armeabi-v7a, x86 et x86_64.",
+        "en": "React Native navigation app: turn-by-turn guidance through Mapbox Navigation, @rnmapbox maps, real-time geolocation, spoken instructions via text-to-speech, Google sign-in and a NativeWind-styled interface. The Express / MongoDB backend handles JWT authentication, geocoding, transactional email and Cloudinary media hosting. Two web dashboards complete the product, one for administrators and one for users. A containerised build pipeline produces a universal APK plus per-architecture variants — arm64-v8a, armeabi-v7a, x86 and x86_64."
+      },
+      "tags": [
+        "React Native",
+        "Mapbox Navigation",
+        "Express",
+        "MongoDB",
+        "NativeWind",
+        "Synthèse vocale",
+        "Docker"
+      ],
+      "links": []
+    },
+    {
+      "name": "Master Event",
+      "category": "mobile",
+      "tagline": {
+        "fr": "Application événementielle, deux implémentations mobiles",
+        "en": "Event app, two mobile implementations"
+      },
+      "description": {
+        "fr": "Même produit événementiel décliné en deux applications mobiles complètes. La première en React Native avec Expo et expo-router, partageant sa base de code avec le web grâce à react-native-web. La seconde en Vue 3 empaquetée par Capacitor pour Android et iOS, adossée à Supabase pour les données et l'authentification, avec internationalisation vue-i18n. Deux approches du mobile confrontées sur le même besoin : rendu natif compilé d'un côté, application web embarquée de l'autre.",
+        "en": "The same event product built twice as a full mobile app. First in React Native with Expo and expo-router, sharing its codebase with the web through react-native-web. Then in Vue 3 packaged by Capacitor for Android and iOS, backed by Supabase for data and authentication, with vue-i18n internationalisation. Two takes on mobile for one need: compiled native rendering on one side, embedded web app on the other."
+      },
+      "tags": [
+        "Expo",
+        "React Native",
+        "Capacitor",
+        "Vue 3",
+        "Supabase",
+        "TypeScript"
+      ],
+      "links": []
+    },
+    {
+      "name": "Yada Project",
+      "category": "mobile",
+      "tagline": {
+        "fr": "Application mobile multilingue React + Capacitor",
+        "en": "Multilingual React + Capacitor mobile app"
+      },
+      "description": {
+        "fr": "Application React et Vite empaquetée pour Android et iOS avec Capacitor : plugins natifs de partage, écran de démarrage, barre d'état et cycle de vie applicatif, génération automatisée des icônes et écrans de lancement via @capacitor/assets. Internationalisation i18next avec détection de la langue du terminal. Une API de messagerie transactionnelle SendGrid, déployée sur Vercel, complète l'ensemble.",
+        "en": "React and Vite app packaged for Android and iOS with Capacitor: native share, splash screen, status bar and app lifecycle plugins, with automated icon and launch-screen generation through @capacitor/assets. i18next internationalisation with device-language detection. A SendGrid transactional email API deployed on Vercel completes the setup."
+      },
+      "tags": [
+        "React",
+        "Capacitor",
+        "i18next",
+        "TypeScript",
+        "Vercel"
+      ],
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/astowny/yada-project-sendgrid-api"
+        }
+      ]
+    },
+    {
       "name": "Prospeneo — Facilogi",
       "featured": false,
       "category": "client",
+      "categories": [
+        "client",
+        "mobile"
+      ],
       "tagline": {
         "fr": "CRM immobilier SaaS + app mobile",
         "en": "Real-estate SaaS CRM + mobile app"
       },
       "description": {
-        "fr": "Contributions frontend au CRM immobilier de Facilogi : plateforme SaaS de gestion de transactions, prospection et diffusion d'annonces, accompagnée d'une application mobile hybride (wrappers natifs Android/iOS). Intervention Vue 3 / TypeScript sur des fonctionnalités ciblées, dont l'édition d'adresse e-mail, dans un cadre de sous-traitance orchestré par Econumerica.",
-        "en": "Frontend contributions to Facilogi's real-estate CRM: a SaaS platform for transaction management, prospecting and listing syndication, paired with a hybrid mobile app (native Android/iOS wrappers). Vue 3 / TypeScript work on targeted features, including email address editing, as part of an Econumerica-led subcontracting setup."
+        "fr": "Contributions frontend au CRM immobilier de Facilogi : plateforme SaaS de gestion de transactions, prospection et diffusion d'annonces, accompagnée d'une application mobile React Native publiée sur Google Play — navigation native react-native-navigation, liens profonds, notifications, trousseau sécurisé, gestion fine des permissions, calendriers et sélection de médias. Intervention Vue 3 / TypeScript sur des fonctionnalités ciblées, dont l'édition d'adresse e-mail, dans un cadre de sous-traitance orchestré par Econumerica.",
+        "en": "Frontend contributions to Facilogi's real-estate CRM: a SaaS platform for transaction management, prospecting and listing syndication, paired with a React Native mobile app published on Google Play — react-native-navigation native navigation, deep links, notifications, secure keychain, fine-grained permissions, calendars and media pickers. Vue 3 / TypeScript work on targeted features, including email address editing, as part of an Econumerica-led subcontracting setup."
       },
       "tags": [
         "Vue 3",
         "TypeScript",
         "Sass",
-        "Mobile hybride"
+        "React Native",
+        "Google Play"
       ],
       "links": [
         {
@@ -993,6 +1078,10 @@
       "name": "Holitime",
       "featured": false,
       "category": "client",
+      "categories": [
+        "client",
+        "mobile"
+      ],
       "tagline": {
         "fr": "Prise de rendez-vous pour praticiens",
         "en": "Appointment booking for practitioners"

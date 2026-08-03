@@ -174,6 +174,12 @@
     return !!(pr.links && pr.links.some(function (l) { return /live/i.test(l.label); }));
   }
 
+  // a project may belong to several families — e.g. a client mission that is also a mobile app
+  function inCategory(pr, cat) {
+    if (pr.category === cat) return true;
+    return !!(pr.categories && pr.categories.indexOf(cat) !== -1);
+  }
+
   function renderProjects(filter) {
     var g = $('#projects-grid'); g.innerHTML = '';
     // surface live work first, then flagships — keep original order otherwise
@@ -185,7 +191,7 @@
     ordered.forEach(function (pr) {
       var live = isLive(pr);
       var match = filter === 'all' ||
-        (filter === 'featured' ? pr.featured : filter === 'live' ? live : pr.category === filter);
+        (filter === 'featured' ? pr.featured : filter === 'live' ? live : inCategory(pr, filter));
       if (!match) return;
       var card = el('div', 'project reveal' + (pr.featured ? ' featured' : '') + (live ? ' is-live' : ''));
       var top = el('div', 'project-top');

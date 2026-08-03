@@ -1373,8 +1373,8 @@
       ],
       "details": {
         "role": {
-          "fr": "Contributions frontend web et mobile, en sous-traitance",
-          "en": "Web and mobile frontend contributions, as a subcontractor"
+          "fr": "Contributions frontend web et mobile, et publication en store, en sous-traitance",
+          "en": "Web and mobile frontend contributions, plus store releases, as a subcontractor"
         },
         "context": {
           "fr": "CRM immobilier SaaS de l'éditeur Facilogi : gestion des transactions, prospection terrain et diffusion d'annonces. Deux frontends distincts — une application web Vue 3 et une application mobile React Native publiée sur Google Play.",
@@ -1394,9 +1394,20 @@
               "fr": "frontends distincts",
               "en": "distinct frontends"
             }
+          },
+          {
+            "value": "2",
+            "label": {
+              "fr": "stores publiés",
+              "en": "stores shipped"
+            }
           }
         ],
         "highlights": [
+          {
+            "fr": "Publication de l'application sur les deux stores — pistes de test et mises en production, via App Store Connect et la Google Play Console.",
+            "en": "Shipped the app to both stores — test tracks and production releases, through App Store Connect and the Google Play Console."
+          },
           {
             "fr": "Correction de l'affichage React Native : styles mobiles, filtres et menu de navigation.",
             "en": "React Native rendering fixes: mobile styles, filters and navigation menu."
@@ -1426,8 +1437,8 @@
             "en": "Debugging API calls under React Native and Metro, separately on iOS and Android."
           },
           {
-            "fr": "Gestion des versions applicatives pour les publications.",
-            "en": "App version management for releases."
+            "fr": "Gestion des numéros de version et de build, condition d'acceptation d'un envoi : un build déjà soumis est refusé par les deux stores.",
+            "en": "Version and build number management — a submission requirement: both stores reject a build number already sent."
           },
           {
             "fr": "Côté web Vue 3 / TypeScript : fonctionnalités ciblées, dont l'édition d'adresse e-mail sur les fiches contact.",
@@ -1441,11 +1452,13 @@
           "Mapbox",
           "Vue 3",
           "TypeScript",
-          "Sass"
+          "Sass",
+          "App Store Connect",
+          "Google Play Console"
         ],
         "note": {
-          "fr": "Le produit a deux frontends : le web en Vue 3, le mobile en React Native — rendu natif compilé, pas une application web embarquée. Intervention en sous-traitance orchestrée par Econumerica, sur un périmètre de fonctionnalités et de correctifs ciblés, pas sur l'ensemble du produit.",
-          "en": "The product has two frontends: Vue 3 on the web, React Native on mobile — compiled native rendering, not an embedded web app. Delivered under an Econumerica-led subcontracting setup, on a scope of targeted features and fixes, not the product as a whole."
+          "fr": "Le produit a deux frontends : le web en Vue 3, le mobile en React Native — rendu natif compilé, pas une application web embarquée. Intervention en sous-traitance orchestrée par Econumerica, sur un périmètre de fonctionnalités et de correctifs ciblés, pas sur l'ensemble du produit. Le périmètre allait jusqu'à la mise en ligne : préparer, envoyer et suivre les versions sur les deux stores, en test comme en production.",
+          "en": "The product has two frontends: Vue 3 on the web, React Native on mobile — compiled native rendering, not an embedded web app. Delivered under an Econumerica-led subcontracting setup, on a scope of targeted features and fixes, not the product as a whole. The scope reached all the way to release: preparing, submitting and tracking versions on both stores, on test tracks and in production."
         }
       }
     },

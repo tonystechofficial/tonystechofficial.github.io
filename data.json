@@ -1541,6 +1541,22 @@
           {
             "fr": "Côté web Vue 3 / TypeScript : fonctionnalités ciblées, dont l'édition d'adresse e-mail sur les fiches contact.",
             "en": "On the Vue 3 / TypeScript web side: targeted features, including email address editing on contact records."
+          },
+          {
+            "fr": "Liste des contacts reprise pour un affichage par sections, avec ajout de contacts au sein de chaque section.",
+            "en": "Contact list reworked into a sectioned display, with contacts added within each section."
+          },
+          {
+            "fr": "Passage de la liste à la pagination côté serveur, avec chargement au défilement : un carnet de contacts complet ne se rapatrie pas d'un bloc sur mobile.",
+            "en": "List moved to server-side pagination with load-more on scroll: a full contact book cannot be fetched in one go on mobile."
+          },
+          {
+            "fr": "Filtres de la liste des contacts remis en état.",
+            "en": "Contact list filters fixed."
+          },
+          {
+            "fr": "Champs et adaptateurs d'API alignés — la correspondance entre les charges utiles renvoyées par l'API et les modèles consommés par l'interface.",
+            "en": "Fields and API adapters aligned — the mapping between the payloads returned by the API and the models the interface consumes."
           }
         ],
         "stack": [

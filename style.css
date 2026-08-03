@@ -352,11 +352,16 @@ main { max-width: var(--maxw); margin: 0 auto; padding: 0 clamp(20px, 5vw, 40px)
 .project-more::after { content: "→"; transition: transform .25s var(--ease); }
 .project-more:hover::after { transform: translateX(3px); }
 
+/* Pas de backdrop-filter ici, et c'est délibéré.
+   Un flou en plein écran est réappliqué à chaque passe de composition — or le
+   curseur, posé au-dessus à z-index 9999, en déclenche une à chaque
+   déplacement. Résultat : tout l'écran refloutté à chaque mouvement de souris,
+   et un curseur qui traîne dès l'ouverture du panneau. Figer le fond 3D
+   derrière n'y suffisait pas.
+   Le voile est simplement opacifié (.72 -> .84) : sous 84 % de noir, le flou
+   n'était de toute façon presque plus visible. */
 .pd-backdrop { position: fixed; inset: 0; z-index: 200; display: flex; justify-content: flex-end;
-  background: rgba(4,10,9,.72);
-  /* flou plein écran : ne reste tenable que parce que le fond 3D est mis en
-     pause à l'ouverture (bg:pause), sinon il se recalcule à chaque image */
-  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  background: rgba(4,10,9,.84);
   opacity: 0; pointer-events: none;
   transition: opacity .32s var(--ease); }
 .pd-backdrop.open { opacity: 1; pointer-events: auto; }

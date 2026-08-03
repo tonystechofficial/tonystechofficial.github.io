@@ -1463,49 +1463,39 @@
       }
     },
     {
-      "name": "Holitime",
+      "name": "Plateforme de prise de rendez-vous",
       "featured": false,
       "category": "client",
       "categories": [
         "client"
       ],
       "tagline": {
-        "fr": "Prise de rendez-vous pour praticiens",
-        "en": "Appointment booking for practitioners"
+        "fr": "Réservation de créneaux pour praticiens",
+        "en": "Slot booking for practitioners"
       },
       "description": {
-        "fr": "Contributions frontend à Holitime, plateforme de prise de rendez-vous en ligne pour praticiens du bien-être et des médecines complémentaires. Corrections de bugs et adaptations responsive (Vue / TypeScript / SCSS) sur les parcours de réservation, la page profil, la gestion des adresses de cabinet et les disponibilités des praticiens.",
-        "en": "Frontend contributions to Holitime, an online appointment-booking platform for wellness and complementary-medicine practitioners. Bug fixes and responsive work (Vue / TypeScript / SCSS) across the booking flow, profile page, practice address management and practitioner availability."
+        "fr": "Contributions frontend à une plateforme de prise de rendez-vous en ligne pour praticiens du bien-être : intégration du calendrier de réservation, parcours de prise de rendez-vous et adaptations responsive (Vue / TypeScript).",
+        "en": "Frontend contributions to an online appointment-booking platform for wellness practitioners: booking calendar integration, appointment flow and responsive work (Vue / TypeScript)."
       },
       "tags": [
         "Vue",
         "TypeScript",
         "SCSS",
-        "Responsive"
+        "Responsive",
+        "Schedule-X",
+        "Calendrier"
       ],
-      "links": [
-        {
-          "label": "Site",
-          "url": "https://holitime.org/"
-        }
-      ],
+      "links": [],
       "details": {
         "role": {
-          "fr": "Contributions frontend",
-          "en": "Frontend contributions"
+          "fr": "Contributions frontend, dont l'intégration du calendrier",
+          "en": "Frontend contributions, including the booking calendar integration"
         },
         "context": {
           "fr": "Plateforme de prise de rendez-vous en ligne pour praticiens du bien-être et des médecines complémentaires, côté patient comme côté praticien.",
           "en": "Online appointment-booking platform for wellness and complementary-medicine practitioners, on both the patient and practitioner sides."
         },
         "metrics": [
-          {
-            "value": "7",
-            "label": {
-              "fr": "pull requests",
-              "en": "pull requests"
-            }
-          },
           {
             "value": "5",
             "label": {
@@ -1515,6 +1505,10 @@
           }
         ],
         "highlights": [
+          {
+            "fr": "Intégration du calendrier de réservation à partir d'un fork de Schedule-X, bibliothèque de calendrier d'événements en TypeScript (~2 500 étoiles), positionnée comme l'alternative moderne à FullCalendar.",
+            "en": "Booking calendar built on a fork of Schedule-X, a TypeScript event-calendar library (~2,500 stars) positioned as the modern alternative to FullCalendar."
+          },
           {
             "fr": "Parcours de rendez-vous : validation de l'existence d'un créneau avant réservation.",
             "en": "Booking flow: validating slot existence before reservation."
@@ -1529,13 +1523,14 @@
           }
         ],
         "stack": [
+          "Schedule-X",
           "Vue",
           "TypeScript",
           "SCSS"
         ],
         "note": {
-          "fr": "Périmètre : corrections de bugs et mise au point responsive sur une fenêtre d'environ cinq mois en 2024. Le produit a beaucoup évolué depuis.",
-          "en": "Scope: bug fixes and responsive work over roughly five months in 2024. The product has evolved a lot since."
+          "fr": "Client non nommé à sa demande. Le calendrier repose sur un fork d'une bibliothèque open source : le fork sert de base de build, l'intégration elle-même vivait dans le dépôt du client.",
+          "en": "Client not named, at their request. The calendar builds on a fork of an open-source library: the fork is the build base, the integration itself lived in the client's repo."
         }
       }
     },

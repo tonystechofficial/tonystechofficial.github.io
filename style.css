@@ -67,7 +67,10 @@ main, .topbar, .footer { position: relative; z-index: 2; }
 }
 .cursor::before {
   content: ""; display: block; width: 26px; height: 26px; margin: -13px 0 0 -13px;
-  border-radius: 50%; border: 1.5px solid var(--accent); mix-blend-mode: difference;
+  border-radius: 50%; border: 1.5px solid var(--accent);
+  /* no mix-blend-mode here: blending forces the compositor to read back the
+     backdrop (WebGL canvas + grain + vignette + blurred topbar) on every move,
+     which costs a frame or two of latency for a purely cosmetic effect */
   transition: transform .2s var(--ease), background .2s, border-color .2s;
 }
 .cursor.hover::before { transform: scale(1.9); background: var(--accent); border-color: transparent; }

@@ -20,8 +20,12 @@ function build() {
   camera = new THREE.PerspectiveCamera(60, innerWidth / innerHeight, 0.1, 100);
   camera.position.z = 17;
 
-  renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
-  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  // antialias off: the scene is additive blurry sprites and 16 %-opacity lines,
+  // MSAA buys nothing visible here and costs real fill rate.
+  renderer = new THREE.WebGLRenderer({ canvas, antialias: false, alpha: true, powerPreference: 'high-performance' });
+  // On a 200 %-scaled display, ratio 2 meant rendering 6.5 Mpx every frame for a
+  // soft-focus backdrop. 1.5 is indistinguishable here and ~45 % cheaper.
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5));
   renderer.setSize(innerWidth, innerHeight);
 
   group = new THREE.Group();
@@ -109,8 +113,15 @@ function nodeSprite() {
 }
 
 let t = 0;
-function animate() {
+// Cap the backdrop at 60 fps. On a 120 Hz screen it was rendering twice as often
+// for no visible gain, competing with the pointer for GPU time — and, since the
+// clock advanced per rendered frame, the animation literally ran at double speed.
+const FRAME_MS = 1000 / 60;
+let lastFrame = 0;
+function animate(now) {
   raf = requestAnimationFrame(animate);
+  if (now - lastFrame < FRAME_MS) return;
+  lastFrame = now;
   t += 0.0016;
 
   pointer.x += (pointer.tx - pointer.x) * 0.05;

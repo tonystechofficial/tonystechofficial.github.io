@@ -215,12 +215,30 @@
         });
         card.appendChild(lk);
       }
-      // cursor spotlight
+      // Pastille lumineuse suivant le pointeur.
+      //
+      // getBoundingClientRect() force le navigateur à recalculer la mise en page
+      // pour répondre. L'appeler à chaque `pointermove` imposait donc un calcul
+      // synchrone à chaque déplacement du pointeur, sur la carte survolée — et ce
+      // travail s'insère précisément entre le mouvement de la souris et l'affichage
+      // de l'image suivante. C'est ce qui restait de latence une fois le lissage
+      // du curseur supprimé.
+      //
+      // On mémorise la dernière position et on ne mesure/écrit qu'une fois par
+      // image. La mesure reste dans la boucle d'animation pour rester juste après
+      // un défilement, mais elle n'a plus lieu qu'au plus une fois par image.
+      var spotQueued = false, spotX = 0, spotY = 0;
       card.addEventListener('pointermove', function (e) {
-        var r = card.getBoundingClientRect();
-        card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
-        card.style.setProperty('--my', (e.clientY - r.top) + 'px');
-      });
+        spotX = e.clientX; spotY = e.clientY;
+        if (spotQueued) return;
+        spotQueued = true;
+        requestAnimationFrame(function () {
+          spotQueued = false;
+          var r = card.getBoundingClientRect();
+          card.style.setProperty('--mx', (spotX - r.left) + 'px');
+          card.style.setProperty('--my', (spotY - r.top) + 'px');
+        });
+      }, { passive: true });
       if (pr.details) {
         var more = el('button', 'project-more', lang === 'fr' ? 'En savoir plus' : 'Read more');
         more.type = 'button';

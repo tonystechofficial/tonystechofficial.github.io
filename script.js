@@ -261,6 +261,7 @@
     if (!pdBackdrop) return;
     pdBackdrop.classList.remove('open');
     document.body.classList.remove('pd-open');
+    dispatchEvent(new Event('bg:resume'));
     if (pdOpener) { pdOpener.focus(); pdOpener = null; }
   }
 
@@ -306,6 +307,15 @@
       panel.appendChild(el('p', null, t(d.context)));
     }
 
+    // Ce que le produit fait, avant ce que j'y ai fait : un recruteur veut
+    // d'abord savoir de quoi on parle.
+    if (d.features && d.features.length) {
+      panel.appendChild(el('h4', null, lang === 'fr' ? 'Fonctionnalités' : 'Features'));
+      var fl = el('ul', 'pd-list');
+      d.features.forEach(function (f) { fl.appendChild(el('li', null, t(f))); });
+      panel.appendChild(fl);
+    }
+
     if (d.highlights && d.highlights.length) {
       panel.appendChild(el('h4', null, lang === 'fr' ? "Ce que j'ai fait" : 'What I did'));
       var ul = el('ul', 'pd-list');
@@ -340,6 +350,11 @@
     pdBackdrop.appendChild(panel);
     pdBackdrop.classList.add('open');
     document.body.classList.add('pd-open');
+    // Le voile applique un backdrop-filter plein écran. Tant que le fond 3D
+    // s'anime derrière, le navigateur doit refloutter tout l'écran à chaque
+    // image — et le curseur, composité dans la même passe, se met à traîner.
+    // Fond figé = flou calculé une fois puis réutilisé.
+    dispatchEvent(new Event('bg:pause'));
     close.focus();
   }
 

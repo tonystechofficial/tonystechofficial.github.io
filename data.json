@@ -1063,6 +1063,36 @@
             }
           }
         ],
+        "features": [
+          {
+            "fr": "Navigation guidée tour par tour avec recherche de destination, carte et caméra suivant la position en temps réel.",
+            "en": "Turn-by-turn guided navigation with destination search, map and a camera following position in real time."
+          },
+          {
+            "fr": "Guidage vocal multilingue : choix de la langue de l'interface, options de langue, et choix de la voix qui énonce les instructions.",
+            "en": "Multilingual voice guidance: interface language selection, language options, and choice of the voice that speaks the instructions."
+          },
+          {
+            "fr": "Instructions audio servies depuis des enregistrements, avec cache local — le guidage continue quand le réseau décroche.",
+            "en": "Audio instructions served from recordings, with a local cache — guidance keeps working when the network drops."
+          },
+          {
+            "fr": "Parcours d'accueil puis compte complet : inscription, connexion, vérification par code à usage unique, mot de passe oublié et réinitialisation.",
+            "en": "Onboarding flow then a full account: sign-up, sign-in, one-time-code verification, forgotten password and reset."
+          },
+          {
+            "fr": "Connexion Google et sélection de l'indicatif pays pour les numéros de téléphone.",
+            "en": "Google sign-in and country-code selection for phone numbers."
+          },
+          {
+            "fr": "Choix d'une catégorie et création de listes de points, avec envoi de photos.",
+            "en": "Category selection and creation of point lists, with photo upload."
+          },
+          {
+            "fr": "Tableaux de bord web complémentaires, l'un pour l'administration, l'autre pour l'utilisateur.",
+            "en": "Companion web dashboards, one for administration and one for the user."
+          }
+        ],
         "highlights": [
           {
             "fr": "Guidage tour par tour via Mapbox Navigation, avec caméra suivant la position — un défaut faisait que la caméra ne se mettait à jour que pendant une navigation active.",
@@ -1123,20 +1153,19 @@
       "name": "Application événementielle",
       "category": "mobile",
       "tagline": {
-        "fr": "Application événementielle, deux implémentations mobiles",
-        "en": "Event app, two mobile implementations"
+        "fr": "Gestion d'événement de bout en bout, sur mobile",
+        "en": "End-to-end event management, on mobile"
       },
       "description": {
-        "fr": "Même produit événementiel décliné en deux applications mobiles complètes. La première en React Native avec Expo et expo-router, partageant sa base de code avec le web grâce à react-native-web. La seconde en Vue 3 empaquetée par Capacitor pour Android et iOS, adossée à Supabase pour les données et l'authentification, avec internationalisation vue-i18n. Deux approches du mobile confrontées sur le même besoin : rendu natif compilé d'un côté, application web embarquée de l'autre.",
-        "en": "The same event product built twice as a full mobile app. First in React Native with Expo and expo-router, sharing its codebase with the web through react-native-web. Then in Vue 3 packaged by Capacitor for Android and iOS, backed by Supabase for data and authentication, with vue-i18n internationalisation. Two takes on mobile for one need: compiled native rendering on one side, embedded web app on the other."
+        "fr": "Application mobile complète de gestion d'événement, construite seul : une cinquantaine d'écrans couvrant le programme et ses séquences horaires, les prestataires et leurs prestations, les invités, le matériel, la main-d'œuvre, les checklists et l'équipe. Vue 3 en TypeScript, empaquetée par Capacitor pour Android et iOS, adossée à un Supabase auto-hébergé pour les données, l'authentification et les e-mails transactionnels. Une piste React Native / Expo a été montée puis écartée au profit de Capacitor.",
+        "en": "A complete event-management mobile app, built solo: around fifty screens covering the schedule and its time slots, vendors and their services, guests, equipment, staffing, checklists and the team. Vue 3 in TypeScript, packaged by Capacitor for Android and iOS, backed by a self-hosted Supabase for data, authentication and transactional email. A React Native / Expo track was scaffolded, then dropped in favour of Capacitor."
       },
       "tags": [
-        "Expo",
-        "React Native",
-        "Capacitor",
         "Vue 3",
+        "TypeScript",
+        "Capacitor",
         "Supabase",
-        "TypeScript"
+        "Android / iOS"
       ],
       "links": [],
       "details": {
@@ -1157,10 +1186,10 @@
             }
           },
           {
-            "value": "2",
+            "value": "50",
             "label": {
-              "fr": "implémentations mobiles",
-              "en": "mobile implementations"
+              "fr": "écrans",
+              "en": "screens"
             }
           },
           {
@@ -1171,14 +1200,52 @@
             }
           }
         ],
-        "highlights": [
+        "features": [
           {
-            "fr": "Première implémentation en React Native avec Expo et expo-router, partageant sa base de code avec le web grâce à react-native-web.",
-            "en": "First implementation in React Native with Expo and expo-router, sharing its codebase with the web through react-native-web."
+            "fr": "Événements : création, édition, tableau de bord multi-événements et page de détail.",
+            "en": "Events: creation, editing, multi-event dashboard and detail page."
           },
           {
-            "fr": "Seconde implémentation en Vue 3 empaquetée par Capacitor pour Android et iOS : rendu natif compilé d'un côté, application web embarquée de l'autre.",
-            "en": "Second implementation in Vue 3 packaged by Capacitor for Android and iOS: compiled native rendering on one side, embedded web app on the other."
+            "fr": "Programme découpé en rubriques et séquences, avec définition des créneaux horaires.",
+            "en": "Schedule split into sections and sequences, with time-slot definition."
+          },
+          {
+            "fr": "Prestataires classés par catégories et sous-catégories, avec fiches de prestation et soumission par le prestataire lui-même.",
+            "en": "Vendors organised by category and sub-category, with service sheets and vendor-side submission."
+          },
+          {
+            "fr": "Invités : listes, catégories, ajout, et formulaire d'invitation reçue côté convive.",
+            "en": "Guests: lists, categories, adding, and a guest-side invitation form."
+          },
+          {
+            "fr": "Matériel et main-d'œuvre catalogués par catégories et sous-catégories.",
+            "en": "Equipment and staffing catalogued by category and sub-category."
+          },
+          {
+            "fr": "Checklists organisées en sections, avec vue agenda, création de tâches rattachées à une rubrique et suivi de statut.",
+            "en": "Checklists organised in sections, with an agenda view, task creation tied to a schedule section and status tracking."
+          },
+          {
+            "fr": "Équipe : ajout, édition et retrait des membres.",
+            "en": "Team: adding, editing and removing members."
+          },
+          {
+            "fr": "Statistiques de l'événement, notifications et dépôt d'avis.",
+            "en": "Event statistics, notifications and review submission."
+          },
+          {
+            "fr": "Compte complet : inscription, connexion, Google OAuth, mot de passe oublié et réinitialisation.",
+            "en": "Full account flow: sign-up, sign-in, Google OAuth, forgotten password and reset."
+          },
+          {
+            "fr": "Profil, réglages, support et page à propos, sous une barre de navigation basse.",
+            "en": "Profile, settings, support and about pages, under a bottom navigation bar."
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "Application construite en Vue 3 / TypeScript et empaquetée par Capacitor pour Android et iOS. Une piste React Native / Expo avait été montée en parallèle : elle n'a pas dépassé l'échafaudage et a été écartée.",
+            "en": "Built in Vue 3 / TypeScript and packaged by Capacitor for Android and iOS. A React Native / Expo track was scaffolded alongside it, never went past the skeleton, and was dropped."
           },
           {
             "fr": "Écran de démarrage intelligent qui route selon l'état d'authentification, avec transition de couleur.",
@@ -1206,18 +1273,16 @@
           }
         ],
         "stack": [
-          "Expo",
-          "React Native",
-          "expo-router",
-          "react-native-web",
-          "Capacitor",
           "Vue 3",
+          "TypeScript",
+          "Capacitor",
           "Supabase",
-          "TypeScript"
+          "vue-i18n",
+          "Vite"
         ],
         "note": {
-          "fr": "Le nom du produit et son client ne sont pas cités ici. Les deux implémentations existent bien : ce n'est pas un portage partiel mais deux applications mobiles complètes du même produit.",
-          "en": "The product name and its client are not disclosed here. Both implementations genuinely exist: not a partial port but two complete mobile apps of the same product."
+          "fr": "Le nom du produit et son client ne sont pas cités ici. L'application livrée est celle sous Capacitor ; la piste Expo est mentionnée comme un choix d'architecture tranché, pas comme une seconde application.",
+          "en": "The product name and its client are not disclosed here. The shipped app is the Capacitor one; the Expo track is mentioned as an architecture decision that was settled, not as a second app."
         }
       }
     },
@@ -1285,6 +1350,32 @@
               "fr": "mois de développement",
               "en": "months of development"
             }
+          }
+        ],
+        "features": [
+          {
+            "fr": "Lecture de textes par chapitres, avec en-tête de chapitre et guide d'étude.",
+            "en": "Chapter-by-chapter reading, with a chapter header and a study guide."
+          },
+          {
+            "fr": "Parcours thématiques, chacun associant un défi et sa sélection de versets.",
+            "en": "Themed tracks, each pairing a challenge with its own set of verses."
+          },
+          {
+            "fr": "Outils de lecture : surlignage du texte, réglage de la taille de police, zoom sur le contenu et thème clair ou sombre.",
+            "en": "Reading tools: text highlighting, font-size control, content zoom and a light or dark theme."
+          },
+          {
+            "fr": "Marque-pages pour retrouver ses passages, et sélecteur de langue relié à i18next.",
+            "en": "Bookmarks to find passages again, and a language selector wired to i18next."
+          },
+          {
+            "fr": "Formulaire de don et formulaire d'avis intégrés à l'application.",
+            "en": "Donation form and review form built into the app."
+          },
+          {
+            "fr": "Gestion du bouton retour matériel d'Android, indispensable pour une application embarquée dans une webview.",
+            "en": "Android hardware back-button handling, essential for an app embedded in a webview."
           }
         ],
         "highlights": [

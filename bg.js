@@ -119,6 +119,7 @@ let t = 0;
 const FRAME_MS = 1000 / 60;
 let lastFrame = 0;
 function animate(now) {
+  if (!running) return;            // stop() a repris la main
   raf = requestAnimationFrame(animate);
   if (now - lastFrame < FRAME_MS) return;
   lastFrame = now;
@@ -152,21 +153,39 @@ function onPointer(e) {
   pointer.ty = (e.clientY / innerHeight - 0.5);
 }
 
+// `running` évite d'empiler plusieurs boucles : sans ce garde, deux reprises
+// successives (onglet réaffiché puis panneau refermé) lanceraient deux rAF
+// concurrents et doubleraient la charge sans que rien ne le laisse voir.
+let running = false;
+function start() {
+  if (running || reduce) return;
+  running = true;
+  lastFrame = 0;
+  raf = requestAnimationFrame(animate);
+}
+function stop() {
+  running = false;
+  cancelAnimationFrame(raf);
+}
+
 try {
   build();
   addEventListener('resize', onResize, { passive: true });
   addEventListener('scroll', () => { scrollY = window.scrollY; }, { passive: true });
   if (!reduce) {
     addEventListener('pointermove', onPointer, { passive: true });
-    animate();
+    start();
   } else {
     renderer.render(scene, camera); // single static frame
   }
   // pause rendering when tab hidden (battery / perf)
   document.addEventListener('visibilitychange', () => {
-    if (document.hidden) { cancelAnimationFrame(raf); }
-    else if (!reduce) { animate(); }
+    if (document.hidden) { stop(); } else { start(); }
   });
+  // Le panneau de détail pose un backdrop-filter plein écran : un fond figé
+  // derrière lui permet au navigateur de calculer le flou une seule fois.
+  addEventListener('bg:pause', stop);
+  addEventListener('bg:resume', start);
 } catch (err) {
   // WebGL unavailable -> graceful fallback gradient
   console.warn('3D background disabled:', err);

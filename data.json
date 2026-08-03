@@ -571,7 +571,7 @@
     },
     {
       "name": "Deep Fake Detector",
-      "featured": true,
+      "featured": false,
       "category": "vision",
       "tagline": {
         "fr": "Computer Vision — CNN",
@@ -596,7 +596,7 @@
     },
     {
       "name": "AI Governance — M2 Research",
-      "featured": true,
+      "featured": false,
       "category": "ai",
       "tagline": {
         "fr": "Management & gouvernance de l'IA",
@@ -1004,7 +1004,7 @@
     },
     {
       "name": "Navigation GPS multilingue",
-      "featured": true,
+      "featured": false,
       "category": "mobile",
       "tagline": {
         "fr": "Navigation GPS mobile multilingue",
@@ -1436,7 +1436,7 @@
     },
     {
       "name": "Prospeneo — Facilogi",
-      "featured": false,
+      "featured": true,
       "category": "client",
       "categories": [
         "client",

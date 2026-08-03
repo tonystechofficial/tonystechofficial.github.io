@@ -462,17 +462,25 @@
   function initCursor() {
     if (matchMedia('(hover: none)').matches) return;
     var cur = $('#cursor');
-    var x = 0, y = 0, cx = 0, cy = 0, started = false;
+    // POSITION ÉCRITE DIRECTEMENT — ni lissage, ni boucle d'animation.
+    //
+    // La version précédente interpolait vers le pointeur à 0.35 par image, dans une
+    // boucle requestAnimationFrame permanente. Deux défauts, dont le premier était
+    // visible : une interpolation exponentielle n'atteint JAMAIS sa cible, donc
+    // l'anneau traînait en permanence derrière le pointeur, d'une distance
+    // proportionnelle à la vitesse du geste. Le commentaire affirmait « suit le
+    // pointeur de près » — à 0.35 il décroche dès qu'on bouge vite.
+    //
+    // Le second était invisible mais coûteux : la boucle tournait à 60 images par
+    // seconde en permanence, pointeur immobile compris, et même onglet caché —
+    // contrairement au fond 3D qui se met en pause sur `visibilitychange`.
+    //
+    // Écrire la transformation dans le gestionnaire supprime les deux : latence nulle
+    // (le navigateur regroupe déjà les `pointermove` à une fois par image) et plus
+    // aucun travail quand la souris ne bouge pas.
     addEventListener('pointermove', function (e) {
-      x = e.clientX; y = e.clientY;
-      if (!started) { started = true; cx = x; cy = y; } // snap on first move, no fly-in
+      cur.style.transform = 'translate3d(' + e.clientX + 'px,' + e.clientY + 'px,0)';
     }, { passive: true });
-    // light smoothing: a gentle glide that still tracks the pointer closely
-    (function loop() {
-      cx += (x - cx) * 0.35; cy += (y - cy) * 0.35;
-      cur.style.transform = 'translate3d(' + cx + 'px,' + cy + 'px,0)';
-      requestAnimationFrame(loop);
-    })();
     document.addEventListener('pointerover', function (e) {
       if (e.target.closest('a, button, .chip, .stat, .project, .skill-card')) cur.classList.add('hover');
     });

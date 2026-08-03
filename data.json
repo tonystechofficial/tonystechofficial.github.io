@@ -662,16 +662,79 @@
         "en": "Bank flows & back-office"
       },
       "description": {
-        "fr": "Stack complète de virements bancaires : backend PHP, front admin TypeScript, back-office Appsmith, intégration paiement VADS / PayZen.",
-        "en": "Full bank-transfer stack: PHP backend, TypeScript admin front, Appsmith back-office, VADS / PayZen payment integration."
+        "fr": "Stack complète de virements bancaires : backend Laravel, front public Next.js installable en PWA, front admin TypeScript, back-office Appsmith et intégration de paiement VADS / PayZen.",
+        "en": "Full bank-transfer stack: Laravel backend, installable Next.js PWA public front, TypeScript admin front, Appsmith back-office and VADS / PayZen payment integration."
       },
       "tags": [
-        "PHP",
+        "PWA",
+        "Next.js",
+        "PHP / Laravel",
         "TypeScript",
         "Appsmith",
         "VADS / PayZen"
       ],
-      "links": []
+      "links": [],
+      "details": {
+        "role": {
+          "fr": "Développement complet, seul",
+          "en": "Sole developer, end to end"
+        },
+        "context": {
+          "fr": "Obtenir un virement bancaire par simple lien. Quatre dépôts : l'API Laravel, le front public en PWA installable, un front d'administration et un back-office Appsmith.",
+          "en": "Getting a bank transfer through a plain link. Four repositories: the Laravel API, the installable PWA public front, an admin front and an Appsmith back-office."
+        },
+        "metrics": [
+          {
+            "value": "4",
+            "label": {
+              "fr": "dépôts dans la suite",
+              "en": "repositories in the suite"
+            }
+          },
+          {
+            "value": "8",
+            "label": {
+              "fr": "tailles d'icônes PWA",
+              "en": "PWA icon sizes"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "Front public installable en PWA : manifeste en mode « standalone », verrouillé en portrait, avec un jeu d'icônes de 32 à 512 pixels.",
+            "en": "Installable PWA public front: manifest in standalone display mode, portrait-locked, with an icon set from 32 to 512 pixels."
+          },
+          {
+            "fr": "Service worker écrit à la main plutôt que généré par un plugin : cache versionné et pré-chargement de la coquille applicative.",
+            "en": "Hand-written service worker rather than plugin-generated: versioned cache and app-shell precaching."
+          },
+          {
+            "fr": "Notifications push tentées puis laissées désactivées, et le code le dit explicitement — une capacité à moitié faite est plus dangereuse si elle n'est pas signalée.",
+            "en": "Push notifications attempted then left disabled, and the code says so explicitly — a half-finished capability is more dangerous when unflagged."
+          },
+          {
+            "fr": "Paiement VADS / PayZen : service de signature du formulaire, contrôleur de webhook d'abonnement et middleware vérifiant l'origine des notifications.",
+            "en": "VADS / PayZen payment: form signature service, subscription webhook controller and middleware verifying notification origin."
+          },
+          {
+            "fr": "Internationalisation i18next avec détection de la langue du navigateur.",
+            "en": "i18next internationalisation with browser-language detection."
+          }
+        ],
+        "stack": [
+          "Next.js",
+          "Service Worker",
+          "Web App Manifest",
+          "Laravel",
+          "TypeScript",
+          "Appsmith",
+          "VADS / PayZen"
+        ],
+        "note": {
+          "fr": "La PWA est vérifiée dans le dépôt — `public/manifest.webmanifest` et `public/sw.js` — et non déduite du reste de la stack.",
+          "en": "The PWA is verified in the repository — `public/manifest.webmanifest` and `public/sw.js` — not inferred from the rest of the stack."
+        }
+      }
     },
     {
       "name": "CV ATS Optimizer",
@@ -933,7 +996,7 @@
       ]
     },
     {
-      "name": "Daka GPS",
+      "name": "Navigation GPS multilingue",
       "featured": true,
       "category": "mobile",
       "tagline": {
@@ -953,10 +1016,104 @@
         "Synthèse vocale",
         "Docker"
       ],
-      "links": []
+      "links": [],
+      "details": {
+        "role": {
+          "fr": "Développement mobile et backend, au sein d'une équipe",
+          "en": "Mobile and backend development, within a team"
+        },
+        "context": {
+          "fr": "Application de navigation tour par tour en React Native, avec instructions vocales multilingues, adossée à un backend Express / MongoDB et à deux tableaux de bord web. Projet mené par une équipe de plusieurs développeurs.",
+          "en": "Turn-by-turn navigation app in React Native with multilingual voice guidance, backed by an Express / MongoDB API and two web dashboards. Built by a team of several developers."
+        },
+        "metrics": [
+          {
+            "value": "189",
+            "label": {
+              "fr": "commits signés sur 332",
+              "en": "own commits out of 332"
+            }
+          },
+          {
+            "value": "5",
+            "label": {
+              "fr": "mois de développement",
+              "en": "months of development"
+            }
+          },
+          {
+            "value": "4",
+            "label": {
+              "fr": "variantes d'APK",
+              "en": "APK variants"
+            }
+          },
+          {
+            "value": "2",
+            "label": {
+              "fr": "tableaux de bord web",
+              "en": "web dashboards"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "Guidage tour par tour via Mapbox Navigation, avec caméra suivant la position — un défaut faisait que la caméra ne se mettait à jour que pendant une navigation active.",
+            "en": "Turn-by-turn guidance through Mapbox Navigation, with the camera following position — a defect meant the camera only updated during active navigation."
+          },
+          {
+            "fr": "Support multilingue de l'API Directions de Mapbox : correspondance explicite des langues avec repli, car les instructions revenaient en anglais quel que soit le réglage.",
+            "en": "Multilingual support for Mapbox's Directions API: explicit language mapping with fallback, because instructions came back in English regardless of the setting."
+          },
+          {
+            "fr": "Synthèse vocale hybride : découpage des instructions Mapbox pour combiner enregistrements audio et TTS, avec un moteur de correspondance de phrases adapté aux formulations françaises réelles de Mapbox.",
+            "en": "Hybrid voice output: splitting Mapbox instructions to combine recorded audio and TTS, with a phrase-matching engine adapted to Mapbox's real French phrasings."
+          },
+          {
+            "fr": "Trente formulations manquantes ajoutées pour couvrir tous les modes de transport, dont les directions cardinales du mode piéton.",
+            "en": "Thirty missing phrasings added to cover every transport mode, including the pedestrian mode's cardinal directions."
+          },
+          {
+            "fr": "Chaîne de build Android conteneurisée produisant un APK universel et ses variantes par architecture — arm64-v8a, armeabi-v7a, x86, x86_64.",
+            "en": "Containerised Android build pipeline producing a universal APK plus per-architecture variants — arm64-v8a, armeabi-v7a, x86, x86_64."
+          },
+          {
+            "fr": "Déploiement continu vers un VPS par GitHub Actions, avec versionnage automatique à chaque livraison.",
+            "en": "Continuous deployment to a VPS through GitHub Actions, with automatic versioning on each release."
+          },
+          {
+            "fr": "Backend Express / MongoDB : authentification JWT, connexion Google, géocodage, e-mails transactionnels et médias sur Cloudinary.",
+            "en": "Express / MongoDB backend: JWT authentication, Google sign-in, geocoding, transactional email and Cloudinary media."
+          },
+          {
+            "fr": "Deux tableaux de bord web — administrateur et utilisateur — servis en production par Nginx, avec un mode développement à rechargement à chaud.",
+            "en": "Two web dashboards — admin and user — served in production by Nginx, with a hot-reload development mode."
+          },
+          {
+            "fr": "Résolution des points de recette client et des retours de réunion QA sur plusieurs itérations.",
+            "en": "Resolved client acceptance points and QA meeting feedback across several iterations."
+          }
+        ],
+        "stack": [
+          "React Native",
+          "Mapbox Navigation",
+          "@rnmapbox",
+          "NativeWind",
+          "Express",
+          "MongoDB",
+          "Cloudinary",
+          "Docker",
+          "GitHub Actions",
+          "Nginx"
+        ],
+        "note": {
+          "fr": "Projet d'équipe : 189 des 332 commits du dépôt, le reste étant porté par d'autres développeurs. Le nom du produit et son client ne sont pas cités ici.",
+          "en": "Team project: 189 of the repository's 332 commits, the rest carried by other developers. The product name and its client are not disclosed here."
+        }
+      }
     },
     {
-      "name": "Master Event",
+      "name": "Application événementielle",
       "category": "mobile",
       "tagline": {
         "fr": "Application événementielle, deux implémentations mobiles",
@@ -974,7 +1131,88 @@
         "Supabase",
         "TypeScript"
       ],
-      "links": []
+      "links": [],
+      "details": {
+        "role": {
+          "fr": "Développement complet, seul",
+          "en": "Sole developer, end to end"
+        },
+        "context": {
+          "fr": "Application de gestion d'événement — programme, prestataires, checklists — construite deux fois pour comparer deux approches du mobile sur le même besoin.",
+          "en": "Event management app — schedule, vendors, checklists — built twice to compare two approaches to mobile on the same need."
+        },
+        "metrics": [
+          {
+            "value": "259",
+            "label": {
+              "fr": "commits",
+              "en": "commits"
+            }
+          },
+          {
+            "value": "2",
+            "label": {
+              "fr": "implémentations mobiles",
+              "en": "mobile implementations"
+            }
+          },
+          {
+            "value": "1",
+            "label": {
+              "fr": "développeur",
+              "en": "developer"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "Première implémentation en React Native avec Expo et expo-router, partageant sa base de code avec le web grâce à react-native-web.",
+            "en": "First implementation in React Native with Expo and expo-router, sharing its codebase with the web through react-native-web."
+          },
+          {
+            "fr": "Seconde implémentation en Vue 3 empaquetée par Capacitor pour Android et iOS : rendu natif compilé d'un côté, application web embarquée de l'autre.",
+            "en": "Second implementation in Vue 3 packaged by Capacitor for Android and iOS: compiled native rendering on one side, embedded web app on the other."
+          },
+          {
+            "fr": "Écran de démarrage intelligent qui route selon l'état d'authentification, avec transition de couleur.",
+            "en": "Smart splash screen routing on authentication state, with a colour transition."
+          },
+          {
+            "fr": "Sélecteur de date et heure repensé pour le mobile, au défilement, et confinement de toutes les surcouches à la zone d'écran mobile.",
+            "en": "Date-and-time picker reworked for mobile, scroll-based, and all overlays confined to the mobile viewport."
+          },
+          {
+            "fr": "Supabase : authentification Google OAuth, Edge Functions pour les e-mails transactionnels, et traducteur des messages d'erreur Supabase intégré au store d'authentification.",
+            "en": "Supabase: Google OAuth authentication, Edge Functions for transactional email, and a Supabase error-message translator wired into the auth store."
+          },
+          {
+            "fr": "Déploiement Supabase auto-hébergé, dont la mise au point des politiques RLS.",
+            "en": "Self-hosted Supabase deployment, including getting the RLS policies right."
+          },
+          {
+            "fr": "Système d'icônes SVG unifié — couleurs et tailles homogènes sur l'ensemble des écrans.",
+            "en": "Unified SVG icon system — consistent colours and sizes across every screen."
+          },
+          {
+            "fr": "Choix de stockage des images arbitré et documenté : Base64 contre Supabase Storage.",
+            "en": "Image storage decision made and documented: Base64 versus Supabase Storage."
+          }
+        ],
+        "stack": [
+          "Expo",
+          "React Native",
+          "expo-router",
+          "react-native-web",
+          "Capacitor",
+          "Vue 3",
+          "Supabase",
+          "TypeScript"
+        ],
+        "note": {
+          "fr": "Le nom du produit et son client ne sont pas cités ici. Les deux implémentations existent bien : ce n'est pas un portage partiel mais deux applications mobiles complètes du même produit.",
+          "en": "The product name and its client are not disclosed here. Both implementations genuinely exist: not a partial port but two complete mobile apps of the same product."
+        }
+      }
     },
     {
       "name": "Yada Project",
@@ -990,16 +1228,113 @@
       "tags": [
         "React",
         "Capacitor",
+        "Gradle",
+        "Swift",
         "i18next",
-        "TypeScript",
-        "Vercel"
+        "App Store",
+        "Google Play"
       ],
       "links": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/us/app/yada-project/id6743853813"
+        },
+        {
+          "label": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.project.yada&hl=en-US"
+        },
         {
           "label": "Code",
           "url": "https://github.com/astowny/yada-project-sendgrid-api"
         }
-      ]
+      ],
+      "details": {
+        "role": {
+          "fr": "Développement complet, seul",
+          "en": "Sole developer, end to end"
+        },
+        "context": {
+          "fr": "Application de lecture multilingue empaquetée pour Android et iOS, publiée sur les deux magasins d'applications. Contenu chapitré, surlignage de texte, favoris et boîte à outils.",
+          "en": "Multilingual reading app packaged for Android and iOS and published on both app stores. Chaptered content, text highlighting, bookmarks and a toolbox."
+        },
+        "metrics": [
+          {
+            "value": "2",
+            "label": {
+              "fr": "magasins d'applications",
+              "en": "app stores"
+            }
+          },
+          {
+            "value": "105",
+            "label": {
+              "fr": "commits",
+              "en": "commits"
+            }
+          },
+          {
+            "value": "15",
+            "label": {
+              "fr": "mois de développement",
+              "en": "months of development"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "Publiée sur l'App Store et sur Google Play — build de release signé, keystore et variables d'environnement gérés hors du dépôt.",
+            "en": "Published on both the App Store and Google Play — signed release build, keystore and environment variables kept out of the repository."
+          },
+          {
+            "fr": "Migration de Cordova vers Capacitor, dont le retrait de l'ancien écran de démarrage natif au profit du plugin.",
+            "en": "Migrated from Cordova to Capacitor, including dropping the old native splash screen in favour of the plugin."
+          },
+          {
+            "fr": "Chaîne Android portée sur Gradle 8.6.0, AGP 8.4.0 et Java 21.",
+            "en": "Android toolchain moved to Gradle 8.6.0, AGP 8.4.0 and Java 21."
+          },
+          {
+            "fr": "Correctifs propres à chaque plateforme : sélection de texte sur Android, surlignage et menu contextuel sur iOS, build des favoris sur Android.",
+            "en": "Platform-specific fixes: text selection on Android, highlighting and its context menu on iOS, bookmarks build on Android."
+          },
+          {
+            "fr": "Icônes et écrans de démarrage générés pour les deux plateformes via @capacitor/assets, plutôt que maintenus à la main.",
+            "en": "Icons and splash screens generated for both platforms through @capacitor/assets, rather than maintained by hand."
+          },
+          {
+            "fr": "Plugins natifs Capacitor : partage, barre d'état, écran de démarrage et cycle de vie applicatif.",
+            "en": "Capacitor native plugins: share, status bar, splash screen and app lifecycle."
+          },
+          {
+            "fr": "Internationalisation i18next avec détection de la langue du terminal, et traduction de l'ensemble des chapitres.",
+            "en": "i18next internationalisation with device-language detection, and translation of every chapter."
+          },
+          {
+            "fr": "API de messagerie transactionnelle SendGrid déployée séparément sur Vercel.",
+            "en": "SendGrid transactional email API deployed separately on Vercel."
+          },
+          {
+            "fr": "Suivi de versions jusqu'à la 2.2, chaque publication en magasin exigeant son incrément.",
+            "en": "Version tracking up to 2.2, each store release requiring its own bump."
+          }
+        ],
+        "stack": [
+          "React",
+          "Vite",
+          "Capacitor",
+          "Gradle 8.6",
+          "AGP 8.4",
+          "Java 21",
+          "Swift",
+          "i18next",
+          "SendGrid",
+          "Vercel"
+        ],
+        "note": {
+          "fr": "Le dépôt contient du Swift et du Java : les couches natives ont été touchées, pas seulement la couche web empaquetée.",
+          "en": "The repository contains Swift and Java: the native layers were touched, not just the packaged web layer."
+        }
+      }
     },
     {
       "name": "Prospeneo — Facilogi",
@@ -1018,10 +1353,12 @@
         "en": "Frontend contributions to Facilogi's real-estate CRM: a SaaS platform for transaction management, prospecting and listing syndication, paired with a React Native mobile app published on Google Play — react-native-navigation native navigation, deep links, notifications, secure keychain, fine-grained permissions, calendars and media pickers. Vue 3 / TypeScript work on targeted features, including email address editing, as part of an Econumerica-led subcontracting setup."
       },
       "tags": [
+        "React Native",
+        "Metro",
+        "CocoaPods",
+        "Mapbox",
         "Vue 3",
         "TypeScript",
-        "Sass",
-        "React Native",
         "Google Play"
       ],
       "links": [
@@ -1036,12 +1373,12 @@
       ],
       "details": {
         "role": {
-          "fr": "Contributions frontend, en sous-traitance",
-          "en": "Frontend contributions, as a subcontractor"
+          "fr": "Contributions frontend web et mobile, en sous-traitance",
+          "en": "Web and mobile frontend contributions, as a subcontractor"
         },
         "context": {
-          "fr": "CRM immobilier SaaS de l'éditeur Facilogi : gestion des transactions, prospection terrain et diffusion d'annonces, avec une application mobile compagnon.",
-          "en": "Real-estate SaaS CRM by Facilogi: transaction management, field prospecting and listing syndication, with a companion mobile app."
+          "fr": "CRM immobilier SaaS de l'éditeur Facilogi : gestion des transactions, prospection terrain et diffusion d'annonces. Deux frontends distincts — une application web Vue 3 et une application mobile React Native publiée sur Google Play.",
+          "en": "Real-estate SaaS CRM by Facilogi: transaction management, field prospecting and listing syndication. Two distinct frontends — a Vue 3 web app and a React Native mobile app published on Google Play."
         },
         "metrics": [
           {
@@ -1050,27 +1387,65 @@
               "fr": "plateformes mobiles",
               "en": "mobile platforms"
             }
+          },
+          {
+            "value": "2",
+            "label": {
+              "fr": "frontends distincts",
+              "en": "distinct frontends"
+            }
           }
         ],
         "highlights": [
           {
-            "fr": "Fonctionnalité d'édition d'adresse e-mail sur les fiches contact.",
-            "en": "Email address editing on contact records."
+            "fr": "Correction de l'affichage React Native : styles mobiles, filtres et menu de navigation.",
+            "en": "React Native rendering fixes: mobile styles, filters and navigation menu."
           },
           {
-            "fr": "Base de code Vue 3 / TypeScript partagée entre le web et une application mobile hybride à wrappers natifs.",
-            "en": "Vue 3 / TypeScript codebase shared between web and a hybrid mobile app with native wrappers."
+            "fr": "Surfaces de touche des onglets corrigées — les cibles étaient trop petites pour être atteintes au doigt.",
+            "en": "Fixed tab touch targets — they were too small to hit with a finger."
+          },
+          {
+            "fr": "Appels API redondants sur une carte Mapbox : la carte re-interrogeait l'API bien plus souvent que nécessaire.",
+            "en": "Redundant API calls on a Mapbox map: the map was re-querying the API far more often than needed."
+          },
+          {
+            "fr": "Caméra : prise de photo et envoi depuis l'application mobile.",
+            "en": "Camera: photo capture and upload from the mobile app."
+          },
+          {
+            "fr": "Patches de build iOS et Android, avec du code spécifique par plateforme là où le comportement diverge.",
+            "en": "iOS and Android build patches, with platform-specific code where behaviour diverges."
+          },
+          {
+            "fr": "Dépendances natives : Pods et Podfile côté iOS, plus des patches appliqués directement dans des paquets npm.",
+            "en": "Native dependencies: Pods and Podfile on iOS, plus patches applied directly inside npm packages."
+          },
+          {
+            "fr": "Débogage des appels API sous React Native et Metro, séparément sur iOS et sur Android.",
+            "en": "Debugging API calls under React Native and Metro, separately on iOS and Android."
+          },
+          {
+            "fr": "Gestion des versions applicatives pour les publications.",
+            "en": "App version management for releases."
+          },
+          {
+            "fr": "Côté web Vue 3 / TypeScript : fonctionnalités ciblées, dont l'édition d'adresse e-mail sur les fiches contact.",
+            "en": "On the Vue 3 / TypeScript web side: targeted features, including email address editing on contact records."
           }
         ],
         "stack": [
+          "React Native",
+          "Metro",
+          "CocoaPods",
+          "Mapbox",
           "Vue 3",
           "TypeScript",
-          "Sass",
-          "Mobile hybride"
+          "Sass"
         ],
         "note": {
-          "fr": "Intervention dans un cadre de sous-traitance orchestré par Econumerica, sur un périmètre de fonctionnalités ciblées — pas sur l'ensemble du produit.",
-          "en": "Work delivered under an Econumerica-led subcontracting setup, on targeted features — not on the product as a whole."
+          "fr": "Le produit a deux frontends : le web en Vue 3, le mobile en React Native — rendu natif compilé, pas une application web embarquée. Intervention en sous-traitance orchestrée par Econumerica, sur un périmètre de fonctionnalités et de correctifs ciblés, pas sur l'ensemble du produit.",
+          "en": "The product has two frontends: Vue 3 on the web, React Native on mobile — compiled native rendering, not an embedded web app. Delivered under an Econumerica-led subcontracting setup, on a scope of targeted features and fixes, not the product as a whole."
         }
       }
     },
@@ -1079,8 +1454,7 @@
       "featured": false,
       "category": "client",
       "categories": [
-        "client",
-        "mobile"
+        "client"
       ],
       "tagline": {
         "fr": "Prise de rendez-vous pour praticiens",

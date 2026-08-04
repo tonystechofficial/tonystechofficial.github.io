@@ -224,11 +224,27 @@
     },
     {
       "category": {
+        "fr": "Développement assisté par IA",
+        "en": "AI-assisted development"
+      },
+      "items": [
+        "Claude Code",
+        "Claude API",
+        "MCP (Model Context Protocol)",
+        "Agents & sous-agents",
+        "Skills & hooks",
+        "Prompt engineering",
+        "Gemini API",
+        "OpenAI API",
+        "Whisper"
+      ]
+    },
+    {
+      "category": {
         "fr": "Outils",
         "en": "Tools"
       },
       "items": [
-        "MCP",
         "Make.com",
         "Bubble.io",
         "Appsmith",
@@ -592,7 +608,54 @@
           "label": "Code",
           "url": "https://github.com/astowny/deepfake-detector"
         }
-      ]
+      ],
+      "details": {
+        "role": {
+          "fr": "Développement complet, seul",
+          "en": "Sole developer, end to end"
+        },
+        "context": {
+          "fr": "Modèle de détection de portraits générés ou manipulés, entraîné puis déployé derrière un serveur web.",
+          "en": "A model detecting generated or manipulated face images, trained then deployed behind a web server."
+        },
+        "metrics": [
+          {
+            "value": "723",
+            "label": {
+              "fr": "commits",
+              "en": "commits"
+            }
+          },
+          {
+            "value": "3",
+            "label": {
+              "fr": "points de reprise du modèle",
+              "en": "model checkpoints"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "Entraînement d'un modèle de classification d'images conservé avec ses points de reprise, son état d'entraînement et sa configuration de prétraitement — le modèle est reproductible, pas seulement livré.",
+            "en": "Trained an image-classification model kept with its checkpoints, training state and preprocessing configuration — the model is reproducible, not merely delivered."
+          },
+          {
+            "fr": "Pipeline complet documenté en notebook : prétraitement, entraînement, évaluation et inférence.",
+            "en": "Full pipeline documented in a notebook: preprocessing, training, evaluation and inference."
+          },
+          {
+            "fr": "Mise en ligne derrière un reverse proxy Caddy.",
+            "en": "Deployed behind a Caddy reverse proxy."
+          }
+        ],
+        "stack": [
+          "Python",
+          "PyTorch",
+          "Transformers",
+          "Jupyter",
+          "Caddy"
+        ]
+      }
     },
     {
       "name": "AI Governance — M2 Research",
@@ -617,7 +680,54 @@
           "label": "Notebook",
           "url": "https://github.com/astowny/ai-risk-management-framework-application"
         }
-      ]
+      ],
+      "details": {
+        "role": {
+          "fr": "Mémoire de recherche et implémentation",
+          "en": "Research thesis and implementation"
+        },
+        "context": {
+          "fr": "Mémoire de Master sur les cadres de conformité et d'éthique de l'IA, accompagné d'une implémentation appliquée à un jeu de données de recensement — le terrain classique de l'analyse de biais.",
+          "en": "A Master thesis on AI compliance and ethics frameworks, with an implementation applied to a census dataset — the classic ground for bias analysis."
+        },
+        "metrics": [
+          {
+            "value": "520",
+            "label": {
+              "fr": "commits",
+              "en": "commits"
+            }
+          },
+          {
+            "value": "3",
+            "label": {
+              "fr": "référentiels étudiés",
+              "en": "frameworks studied"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "Étude comparée de trois référentiels : le règlement européen sur l'IA, le NIST AI Risk Management Framework et la norme ISO/IEC 42001.",
+            "en": "Comparative study of three frameworks: the EU AI Act, the NIST AI Risk Management Framework and ISO/IEC 42001."
+          },
+          {
+            "fr": "Application du cadre de gestion des risques à un jeu de données de recensement, sous forme de notebook exécutable.",
+            "en": "Applied the risk-management framework to a census dataset, as a runnable notebook."
+          },
+          {
+            "fr": "Compétence directement mobilisable sur les projets d'IA soumis au règlement européen — classification du risque, documentation, traçabilité.",
+            "en": "A skill directly usable on AI projects subject to the EU regulation — risk classification, documentation, traceability."
+          }
+        ],
+        "stack": [
+          "EU AI Act",
+          "NIST AI RMF",
+          "ISO/IEC 42001",
+          "Python",
+          "Jupyter"
+        ]
+      }
     },
     {
       "name": "EVM Event Indexer",
@@ -768,7 +878,74 @@
           "label": "Code",
           "url": "https://github.com/astowny/cv-ats-optimizer"
         }
-      ]
+      ],
+      "details": {
+        "role": {
+          "fr": "Développement complet, seul",
+          "en": "Sole developer, end to end"
+        },
+        "context": {
+          "fr": "SaaS d'analyse de CV face aux ATS, les logiciels de tri automatique par lesquels passent la plupart des candidatures avant d'être lues par un humain. Produit complet : site public, comptes, analyse, API vendue par clé.",
+          "en": "A SaaS that scores résumés against ATS — the automated screening software most applications pass through before a human reads them. A full product: public site, accounts, analysis, and an API sold by key."
+        },
+        "metrics": [
+          {
+            "value": "330",
+            "label": {
+              "fr": "commits",
+              "en": "commits"
+            }
+          },
+          {
+            "value": "2",
+            "label": {
+              "fr": "services déployés",
+              "en": "deployed services"
+            }
+          },
+          {
+            "value": "1",
+            "label": {
+              "fr": "développeur",
+              "en": "developer"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "API Express structurée en couches : routes d'analyse, d'authentification et de gestion des clés, services séparés (OpenAI, PDF, e-mail), utilitaires de journalisation.",
+            "en": "Layered Express API: analysis, authentication and key-management routes, separate services (OpenAI, PDF, email) and logging utilities."
+          },
+          {
+            "fr": "Distribution en API payante : génération de clés par compte, intergiciel de vérification de clé et limitation de débit — sans quoi une API publique adossée à un modèle payant se vide en une nuit.",
+            "en": "Paid API distribution: per-account key generation, key-check middleware and rate limiting — without which a public API backed by a paid model drains overnight."
+          },
+          {
+            "fr": "Parcours de compte complet : inscription, connexion, mot de passe oublié et réinitialisation, tableau de bord, page de clés d'API et documentation intégrée.",
+            "en": "Full account flow: sign-up, sign-in, forgotten password and reset, dashboard, API-keys page and built-in documentation."
+          },
+          {
+            "fr": "Génération de PDF côté serveur pour restituer le CV optimisé.",
+            "en": "Server-side PDF generation to return the optimised résumé."
+          },
+          {
+            "fr": "Déploiement séparé du front et de l'API — Vercel d'un côté, Render de l'autre — avec conteneurisation Docker et intégration continue GitHub Actions.",
+            "en": "Front and API deployed separately — Vercel on one side, Render on the other — with Docker containerisation and GitHub Actions CI."
+          }
+        ],
+        "stack": [
+          "Node.js",
+          "Express",
+          "React",
+          "Vite",
+          "TailwindCSS",
+          "OpenAI API",
+          "Docker",
+          "GitHub Actions",
+          "Vercel",
+          "Render"
+        ]
+      }
     },
     {
       "name": "SmartQuote GenAI",
@@ -795,7 +972,33 @@
           "label": "Code",
           "url": "https://github.com/astowny/devis-generator-from-gemini"
         }
-      ]
+      ],
+      "details": {
+        "role": {
+          "fr": "Développement complet, seul",
+          "en": "Sole developer, end to end"
+        },
+        "context": {
+          "fr": "Générateur de devis à partir d'une description en langage naturel, avec choix de gabarit et aperçu avant export.",
+          "en": "A quote generator from a natural-language description, with template selection and preview before export."
+        },
+        "highlights": [
+          {
+            "fr": "Sélecteur de gabarits et aperçu du devis rendus comme deux composants distincts, le service Gemini restant isolé.",
+            "en": "Template selector and quote preview built as two separate components, with the Gemini service kept isolated."
+          },
+          {
+            "fr": "Répond à un besoin concret des indépendants : le devis est la première tâche administrative qui coûte du chiffre d'affaires quand elle traîne.",
+            "en": "Answers a concrete freelance need: quoting is the first admin task that costs revenue when it drags on."
+          }
+        ],
+        "stack": [
+          "React",
+          "TypeScript",
+          "Vite",
+          "Gemini API"
+        ]
+      }
     },
     {
       "name": "Product Studio AI",
@@ -864,7 +1067,29 @@
           "label": "Code",
           "url": "https://github.com/astowny/recruitment-sandbox"
         }
-      ]
+      ],
+      "details": {
+        "role": {
+          "fr": "Développement complet, seul",
+          "en": "Sole developer, end to end"
+        },
+        "context": {
+          "fr": "Bac à sable de simulation d'entretien de recrutement, avec agent conversationnel.",
+          "en": "A recruitment-interview simulation sandbox, with a conversational agent."
+        },
+        "highlights": [
+          {
+            "fr": "Agent conversationnel et surface de simulation séparés en deux composants, adossés à un service Gemini isolé.",
+            "en": "Conversational agent and simulation surface split into two components, backed by an isolated Gemini service."
+          }
+        ],
+        "stack": [
+          "React",
+          "TypeScript",
+          "Vite",
+          "Gemini API"
+        ]
+      }
     },
     {
       "name": "Monteur IA",
@@ -887,7 +1112,59 @@
           "label": "Code",
           "url": "https://github.com/astowny/monteur-ia"
         }
-      ]
+      ],
+      "details": {
+        "role": {
+          "fr": "Développement complet, seul",
+          "en": "Sole developer, end to end"
+        },
+        "context": {
+          "fr": "Application de bureau de montage vidéo assisté par IA : transcription automatique, détection des silences, repérage des passages à fort potentiel et découpe, le tout distribué en exécutable unique.",
+          "en": "A desktop AI-assisted video editing app: automatic transcription, silence detection, spotting of high-potential segments and cutting — all shipped as a single executable."
+        },
+        "metrics": [
+          {
+            "value": "80",
+            "label": {
+              "fr": "commits",
+              "en": "commits"
+            }
+          },
+          {
+            "value": "4",
+            "label": {
+              "fr": "documents d'architecture",
+              "en": "architecture documents"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "Service Python structuré : noyau (configuration, journalisation, sécurité), dépôt SQLite, et services métier séparés — transcription Whisper, détection de silences, scoring des passages, pipeline FFmpeg, synchronisation cloud.",
+            "en": "Structured Python service: core (configuration, logging, security), SQLite repository, and separate domain services — Whisper transcription, silence detection, segment scoring, FFmpeg pipeline, cloud sync."
+          },
+          {
+            "fr": "Coque Electron pour l'interface de bureau, adossée au service Python local.",
+            "en": "Electron shell for the desktop interface, backed by the local Python service."
+          },
+          {
+            "fr": "Empaquetage en exécutable unique via PyInstaller, avec spécifications de build dédiées et documentation du runtime.",
+            "en": "Single-executable packaging through PyInstaller, with dedicated build specs and runtime documentation."
+          },
+          {
+            "fr": "Tests unitaires sur les services et documentation de mise en production.",
+            "en": "Unit tests on the services, plus production-readiness documentation."
+          }
+        ],
+        "stack": [
+          "Python",
+          "Whisper",
+          "FFmpeg",
+          "SQLite",
+          "Electron",
+          "PyInstaller"
+        ]
+      }
     },
     {
       "name": "Skilance",
@@ -911,7 +1188,74 @@
           "label": "Live",
           "url": "https://skilance.devanchor.company"
         }
-      ]
+      ],
+      "details": {
+        "role": {
+          "fr": "Développement complet, seul",
+          "en": "Sole developer, end to end"
+        },
+        "context": {
+          "fr": "Marketplace freelance construite sur un modèle inverse de celui du marché : aucune commission sur les missions, un abonnement fixe côté freelance. Client gratuit, freelance gratuit jusqu'à cinq réponses par mois, puis abonnement Pro.",
+          "en": "A freelance marketplace built on the opposite model to the market standard: no commission on assignments, a flat subscription on the freelancer side. Free for clients, free for freelancers up to five bids a month, then a Pro subscription."
+        },
+        "metrics": [
+          {
+            "value": "0 %",
+            "label": {
+              "fr": "de commission",
+              "en": "commission"
+            }
+          },
+          {
+            "value": "3",
+            "label": {
+              "fr": "offres tarifaires",
+              "en": "pricing tiers"
+            }
+          },
+          {
+            "value": "2",
+            "label": {
+              "fr": "langues",
+              "en": "languages"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "Produit complet : publication de projets, profils et classement des freelances, réponses aux projets, messagerie, tableau de bord, abonnement et pages légales.",
+            "en": "Complete product: project posting, freelancer profiles and ranking, bidding, messaging, dashboard, subscription and legal pages."
+          },
+          {
+            "fr": "Internationalisation française et anglaise, y compris les messages d'erreur renvoyés par le backend.",
+            "en": "French and English internationalisation, including backend error messages."
+          },
+          {
+            "fr": "Tableau de bord d'administration auto-hébergé sous Metabase, avec masquage des comptes de démonstration côté API publique.",
+            "en": "Self-hosted Metabase admin dashboard, with demo accounts hidden from the public API."
+          },
+          {
+            "fr": "Blog intégré et chaîne de génération de contenu pour l'acquisition.",
+            "en": "Built-in blog and a content-generation pipeline for acquisition."
+          },
+          {
+            "fr": "Séparation nette entre l'API et le front, déployés indépendamment.",
+            "en": "Clean separation between API and front end, deployed independently."
+          }
+        ],
+        "stack": [
+          "React",
+          "Vite",
+          "Node.js",
+          "i18next",
+          "Metabase",
+          "VPS"
+        ],
+        "note": {
+          "fr": "Produit personnel, en ligne. Le modèle sans commission implique que le revenu ne vient que des abonnements : la plateforme doit d'abord produire un flux de projets suffisant pour que le palier gratuit soit atteint.",
+          "en": "Personal product, live. A commission-free model means revenue comes only from subscriptions: the platform must first generate enough project flow for the free tier to be outgrown."
+        }
+      }
     },
     {
       "name": "Portfolio Builder",
@@ -953,7 +1297,42 @@
           "label": "Code",
           "url": "https://github.com/astowny/infogenius"
         }
-      ]
+      ],
+      "details": {
+        "role": {
+          "fr": "Développement complet, seul",
+          "en": "Sole developer, end to end"
+        },
+        "context": {
+          "fr": "Application transformant une recherche en infographie générée, à partir de l'API Gemini.",
+          "en": "An app turning a search query into a generated infographic, on top of the Gemini API."
+        },
+        "metrics": [
+          {
+            "value": "25",
+            "label": {
+              "fr": "commits",
+              "en": "commits"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "Chaîne complète écran d'accueil, recherche, état de chargement et rendu de l'infographie, avec un service Gemini isolé du reste de l'application.",
+            "en": "Full chain from intro screen to search, loading state and infographic rendering, with a Gemini service kept isolated from the rest of the app."
+          },
+          {
+            "fr": "React et TypeScript sur Vite, sans surcouche inutile.",
+            "en": "React and TypeScript on Vite, with no needless layers."
+          }
+        ],
+        "stack": [
+          "React",
+          "TypeScript",
+          "Vite",
+          "Gemini API"
+        ]
+      }
     },
     {
       "name": "Sites WordPress & E-commerce",
@@ -1000,7 +1379,70 @@
           "label": "Code",
           "url": "https://github.com/astowny/saas-useful-tools"
         }
-      ]
+      ],
+      "details": {
+        "role": {
+          "fr": "Développement complet, seul",
+          "en": "Sole developer, end to end"
+        },
+        "context": {
+          "fr": "Plateforme SaaS multi-outils avec abonnements Stripe et une offre entreprise : quotas par plan, clés d'API, marque blanche, engagement de service et support dédié.",
+          "en": "A multi-tool SaaS platform with Stripe subscriptions and an enterprise tier: per-plan quotas, API keys, white-labelling, service-level commitments and dedicated support."
+        },
+        "metrics": [
+          {
+            "value": "783",
+            "label": {
+              "fr": "commits",
+              "en": "commits"
+            }
+          },
+          {
+            "value": "114",
+            "label": {
+              "fr": "fichiers",
+              "en": "files"
+            }
+          },
+          {
+            "value": "MIT",
+            "label": {
+              "fr": "licence",
+              "en": "licence"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "Facturation par abonnement : webhooks Stripe, routes d'abonnement, configuration des plans et suivi de consommation.",
+            "en": "Subscription billing: Stripe webhooks, subscription routes, plan configuration and usage tracking."
+          },
+          {
+            "fr": "Intergiciel de quota appliquant les limites du plan à chaque appel — le point où la plupart des SaaS se font contourner.",
+            "en": "Quota middleware enforcing plan limits on every call — the exact point where most SaaS products get bypassed."
+          },
+          {
+            "fr": "Offre entreprise séparée en quatre volets : clés d'API dédiées, engagement de service, support et marque blanche.",
+            "en": "Enterprise tier split into four areas: dedicated API keys, service-level commitments, support and white-labelling."
+          },
+          {
+            "fr": "Espace d'administration, gestion des utilisateurs, envoi d'e-mails transactionnels et initialisation de base scriptée.",
+            "en": "Admin area, user management, transactional email and scripted database initialisation."
+          },
+          {
+            "fr": "Documentation d'exploitation fournie avec le produit : guide de déploiement, dépannage, intégration d'un nouvel outil, étude de marché.",
+            "en": "Operations documentation shipped with the product: deployment guide, troubleshooting, adding a new tool, market research."
+          }
+        ],
+        "stack": [
+          "Node.js",
+          "Express",
+          "Stripe",
+          "Docker",
+          "MongoDB",
+          "React"
+        ]
+      }
     },
     {
       "name": "Navigation GPS multilingue",

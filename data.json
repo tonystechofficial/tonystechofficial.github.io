@@ -1198,8 +1198,8 @@
           "en": "Sole developer, end to end"
         },
         "context": {
-          "fr": "Application de gestion d'événement — programme, prestataires, checklists — construite deux fois pour comparer deux approches du mobile sur le même besoin.",
-          "en": "Event management app — schedule, vendors, checklists — built twice to compare two approaches to mobile on the same need."
+          "fr": "Application de gestion d'événement de bout en bout — programme, prestataires, invités, matériel, checklists, équipe — construite seule, du schéma de base de données à la publication sur les stores.",
+          "en": "End-to-end event management app — schedule, vendors, guests, equipment, checklists, team — built solo, from the database schema to store publication."
         },
         "metrics": [
           {

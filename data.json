@@ -1,7 +1,7 @@
 {
   "profile": {
     "name": "Tony Duong",
-    "handle": "astowny",
+    "handle": "tonystechofficial",
     "role": {
       "fr": "Ingénieur Fullstack & IA",
       "en": "Fullstack & AI Engineer"
@@ -23,7 +23,7 @@
     "links": [
       {
         "label": "GitHub",
-        "url": "https://github.com/astowny",
+        "url": "https://github.com/tonystechofficial",
         "icon": "github"
       },
       {
@@ -42,7 +42,7 @@
       }
     },
     {
-      "value": "150+",
+      "value": "105",
       "label": {
         "fr": "dépôts GitHub",
         "en": "GitHub repositories"
@@ -64,8 +64,8 @@
     }
   ],
   "about": {
-    "fr": "Ingénieur Fullstack & IA avec 7 ans d'expérience, à l'aise du cadrage d'architecture jusqu'à la mise en production. Je conçois des plateformes web modernes, des systèmes d'IA (vision, NLP, synthèse vocale), des agents et des architectures décentralisées (Web3), avec une exigence d'architecture propre (hexagonale, DDD), de tests et de maintenabilité. R&D intensive : 150+ dépôts GitHub et 20+ projets cloud déployés. Sensibilité forte à la gouvernance et à la conformité de l'IA (EU AI Act, NIST AI RMF, ISO/IEC 42001).",
-    "en": "Fullstack & AI engineer with 7 years of experience, comfortable from architecture scoping to production deployment. I design modern web platforms, AI systems (vision, NLP, speech synthesis), agents and decentralized architectures (Web3), with a strong emphasis on clean architecture (hexagonal, DDD), testing and maintainability. Intensive R&D: 150+ GitHub repositories and 20+ cloud projects shipped. Strong focus on AI governance and compliance (EU AI Act, NIST AI RMF, ISO/IEC 42001)."
+    "fr": "Ingénieur Fullstack & IA avec 7 ans d'expérience, à l'aise du cadrage d'architecture jusqu'à la mise en production. Je conçois des plateformes web modernes, des systèmes d'IA (vision, NLP, synthèse vocale), des agents et des architectures décentralisées (Web3), avec une exigence d'architecture propre (hexagonale, DDD), de tests et de maintenabilité. R&D intensive : 100+ dépôts GitHub et 20+ projets cloud déployés. Sensibilité forte à la gouvernance et à la conformité de l'IA (EU AI Act, NIST AI RMF, ISO/IEC 42001).",
+    "en": "Fullstack & AI engineer with 7 years of experience, comfortable from architecture scoping to production deployment. I design modern web platforms, AI systems (vision, NLP, speech synthesis), agents and decentralized architectures (Web3), with a strong emphasis on clean architecture (hexagonal, DDD), testing and maintainability. Intensive R&D: 100+ GitHub repositories and 20+ cloud projects shipped. Strong focus on AI governance and compliance (EU AI Act, NIST AI RMF, ISO/IEC 42001)."
   },
   "skills": [
     {

@@ -1,7 +1,7 @@
-# astowny.github.io
+# tonystechofficial.github.io
 
 Portfolio de **Tony Duong** — Ingénieur Fullstack & IA.
-En ligne : https://astowny.github.io
+En ligne : https://tonystechofficial.github.io
 
 Site statique, **zéro build**, déployé sur GitHub Pages. Fond 3D interactif
 (Three.js, réseau de neurones réactif à la souris), bilingue **FR / EN**,

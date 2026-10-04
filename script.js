@@ -102,7 +102,7 @@
     $('#hero-tagline').textContent = t(p.tagline);
     var links = $('#hero-links'); links.innerHTML = '';
     var L = [
-      { icon: 'github', label: 'GitHub', url: 'https://github.com/astowny' },
+      { icon: 'github', label: 'GitHub', url: 'https://github.com/tonystechofficial' },
       { icon: 'mail', label: p.email, url: 'mailto:' + p.email },
       { icon: 'phone', label: p.phone, url: 'tel:' + p.phone.replace(/\s/g, '') },
       { icon: 'pin', label: t(p.location), url: 'https://maps.google.com/?q=Bordeaux' }
@@ -381,7 +381,7 @@
     var c = $('#contact-actions'); c.innerHTML = '';
     var btns = [
       { cls: 'btn btn-primary', label: p.email, url: 'mailto:' + p.email, icon: 'mail' },
-      { cls: 'btn btn-ghost', label: 'GitHub', url: 'https://github.com/astowny', icon: 'github' },
+      { cls: 'btn btn-ghost', label: 'GitHub', url: 'https://github.com/tonystechofficial', icon: 'github' },
       { cls: 'btn btn-ghost', label: p.phone, url: 'tel:' + p.phone.replace(/\s/g, ''), icon: 'phone' }
     ];
     btns.forEach(function (b) {
@@ -522,10 +522,47 @@
     });
   }
 
+  /* ---------- live GitHub repo count (cache 24h, fallback statique) ---------- */
+  function updateRepoCount() {
+    var KEY = 'gh-repos-tonystechofficial';
+    var TS_KEY = 'gh-repos-ts';
+    var now = Date.now();
+    function apply(n) {
+      if (!n) return;
+      var rc = document.getElementById('repo-count');
+      if (rc) rc.textContent = String(n);
+      document.querySelectorAll('#stats .stat').forEach(function (st) {
+        var lbl = st.querySelector('.lbl');
+        if (lbl && /dépôts|repositories/i.test(lbl.textContent)) {
+          var v = st.querySelector('.val');
+          if (v) v.textContent = String(n);
+        }
+      });
+    }
+    try {
+      var cached = parseInt(localStorage.getItem(KEY), 10);
+      var ts = parseInt(localStorage.getItem(TS_KEY), 10);
+      if (cached && ts && (now - ts) < 86400000) { apply(cached); return; }
+    } catch (e) { /* stockage indisponible : on tente le réseau */ }
+    fetch('https://api.github.com/users/tonystechofficial')
+      .then(function (r) { if (!r.ok) throw new Error('gh ' + r.status); return r.json(); })
+      .then(function (u) {
+        if (u && u.public_repos) {
+          apply(u.public_repos);
+          try {
+            localStorage.setItem(KEY, String(u.public_repos));
+            localStorage.setItem(TS_KEY, String(now));
+          } catch (e) { /* ignore */ }
+        }
+      })
+      .catch(function () { /* fallback statique conservé */ });
+  }
+
   /* ---------- boot ---------- */
   function boot(data) {
     DATA = data;
     render();
+    updateRepoCount();
     initScroll();
     initSmoothScroll();
     initMenu();

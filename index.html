@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Tony Duong — Ingénieur Fullstack & IA</title>
 <meta name="description" content="Tony Duong — Ingénieur Fullstack & IA, 7 ans d'expérience. Plateformes web modernes, systèmes d'IA (vision, NLP, TTS), agents et architectures décentralisées (Web3). Bordeaux, France." />
-<meta name="theme-color" content="#0a1413" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a1413'/%3E%3Ctext x='50%25' y='59%25' text-anchor='middle' font-family='ui-monospace,monospace' font-size='30' font-weight='700' fill='%232dd4bf'%3ETD%3C/text%3E%3C/svg%3E" />
+<meta name="theme-color" content="#fff8ef" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff6b5b'/%3E%3Ctext x='50%25' y='59%25' text-anchor='middle' font-family='ui-monospace,monospace' font-size='30' font-weight='700' fill='%23ffffff'%3ETD%3C/text%3E%3C/svg%3E" />
 <meta property="og:title" content="Tony Duong — Ingénieur Fullstack & IA" />
 <meta property="og:description" content="Plateformes web modernes, systèmes d'IA, agents & Web3. 7 ans d'expérience · Bordeaux." />
 <meta property="og:type" content="website" />
@@ -14,13 +14,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="style.css" />
-<script type="importmap">
-{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
-</script>
 </head>
 <body>
-<canvas id="bg-canvas" aria-hidden="true"></canvas>
-<div class="grain" aria-hidden="true"></div>
+<div class="blobs" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 <div class="cursor" id="cursor" aria-hidden="true"></div>
 
 <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
@@ -32,6 +28,9 @@
   </a>
   <nav class="nav" id="nav" aria-label="Sections"></nav>
   <div class="topbar-actions">
+    <button id="mode-toggle" class="pill-btn mode-btn" type="button" aria-pressed="false">
+      <span class="mode-rh-label" data-i18n="mode.rh">👋 Vue simple</span><span class="mode-tech-label" data-i18n="mode.tech">⚙️ Vue technique</span>
+    </button>
     <button id="lang-toggle" class="pill-btn" type="button" aria-label="Switch language">
       <span data-lang-show="fr">FR</span><span class="sep">/</span><span data-lang-show="en" class="muted-pill">EN</span>
     </button>
@@ -57,6 +56,22 @@
     <a href="#about" class="scroll-hint" data-scroll aria-label="Scroll">
       <span class="mouse"><span class="wheel"></span></span>
     </a>
+  </section>
+
+  <!-- NUTSHELL (plain language) -->
+  <section class="section" id="nutshell">
+    <div class="section-head reveal">
+      <span class="section-index">00</span>
+      <h2 class="section-title" data-i18n="nav.nutshell">En bref</h2>
+    </div>
+    <p class="nutshell-intro reveal" data-i18n="nutshell.intro">Pas besoin d'être développeur pour lire ce qui suit. La version technique est à un clic, en haut à droite.</p>
+    <div class="nutshell-grid" id="nutshell-cards"></div>
+    <ul class="facts reveal" id="nutshell-facts"></ul>
+    <div class="glossary reveal">
+      <h3 class="sub-title" data-i18n="nutshell.glossary">Le petit lexique (cliquez sur un mot)</h3>
+      <div class="glossary-terms" id="glossary-terms"></div>
+      <p class="glossary-def" id="glossary-def" aria-live="polite"></p>
+    </div>
   </section>
 
   <!-- ABOUT -->
@@ -142,7 +157,6 @@
   <a href="https://github.com/tonystechofficial/tonystechofficial.github.io" target="_blank" rel="noopener" data-i18n="footer.source">Source</a>
 </footer>
 
-<script type="module" src="bg.js"></script>
 <script src="script.js"></script>
 </body>
 </html>

@@ -5,6 +5,9 @@
   /* ---------- i18n static strings (data-i18n) ---------- */
   var I18N = {
     fr: {
+      'nav.nutshell': 'En bref', 'mode.rh': '👋 Vue simple', 'mode.tech': '⚙️ Vue technique',
+      'nutshell.intro': "Pas besoin d'être développeur pour lire ce qui suit. Envie des détails techniques ? Bouton en haut à droite.",
+      'nutshell.glossary': 'Le petit lexique (cliquez sur un mot)',
       'nav.about': 'Profil', 'nav.skills': 'Compétences', 'nav.experience': 'Expérience',
       'nav.projects': 'Projets', 'nav.education': 'Formation', 'nav.contact': 'Contact',
       'cta.projects': 'Voir les projets', 'cta.contact': 'Me contacter',
@@ -15,6 +18,9 @@
       'footer.built': 'Conçu & codé sur mesure', 'footer.source': 'Source'
     },
     en: {
+      'nav.nutshell': 'In short', 'mode.rh': '👋 Simple view', 'mode.tech': '⚙️ Tech view',
+      'nutshell.intro': "No need to be a developer to read this. Want the technical details? Button at the top right.",
+      'nutshell.glossary': 'Tiny glossary (click a word)',
       'nav.about': 'About', 'nav.skills': 'Skills', 'nav.experience': 'Experience',
       'nav.projects': 'Projects', 'nav.education': 'Education', 'nav.contact': 'Contact',
       'cta.projects': 'View projects', 'cta.contact': 'Get in touch',
@@ -27,6 +33,7 @@
   };
 
   var NAV = [
+    { id: 'nutshell', key: 'nav.nutshell', idx: '00' },
     { id: 'about', key: 'nav.about', idx: '01' },
     { id: 'skills', key: 'nav.skills', idx: '02' },
     { id: 'experience', key: 'nav.experience', idx: '03' },
@@ -46,6 +53,9 @@
   var DATA = null;
   var lang = localStorage.getItem('lang') || (navigator.language || 'fr').slice(0, 2);
   if (lang !== 'en') lang = 'fr';
+  // 'simple' (default, for recruiters / non-tech readers) or 'tech'
+  var mode = localStorage.getItem('mode') === 'tech' ? 'tech' : 'simple';
+  function isTech() { return mode === 'tech'; }
 
   function t(field) { return field && typeof field === 'object' ? (field[lang] || field.fr) : field; }
   function el(tag, cls, html) {
@@ -61,6 +71,7 @@
     renderStaticI18n();
     renderNav();
     renderHero();
+    renderNutshell();
     renderAbout();
     renderSkills();
     renderTimeline();
@@ -71,6 +82,31 @@
     $('#year').textContent = '2026';
     document.documentElement.lang = lang;
     document.body.setAttribute('data-lang', lang);
+    document.body.setAttribute('data-mode', mode);
+    $('#mode-toggle').setAttribute('aria-pressed', isTech() ? 'true' : 'false');
+  }
+
+  function renderNutshell() {
+    var n = DATA.nutshell;
+    var cards = $('#nutshell-cards'); cards.innerHTML = ''; cards.classList.add('reveal-child');
+    n.cards.forEach(function (c, i) {
+      cards.appendChild(el('div', 'nut-card nut-' + i,
+        '<span class="nut-emoji" aria-hidden="true">' + c.emoji + '</span><h3>' + t(c.title) + '</h3><p>' + t(c.text) + '</p>'));
+    });
+    var facts = $('#nutshell-facts'); facts.innerHTML = '';
+    n.facts.forEach(function (f) { facts.appendChild(el('li', null, t(f))); });
+    var terms = $('#glossary-terms'); terms.innerHTML = '';
+    var def = $('#glossary-def'); def.textContent = '';
+    n.glossary.forEach(function (g, i) {
+      var b = el('button', 'term', g.term); b.type = 'button';
+      b.addEventListener('click', function () {
+        terms.querySelectorAll('.term').forEach(function (x) { x.classList.remove('active'); });
+        b.classList.add('active');
+        def.innerHTML = '<strong>' + g.term + '</strong> — ' + t(g.def);
+      });
+      terms.appendChild(b);
+      if (i === 0) b.click();
+    });
   }
 
   function renderStaticI18n() {
@@ -99,7 +135,7 @@
     var parts = p.name.split(' ');
     var last = parts.pop();
     $('#hero-name').innerHTML = parts.join(' ') + ' <span class="grad">' + last + '</span>';
-    $('#hero-tagline').textContent = t(p.tagline);
+    $('#hero-tagline').textContent = t(isTech() ? p.tagline : (p.plainTagline || p.tagline));
     var links = $('#hero-links'); links.innerHTML = '';
     var L = [
       { icon: 'github', label: 'GitHub', url: 'https://github.com/tonystechofficial' },
@@ -128,6 +164,7 @@
     DATA.skills.forEach(function (group) {
       var card = el('div', 'skill-card');
       card.appendChild(el('h3', null, t(group.category)));
+      if (group.plain) card.appendChild(el('p', 'plain skill-plain', t(group.plain)));
       var chips = el('div', 'chips');
       group.items.forEach(function (it) { chips.appendChild(el('span', 'chip', it)); });
       card.appendChild(chips);
@@ -145,6 +182,7 @@
         (job.current ? '<span class="tl-badge">●</span>' : '') +
         '<span class="tl-period">' + t(job.period) + '</span>';
       item.appendChild(head);
+      if (job.plain) item.appendChild(el('p', 'plain tl-plain', t(job.plain)));
       var ul = el('ul', 'tl-bullets');
       t(job.bullets).forEach(function (b) { ul.appendChild(el('li', null, b)); });
       item.appendChild(ul);
@@ -201,6 +239,7 @@
       top.innerHTML = '<span class="project-name">' + pr.name + '</span>' + badge;
       card.appendChild(top);
       if (pr.tagline) card.appendChild(el('div', 'project-tagline', t(pr.tagline)));
+      if (pr.plain) card.appendChild(el('p', 'plain project-plain', t(pr.plain)));
       card.appendChild(el('p', 'project-desc', t(pr.description)));
       var tags = el('div', 'project-tags');
       pr.tags.forEach(function (tg) { tags.appendChild(el('span', null, tg)); });
@@ -472,6 +511,16 @@
   }
 
   /* ---------- language toggle ---------- */
+  function initMode() {
+    $('#mode-toggle').addEventListener('click', function () {
+      mode = isTech() ? 'simple' : 'tech';
+      try { localStorage.setItem('mode', mode); } catch (e) { /* ignore */ }
+      document.body.setAttribute('data-mode', mode);
+      $('#mode-toggle').setAttribute('aria-pressed', isTech() ? 'true' : 'false');
+      renderHero();
+    });
+  }
+
   function initLang() {
     $('#lang-toggle').addEventListener('click', function () {
       lang = lang === 'fr' ? 'en' : 'fr';
@@ -567,7 +616,8 @@
     initSmoothScroll();
     initMenu();
     initLang();
-    initCursor();
+    initMode();
+    // no custom cursor in the light theme: the native one is clearer
     observeReveals();
     // mark above-the-fold hero reveals immediately
     requestAnimationFrame(function () {

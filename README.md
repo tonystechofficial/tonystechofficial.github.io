@@ -3,17 +3,17 @@
 Portfolio de **Tony Duong** — Ingénieur Fullstack & IA.
 En ligne : https://tonystechofficial.github.io
 
-Site statique, **zéro build**, déployé sur GitHub Pages. Fond 3D interactif
-(Three.js, réseau de neurones réactif à la souris), bilingue **FR / EN**,
-animations au scroll, projets filtrables.
+Site statique, **zéro build**, déployé sur GitHub Pages. Thème clair et chaleureux,
+bilingue **FR / EN**, deux lectures : **Vue simple** (par défaut, pour RH et non-tech :
+phrases `plain`, section « En bref », lexique) et **Vue technique** (stack, détails).
+Animations au scroll, projets filtrables.
 
 ## Structure
 
 | Fichier      | Rôle |
 |--------------|------|
 | `index.html` | structure des sections + import map Three.js |
-| `style.css`  | thème teal (repris du CV), glassmorphism, responsive |
-| `bg.js`      | scène 3D Three.js (module ES, via CDN jsDelivr) |
+| `style.css`  | thème clair (crème, corail, soleil, menthe, violet), responsive |
 | `script.js`  | rendu du contenu depuis `data.json`, i18n, filtres, curseur, scroll-spy |
 | `data.json`  | **tout le contenu** (profil, compétences, expérience, projets, formation) |
 
@@ -30,6 +30,7 @@ Ajoute un objet dans `projects` :
   "featured": true,                    // optionnel : badge "Phare"
   "category": "ai",                    // web3 | ai | vision | saas
   "tagline": { "fr": "...", "en": "..." },
+  "plain": { "fr": "Une phrase sans jargon : à quoi ça sert, pour qui.", "en": "..." },
   "description": { "fr": "...", "en": "..." },
   "tags": ["TypeScript", "AI"],
   "links": [
@@ -59,7 +60,5 @@ Aucun workflow nécessaire.
 
 ## Accessibilité / perf
 
-- `prefers-reduced-motion` respecté (3D figée, animations désactivées).
-- Fallback gradient si WebGL indisponible.
-- Rendu 3D mis en pause quand l'onglet est masqué.
-- Curseur custom désactivé sur écrans tactiles.
+- `prefers-reduced-motion` respecté (animations désactivées).
+- Plus de Three.js ni de curseur custom : page plus légère et curseur natif.

@@ -31,7 +31,11 @@
         "url": "mailto:astowny@gmail.com",
         "icon": "mail"
       }
-    ]
+    ],
+    "plainTagline": {
+      "fr": "Je crée des sites, des applications et des outils d'intelligence artificielle qui font gagner du temps aux équipes — et je sais l'expliquer simplement.",
+      "en": "I build websites, apps and artificial-intelligence tools that save teams time — and I can explain them in plain words."
+    }
   },
   "stats": [
     {
@@ -88,7 +92,11 @@
         "Google ADK",
         "Gemini API",
         "Streamlit"
-      ]
+      ],
+      "plain": {
+        "fr": "Faire apprendre à une machine : reconnaître une image, comprendre un texte, parler.",
+        "en": "Teaching machines to recognise images, understand text, speak."
+      }
     },
     {
       "category": {
@@ -100,7 +108,11 @@
         "NIST AI RMF",
         "ISO/IEC 42001",
         "Éthique IA"
-      ]
+      ],
+      "plain": {
+        "fr": "Utiliser l'IA dans les règles : loi européenne, éthique, contrôle des risques.",
+        "en": "Using AI by the rules: EU law, ethics, risk control."
+      }
     },
     {
       "category": {
@@ -117,7 +129,11 @@
         "TypeScript",
         "SASS",
         "TailwindCSS"
-      ]
+      ],
+      "plain": {
+        "fr": "Tout ce que l'utilisateur voit et touche à l'écran.",
+        "en": "Everything the user sees and touches on screen."
+      }
     },
     {
       "category": {
@@ -135,7 +151,11 @@
         "API REST",
         "Microservices",
         "OAuth2"
-      ]
+      ],
+      "plain": {
+        "fr": "La « salle des machines » : calculs, données, sécurité.",
+        "en": "The engine room: logic, data, security."
+      }
     },
     {
       "category": {
@@ -147,7 +167,11 @@
         "DDD",
         "TDD",
         "BDD"
-      ]
+      ],
+      "plain": {
+        "fr": "Organiser un logiciel pour qu'il reste solide et facile à faire évoluer.",
+        "en": "Structuring software so it stays solid and easy to evolve."
+      }
     },
     {
       "category": {
@@ -161,7 +185,11 @@
         "DeFi",
         "Tokenomics",
         "THORChain"
-      ]
+      ],
+      "plain": {
+        "fr": "Les registres numériques partagés derrière les cryptomonnaies.",
+        "en": "The shared digital ledgers behind cryptocurrencies."
+      }
     },
     {
       "category": {
@@ -176,7 +204,11 @@
         "ElasticSearch",
         "Supabase",
         "Firebase"
-      ]
+      ],
+      "plain": {
+        "fr": "Stocker et retrouver l'information de façon fiable.",
+        "en": "Storing and retrieving information reliably."
+      }
     },
     {
       "category": {
@@ -188,7 +220,11 @@
         "Selenium",
         "Apache Spark",
         "Pipelines ETL"
-      ]
+      ],
+      "plain": {
+        "fr": "Collecter automatiquement des données sur le web et les nettoyer.",
+        "en": "Collecting web data automatically and cleaning it up."
+      }
     },
     {
       "category": {
@@ -201,7 +237,11 @@
         "WooCommerce",
         "PHP",
         "SEO"
-      ]
+      ],
+      "plain": {
+        "fr": "Sites vitrines et boutiques en ligne faciles à gérer pour le client.",
+        "en": "Showcase sites and online shops clients can manage themselves."
+      }
     },
     {
       "category": {
@@ -220,7 +260,11 @@
         "Vercel",
         "Cloudflare",
         "VPS"
-      ]
+      ],
+      "plain": {
+        "fr": "Mettre en ligne et garder les services allumés, 24 h/24.",
+        "en": "Putting services online and keeping them up 24/7."
+      }
     },
     {
       "category": {
@@ -237,7 +281,11 @@
         "Gemini API",
         "OpenAI API",
         "Whisper"
-      ]
+      ],
+      "plain": {
+        "fr": "Travailler avec des assistants IA pour livrer plus vite, sans perdre en qualité.",
+        "en": "Working with AI assistants to ship faster without losing quality."
+      }
     },
     {
       "category": {
@@ -250,7 +298,11 @@
         "Appsmith",
         "StackBlitz",
         "Replit"
-      ]
+      ],
+      "plain": {
+        "fr": "Les outils du quotidien pour collaborer et livrer.",
+        "en": "Everyday tools to collaborate and deliver."
+      }
     }
   ],
   "experience": [
@@ -288,7 +340,11 @@
         "Python",
         "TTS",
         "Docker"
-      ]
+      ],
+      "plain": {
+        "fr": "Je dirige la partie technique : je conçois les outils internes, des assistants IA (dont un assistant vocal) et je mets le tout en ligne.",
+        "en": "I lead the technical side: I design internal tools, AI assistants (including a voice assistant) and put it all online."
+      }
     },
     {
       "role": {
@@ -317,7 +373,11 @@
         "TypeScript",
         "Node.js",
         "ElasticSearch"
-      ]
+      ],
+      "plain": {
+        "fr": "En société de conseil, j'ai fait évoluer la plateforme d'une banque en ligne et relu le code de l'équipe.",
+        "en": "At a consulting firm, I evolved an online bank's platform and reviewed the team's code."
+      }
     },
     {
       "role": {
@@ -346,7 +406,11 @@
         "Vuetify",
         "TypeScript",
         "Cybersecurity"
-      ]
+      ],
+      "plain": {
+        "fr": "Chez un éditeur de cybersécurité, j'ai rendu l'interface plus claire et plus agréable, dans une équipe passée de 2 à 10.",
+        "en": "At a cybersecurity software company, I made the interface clearer and nicer to use, in a team that grew from 2 to 10."
+      }
     },
     {
       "role": {
@@ -376,7 +440,11 @@
         "WooCommerce",
         "PHP",
         "SEO"
-      ]
+      ],
+      "plain": {
+        "fr": "Ma propre activité : 7 sites et une boutique en ligne pour des petites entreprises, de la maquette au référencement.",
+        "en": "My own business: 7 websites and an online shop for small businesses, from mockup to search ranking."
+      }
     },
     {
       "role": {
@@ -402,7 +470,11 @@
         "Symfony",
         "Vue.js",
         "Google Apps Script"
-      ]
+      ],
+      "plain": {
+        "fr": "En alternance : maintenance de l'intranet et automatisation de la collecte de candidatures.",
+        "en": "Apprenticeship: maintaining the intranet and automating the collection of job applications."
+      }
     }
   ],
   "projectFilters": [
@@ -430,15 +502,15 @@
     {
       "id": "web3",
       "label": {
-        "fr": "Web3 & DeFi",
-        "en": "Web3 & DeFi"
+        "fr": "Blockchain & finance",
+        "en": "Blockchain & finance"
       }
     },
     {
       "id": "ai",
       "label": {
-        "fr": "Agents IA & LLM",
-        "en": "AI Agents & LLM"
+        "fr": "Intelligence artificielle",
+        "en": "Artificial intelligence"
       }
     },
     {
@@ -451,8 +523,8 @@
     {
       "id": "vision",
       "label": {
-        "fr": "Computer Vision",
-        "en": "Computer Vision"
+        "fr": "Analyse d'images",
+        "en": "Image analysis"
       }
     },
     {
@@ -465,8 +537,8 @@
     {
       "id": "saas",
       "label": {
-        "fr": "SaaS & Produits",
-        "en": "SaaS & Products"
+        "fr": "Produits en ligne",
+        "en": "Online products"
       }
     },
     {
@@ -479,15 +551,15 @@
     {
       "id": "oss",
       "label": {
-        "fr": "Open source",
-        "en": "Open source"
+        "fr": "Contributions publiques",
+        "en": "Public contributions"
       }
     },
     {
       "id": "infra",
       "label": {
-        "fr": "Infra & Observabilité",
-        "en": "Infra & Observability"
+        "fr": "Serveurs & fiabilité",
+        "en": "Servers & reliability"
       }
     }
   ],
@@ -583,6 +655,10 @@
           "fr": "Projet d'équipe : je suis l'auteur de la majorité des commits backend, aux côtés d'autres contributeurs.",
           "en": "Team project: I authored the majority of backend commits, alongside other contributors."
         }
+      },
+      "plain": {
+        "fr": "Une plateforme où les membres d'une communauté votent et décident ensemble, sans chef central, avec sa propre monnaie de récompense.",
+        "en": "A platform where community members vote and decide together, with no central boss, and earn their own reward currency."
       }
     },
     {
@@ -655,6 +731,10 @@
           "Jupyter",
           "Caddy"
         ]
+      },
+      "plain": {
+        "fr": "Un outil qui repère si une photo de visage a été truquée par une IA (« deepfake »).",
+        "en": "A tool that spots whether a face photo was faked by AI (a \"deepfake\")."
       }
     },
     {
@@ -727,6 +807,10 @@
           "Python",
           "Jupyter"
         ]
+      },
+      "plain": {
+        "fr": "Mon mémoire de Master : comment une entreprise utilise l'IA de façon légale, éthique et contrôlée.",
+        "en": "My Master's thesis: how a company can use AI legally, ethically and under control."
       }
     },
     {
@@ -747,7 +831,11 @@
         "TimescaleDB",
         "EVM"
       ],
-      "links": []
+      "links": [],
+      "plain": {
+        "fr": "Un « veilleur » qui enregistre en continu tout ce qui se passe sur six blockchains et le rend consultable.",
+        "en": "A \"watchman\" that continuously records what happens on six blockchains and makes it searchable."
+      }
     },
     {
       "name": "SwapKit Aggregator API",
@@ -765,7 +853,11 @@
         "THORChain",
         "MayaChain"
       ],
-      "links": []
+      "links": [],
+      "plain": {
+        "fr": "Un service qui trouve le meilleur taux pour échanger une cryptomonnaie contre une autre, en une seule étape.",
+        "en": "A service that finds the best rate to swap one cryptocurrency for another, in a single step."
+      }
     },
     {
       "name": "Bank Transfers Suite",
@@ -851,6 +943,10 @@
           "fr": "La PWA est vérifiée dans le dépôt — `public/manifest.webmanifest` et `public/sw.js` — et non déduite du reste de la stack.",
           "en": "The PWA is verified in the repository — `public/manifest.webmanifest` and `public/sw.js` — not inferred from the rest of the stack."
         }
+      },
+      "plain": {
+        "fr": "Tout le système d'une application de virements : le site client, l'outil interne des équipes et le paiement en ligne.",
+        "en": "The whole system behind a money-transfer app: the customer site, the staff back-office and online payment."
       }
     },
     {
@@ -945,6 +1041,10 @@
           "Vercel",
           "Render"
         ]
+      },
+      "plain": {
+        "fr": "Aide les candidats à adapter leur CV pour qu'il passe les filtres automatiques des recruteurs.",
+        "en": "Helps candidates tailor their CV so it gets through recruiters' automatic filters."
       }
     },
     {
@@ -998,6 +1098,10 @@
           "Vite",
           "Gemini API"
         ]
+      },
+      "plain": {
+        "fr": "Rédige un devis professionnel en quelques minutes, avec l'aide de l'IA.",
+        "en": "Writes a professional quote in minutes, with AI help."
       }
     },
     {
@@ -1021,7 +1125,11 @@
           "label": "AI Studio",
           "url": "https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%2212AyZ3MxvglvC2CXzUFNVzzq5uAq5yjhI%22%5D,%22action%22:%22open%22,%22userId%22:%22101201243640611957290%22,%22resourceKeys%22:%7B%7D%7D"
         }
-      ]
+      ],
+      "plain": {
+        "fr": "Transforme une photo de produit prise au téléphone en photo propre, prête pour une boutique en ligne.",
+        "en": "Turns a phone snapshot of a product into a clean, shop-ready photo."
+      }
     },
     {
       "name": "SocialForge",
@@ -1044,7 +1152,11 @@
           "label": "AI Studio",
           "url": "https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%2210A-n1EwyfU_0X8hDwLWDYrOM0DgDsRlm%22%5D,%22action%22:%22open%22,%22userId%22:%22101201243640611957290%22,%22resourceKeys%22:%7B%7D%7D"
         }
-      ]
+      ],
+      "plain": {
+        "fr": "Prépare en un clic des posts et leurs images pour LinkedIn, X et Instagram.",
+        "en": "Drafts posts and matching images for LinkedIn, X and Instagram in one click."
+      }
     },
     {
       "name": "Recruitment Sandbox",
@@ -1089,6 +1201,10 @@
           "Vite",
           "Gemini API"
         ]
+      },
+      "plain": {
+        "fr": "Aide les recruteurs à trier plus vite les candidatures grâce à l'IA.",
+        "en": "Helps recruiters sort applications faster with AI."
       }
     },
     {
@@ -1164,6 +1280,10 @@
           "Electron",
           "PyInstaller"
         ]
+      },
+      "plain": {
+        "fr": "Monte une vidéo à votre place à partir de vos rushs.",
+        "en": "Edits a video for you from your raw footage."
       }
     },
     {
@@ -1255,6 +1375,10 @@
           "fr": "Produit personnel, en ligne. Le modèle sans commission implique que le revenu ne vient que des abonnements : la plateforme doit d'abord produire un flux de projets suffisant pour que le palier gratuit soit atteint.",
           "en": "Personal product, live. A commission-free model means revenue comes only from subscriptions: the platform must first generate enough project flow for the free tier to be outgrown."
         }
+      },
+      "plain": {
+        "fr": "Une place de marché qui met en relation freelances et clients, sans prendre de commission.",
+        "en": "A marketplace connecting freelancers and clients, with no commission taken."
       }
     },
     {
@@ -1274,7 +1398,11 @@
         "Vercel",
         "Web3 / ENS"
       ],
-      "links": []
+      "links": [],
+      "plain": {
+        "fr": "Permet à chacun de créer son site portfolio en quelques clics.",
+        "en": "Lets anyone build their portfolio website in a few clicks."
+      }
     },
     {
       "name": "InfoGenius",
@@ -1332,6 +1460,10 @@
           "Vite",
           "Gemini API"
         ]
+      },
+      "plain": {
+        "fr": "Une plateforme d'articles et d'informations rédigés avec l'aide de l'IA.",
+        "en": "A news and content platform written with AI assistance."
       }
     },
     {
@@ -1352,7 +1484,11 @@
         "PHP",
         "SEO"
       ],
-      "links": []
+      "links": [],
+      "plain": {
+        "fr": "8 sites web livrés à des petites entreprises, dont une boutique en ligne, de la maquette à la mise en ligne.",
+        "en": "8 websites delivered to small businesses, including an online shop, from mockup to launch."
+      }
     },
     {
       "name": "SaaS Useful Tools",
@@ -1442,6 +1578,10 @@
           "MongoDB",
           "React"
         ]
+      },
+      "plain": {
+        "fr": "Une collection de petits outils pratiques pour les créateurs et les développeurs.",
+        "en": "A collection of handy little tools for creators and developers."
       }
     },
     {
@@ -1613,6 +1753,10 @@
           "fr": "Projet d'équipe : 189 des 332 commits du dépôt, le reste étant porté par d'autres développeurs. Le nom du produit et son client ne sont pas cités ici.",
           "en": "Team project: 189 of the repository's 332 commits, the rest carried by other developers. The product name and its client are not disclosed here."
         }
+      },
+      "plain": {
+        "fr": "Un GPS qui parle avec une vraie voix humaine, dans des langues que les GPS classiques ne savent pas parler.",
+        "en": "A GPS that speaks with a real human voice, in languages regular GPS apps can't speak."
       }
     },
     {
@@ -1778,6 +1922,10 @@
           "fr": "Le nom du produit et son client ne sont pas cités ici. L'application livrée est celle sous Capacitor ; la piste Expo est mentionnée comme un choix d'architecture tranché, pas comme une seconde application.",
           "en": "The product name and its client are not disclosed here. The shipped app is the Capacitor one; the Expo track is mentioned as an architecture decision that was settled, not as a second app."
         }
+      },
+      "plain": {
+        "fr": "Une appli mobile pour organiser un événement de A à Z : programme, invités, prestataires, matériel, équipe.",
+        "en": "A mobile app to run an event end to end: schedule, guests, suppliers, equipment, team."
       }
     },
     {
@@ -1950,6 +2098,10 @@
           "fr": "Le dépôt contient du Swift et du Java : les couches natives ont été touchées, pas seulement la couche web empaquetée.",
           "en": "The repository contains Swift and Java: the native layers were touched, not just the packaged web layer."
         }
+      },
+      "plain": {
+        "fr": "Une application multilingue disponible sur Android et iPhone.",
+        "en": "A multilingual app available on Android and iPhone."
       }
     },
     {
@@ -2096,6 +2248,10 @@
           "fr": "Le produit a deux frontends : le web en Vue 3, le mobile en React Native — rendu natif compilé, pas une application web embarquée. Intervention en sous-traitance orchestrée par Econumerica, sur un périmètre de fonctionnalités et de correctifs ciblés, pas sur l'ensemble du produit. Le périmètre allait jusqu'à la mise en ligne : préparer, envoyer et suivre les versions sur les deux stores, en test comme en production.",
           "en": "The product has two frontends: Vue 3 on the web, React Native on mobile — compiled native rendering, not an embedded web app. Delivered under an Econumerica-led subcontracting setup, on a scope of targeted features and fixes, not the product as a whole. The scope reached all the way to release: preparing, submitting and tracking versions on both stores, on test tracks and in production."
         }
+      },
+      "plain": {
+        "fr": "Logiciel pour agences immobilières : suivi des ventes, prospection et publication d'annonces, avec son appli mobile.",
+        "en": "Software for real-estate agencies: sales tracking, prospecting and listing publication, with a mobile app."
       }
     },
     {
@@ -2168,6 +2324,10 @@
           "fr": "Client non nommé à sa demande. Le calendrier repose sur un fork d'une bibliothèque open source : le fork sert de base de build, l'intégration elle-même vivait dans le dépôt du client.",
           "en": "Client not named, at their request. The calendar builds on a fork of an open-source library: the fork is the build base, the integration itself lived in the client's repo."
         }
+      },
+      "plain": {
+        "fr": "Site de réservation en ligne pour des praticiens du bien-être (naturopathes, sophrologues…).",
+        "en": "Online booking site for wellness practitioners."
       }
     },
     {
@@ -2259,6 +2419,10 @@
           "fr": "Dépôt public, 12 contributeurs — le premier en compte 272. Contribution d'équipe, sur un périmètre frontend ciblé.",
           "en": "Public repo, 12 contributors — the top one has 272 commits. Team contribution, on a focused frontend scope."
         }
+      },
+      "plain": {
+        "fr": "Un tableau de bord qui aide les industriels à mesurer et réduire leurs émissions de CO₂.",
+        "en": "A dashboard that helps manufacturers measure and cut their CO₂ emissions."
       }
     },
     {
@@ -2349,6 +2513,10 @@
           "fr": "Les trois PR sont ouvertes et en attente de review — aucune n'est fusionnée à ce jour. Sur #624, 41 des 42 fichiers sont la propagation d'un correctif d'une ligne à des copies oubliées : le fond tient dans un seul fichier Java.",
           "en": "All three PRs are open and awaiting review — none is merged to date. On #624, 41 of the 42 files are the same one-line fix propagated to forgotten copies: the substance is in a single Java file."
         }
+      },
+      "plain": {
+        "fr": "J'ai corrigé des bugs dans le logiciel public d'une blockchain, utilisé par toute sa communauté.",
+        "en": "I fixed bugs in a blockchain's public software, used by its whole community."
       }
     },
     {
@@ -2411,6 +2579,10 @@
           "fr": "PR ouverte depuis octobre 2024, sans retour du mainteneur — le dépôt d'exemples est peu actif. Contribution modeste en volume, mais le bug est réel et vérifié dans le code amont.",
           "en": "PR open since October 2024, no maintainer response — the examples repo is barely maintained. Small in volume, but the bug is real and verified in the upstream code."
         }
+      },
+      "plain": {
+        "fr": "J'ai réparé un outil de paiement en ligne d'un prestataire français, qui plantait sur les serveurs récents.",
+        "en": "I repaired a French payment provider's online payment kit, which crashed on recent servers."
       }
     },
     {
@@ -2497,6 +2669,10 @@
           "PostgreSQL",
           "Redis"
         ]
+      },
+      "plain": {
+        "fr": "J'ai monté et je gère le serveur qui fait tourner les sites et outils de toute une équipe : 21 sites sécurisés.",
+        "en": "I built and run the server hosting a whole team's sites and tools: 21 secure websites."
       }
     },
     {
@@ -2586,6 +2762,10 @@
           "fr": "Le déclenchement au push sur un environnement où un client teste en continu est un choix assumé, à condition d'une barrière de qualité locale AVANT le commit : le dernier moment utile pour attraper une erreur est là, pas après.",
           "en": "Push-triggered deployment to an environment where a client tests continuously is a deliberate choice, on one condition: a local quality gate BEFORE the commit — the last useful moment to catch a mistake is there, not after."
         }
+      },
+      "plain": {
+        "fr": "Chaque modification du code part automatiquement en test puis en ligne, sans manipulation manuelle risquée.",
+        "en": "Every code change goes to testing then live automatically, with no risky manual steps."
       }
     },
     {
@@ -2677,6 +2857,10 @@
           "fr": "Client non nommé. Le principe est transposable à toute charte : la source reste éditable et versionnée, le PDF n'est qu'une projection.",
           "en": "Client not named. The approach transfers to any brand: the source stays editable and versioned, the PDF is only a projection."
         }
+      },
+      "plain": {
+        "fr": "Des rapports clients générés automatiquement, aux couleurs du client, toujours à jour.",
+        "en": "Client reports generated automatically, in the client's brand colours, always up to date."
       }
     },
     {
@@ -2757,6 +2941,10 @@
           "Bash",
           "Python"
         ]
+      },
+      "plain": {
+        "fr": "Mesure ce que coûte réellement l'usage d'un assistant IA par une équipe de développeurs.",
+        "en": "Measures what an AI coding assistant really costs a dev team."
       }
     },
     {
@@ -2830,6 +3018,10 @@
           "fr": "Dépôt privé, contenu propriétaire : présenté ici comme méthode, pas comme code ouvert.",
           "en": "Private repository, proprietary content: presented here as a method, not as open code."
         }
+      },
+      "plain": {
+        "fr": "Une base de notes organisée pour qu'une IA s'y retrouve, et qui se transforme en PDF ou en cours.",
+        "en": "A note library organised so an AI can find its way, and that turns into PDFs or courses."
       }
     }
   ],
@@ -2929,6 +3121,112 @@
       "Guitar",
       "Teaching",
       "Problem solving"
+    ]
+  },
+  "nutshell": {
+    "cards": [
+      {
+        "emoji": "🛠️",
+        "title": {
+          "fr": "Ce que je fais",
+          "en": "What I do"
+        },
+        "text": {
+          "fr": "Je transforme une idée ou un besoin métier en outil numérique qui marche : site, application mobile, logiciel interne, assistant IA.",
+          "en": "I turn an idea or a business need into a working digital tool: website, mobile app, internal software, AI assistant."
+        }
+      },
+      {
+        "emoji": "🤝",
+        "title": {
+          "fr": "Comment je travaille",
+          "en": "How I work"
+        },
+        "text": {
+          "fr": "J'écoute d'abord, je pose les bonnes questions, puis je livre par petites étapes visibles. Pas de jargon en réunion.",
+          "en": "I listen first, ask the right questions, then deliver in small visible steps. No jargon in meetings."
+        }
+      },
+      {
+        "emoji": "🚀",
+        "title": {
+          "fr": "Ce que ça vous apporte",
+          "en": "What you get"
+        },
+        "text": {
+          "fr": "Un profil autonome de bout en bout : de la discussion avec le métier jusqu'à la mise en ligne et au suivi.",
+          "en": "Someone autonomous end to end: from talking with the business to going live and follow-up."
+        }
+      }
+    ],
+    "facts": [
+      {
+        "fr": "7 ans d'expérience, en entreprise, en freelance et comme associé",
+        "en": "7 years of experience: in-house, freelance and as a partner"
+      },
+      {
+        "fr": "Master « Chef de projet IA & Big Data »",
+        "en": "MSc \"AI & Big Data Project Manager\""
+      },
+      {
+        "fr": "Formateur : 5 formations données sur l'IA et le web",
+        "en": "Trainer: 5 courses taught on AI and the web"
+      },
+      {
+        "fr": "Basé à Bordeaux · ouvert au télétravail",
+        "en": "Based in Bordeaux · open to remote"
+      }
+    ],
+    "glossary": [
+      {
+        "term": "Fullstack",
+        "def": {
+          "fr": "Je m'occupe à la fois de ce qu'on voit à l'écran et de ce qui tourne en coulisses.",
+          "en": "I handle both what you see on screen and what runs behind the scenes."
+        }
+      },
+      {
+        "term": "IA / LLM",
+        "def": {
+          "fr": "Des programmes qui comprennent et rédigent du texte, comme ChatGPT.",
+          "en": "Programs that understand and write text, like ChatGPT."
+        }
+      },
+      {
+        "term": "API",
+        "def": {
+          "fr": "Une « prise » qui permet à deux logiciels de se parler.",
+          "en": "A \"socket\" that lets two pieces of software talk."
+        }
+      },
+      {
+        "term": "Web3 / Blockchain",
+        "def": {
+          "fr": "Un registre numérique partagé et infalsifiable, base des cryptomonnaies.",
+          "en": "A shared, tamper-proof digital ledger, the basis of cryptocurrencies."
+        }
+      },
+      {
+        "term": "DevOps",
+        "def": {
+          "fr": "Mettre un logiciel en ligne et le garder allumé, automatiquement.",
+          "en": "Putting software online and keeping it running, automatically."
+        }
+      },
+      {
+        "term": "SaaS",
+        "def": {
+          "fr": "Un logiciel qu'on utilise dans le navigateur, par abonnement.",
+          "en": "Software you use in the browser, by subscription."
+        }
+      },
+      {
+        "term": "Open source",
+        "def": {
+          "fr": "Du code public que tout le monde peut lire et améliorer.",
+          "en": "Public code anyone can read and improve."
+        }
+      }
     ]
   }
 }

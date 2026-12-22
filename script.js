@@ -216,7 +216,7 @@
   }
 
   function isLive(pr) {
-    return !!(pr.links && pr.links.some(function (l) { return /live/i.test(l.label); }));
+    return !!(pr.links && pr.links.some(function (l) { return /live/i.test(t(l.label)); }));
   }
 
   // a project may belong to several families — e.g. a client mission that is also a mobile app
@@ -254,8 +254,8 @@
       if (pr.links && pr.links.length) {
         var lk = el('div', 'project-links');
         pr.links.forEach(function (l) {
-          var isLive = /live/i.test(l.label);
-          var a = el('a', isLive ? 'live' : null, l.label + ' ' + ICONS.ext);
+          var isLive = /live/i.test(t(l.label));
+          var a = el('a', isLive ? 'live' : null, t(l.label) + ' ' + ICONS.ext);
           a.href = l.url; a.target = '_blank'; a.rel = 'noopener';
           lk.appendChild(a);
         });
@@ -394,7 +394,7 @@
     if (pr.links && pr.links.length) {
       var lw = el('div', 'pd-links');
       pr.links.forEach(function (l) {
-        var a = el('a', null, l.label + ' ' + ICONS.ext);
+        var a = el('a', null, t(l.label) + ' ' + ICONS.ext);
         a.href = l.url; a.target = '_blank'; a.rel = 'noopener';
         lw.appendChild(a);
       });

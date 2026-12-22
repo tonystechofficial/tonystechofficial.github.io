@@ -980,6 +980,164 @@
       }
     },
     {
+      "name": "Formation IA & automatisation",
+      "category": "ai",
+      "categories": [
+        "saas"
+      ],
+      "tagline": {
+        "fr": "Plateforme de formation en ligne",
+        "en": "Online training platform"
+      },
+      "plain": {
+        "fr": "Mon site de formation à l'IA pour débutants : chaque leçon est expliquée en vidéo, avec des quiz, et chacun reprend là où il s'est arrêté. Accès sur invitation.",
+        "en": "My AI training site for beginners: each lesson is explained on video, with quizzes, and learners pick up where they left off. By invitation."
+      },
+      "description": {
+        "fr": "Plateforme de cours sur Cloudflare (Workers, D1, R2, données en Europe) : diapositives avec vidéo en bulle, auto-évaluation, quiz, avis écrit ou audio, espace formateur et studio d'enregistrement.",
+        "en": "Course platform on Cloudflare (Workers, D1, R2, data in the EU): slides with a video bubble, self-assessment, quizzes, written or spoken feedback, trainer area and recording studio."
+      },
+      "tags": [
+        "TypeScript",
+        "Cloudflare Workers",
+        "D1",
+        "R2"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://tonystech-formations.tonystechofficial.workers.dev"
+        }
+      ],
+      "details": {
+        "role": {
+          "fr": "Conception, développement et enseignement, seul",
+          "en": "Sole designer, developer and teacher"
+        },
+        "context": {
+          "fr": "J'enseigne l'IA et l'automatisation à des débutants. Ce site leur permet de suivre les modules à leur rythme, et me montre où ils bloquent.",
+          "en": "I teach AI and automation to beginners. This site lets them follow the modules at their own pace, and shows me where they get stuck."
+        },
+        "metrics": [
+          {
+            "value": "61",
+            "label": {
+              "fr": "tests automatisés",
+              "en": "automated tests"
+            }
+          },
+          {
+            "value": "UE",
+            "label": {
+              "fr": "hébergement des données",
+              "en": "data hosting"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "Lecteur de cours : la vidéo s'enchaîne d'une diapositive à l'autre et reprend à la seconde près, sur n'importe quel appareil.",
+            "en": "Course player: video flows from slide to slide and resumes to the second, on any device."
+          },
+          {
+            "fr": "Studio intégré pour enregistrer une vidéo par diapositive, avec téléprompteur.",
+            "en": "Built-in studio to record one video per slide, with a teleprompter."
+          },
+          {
+            "fr": "Respect de la vie privée : seuls des événements d'apprentissage choisis à l'avance sont enregistrés, jamais les frappes ni les mouvements de souris.",
+            "en": "Privacy by design: only a fixed list of learning events is stored, never keystrokes or mouse moves."
+          }
+        ],
+        "stack": [
+          "TypeScript",
+          "Cloudflare Workers",
+          "D1",
+          "R2",
+          "Vitest",
+          "Bun"
+        ]
+      }
+    },
+    {
+      "name": "Field notes (blog)",
+      "category": "oss",
+      "tagline": {
+        "fr": "Blog technique bilingue",
+        "en": "Bilingual engineering blog"
+      },
+      "plain": {
+        "fr": "Mon blog, en français et en anglais, où je raconte de vrais problèmes rencontrés et comment je les ai résolus. Par exemple : un GPS qui annonçait l'arrivée 814 mètres trop tôt.",
+        "en": "My blog, in French and English, where I tell real problems I ran into and how I solved them. For example: a GPS that announced the arrival 814 metres too early."
+      },
+      "description": {
+        "fr": "Notes de terrain tirées de mesures faites en production : agents de code, blockchain, serveurs, sécurité, applications mobiles. Site statique Astro.",
+        "en": "Field notes from measurements made in production: coding agents, blockchain, servers, security, mobile apps. Static Astro site."
+      },
+      "tags": [
+        "Astro",
+        "Markdown",
+        "i18n"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://tonyduong-blog.vercel.app/fr/"
+        },
+        {
+          "label": {
+            "fr": "Article GPS",
+            "en": "GPS post"
+          },
+          "url": "https://tonyduong-blog.vercel.app/fr/blog/the-arrival-814-metres-too-early/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/tonystechofficial/blog"
+        }
+      ],
+      "details": {
+        "role": {
+          "fr": "Rédaction et développement",
+          "en": "Writing and development"
+        },
+        "context": {
+          "fr": "Chaque article part d'un problème réel : un chiffre, une commande, une panne reproduite avant d'être expliquée. Les clients y restent anonymes.",
+          "en": "Each post starts from a real problem: a number, a command, a failure reproduced before it was explained. Clients stay anonymous."
+        },
+        "metrics": [
+          {
+            "value": "17",
+            "label": {
+              "fr": "articles",
+              "en": "posts"
+            }
+          },
+          {
+            "value": "2",
+            "label": {
+              "fr": "langues",
+              "en": "languages"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "Télémétrie d'une application GPS : retrouver un trajet dans les données, reproduire le défaut, le corriger.",
+            "en": "Telemetry in a GPS app: find a trip in the data, reproduce the defect, fix it."
+          },
+          {
+            "fr": "Ce que coûte une session avec un agent de code, mesuré.",
+            "en": "What a session with a coding agent costs, measured."
+          }
+        ],
+        "stack": [
+          "Astro",
+          "Markdown",
+          "Vercel"
+        ]
+      }
+    },
+    {
       "name": "DAO Universalis",
       "featured": true,
       "category": "web3",

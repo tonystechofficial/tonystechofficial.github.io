@@ -348,6 +348,46 @@
     },
     {
       "role": {
+        "fr": "Fondateur & Développeur Freelance",
+        "en": "Founder & Freelance Developer"
+      },
+      "company": "Tony's Tech",
+      "period": {
+        "fr": "Mars 2020 — Aujourd'hui",
+        "en": "Mar. 2020 — Present"
+      },
+      "bullets": {
+        "fr": [
+          "Produits en ligne : Réclame ton vol (calcul d'indemnité EU261 et lettre de réclamation), md-pad (éditeur Markdown public, Cloudflare Workers + D1), RAG Quest et Angular Quest (jeux d'apprentissage, Angular).",
+          "Open source : WPress Restore (sauvegardes WordPress de toute taille), Open Receptionist (standard téléphonique IA), Open Pipeline (suivi commercial, Cloudflare).",
+          "Sites clients : 7 sites vitrines et une boutique e-commerce sous WordPress (Elementor, WooCommerce, thèmes sur-mesure).",
+          "Cycle de projet complet : cadrage, UI, développement, SEO, hébergement, suivi de production."
+        ],
+        "en": [
+          "Live products: Réclame ton vol (EU261 flight compensation calculator and claim letter), md-pad (public Markdown editor, Cloudflare Workers + D1), RAG Quest and Angular Quest (learning games, Angular).",
+          "Open source: WPress Restore (WordPress backups of any size), Open Receptionist (AI phone receptionist), Open Pipeline (sales tracking, Cloudflare).",
+          "Client sites: 7 showcase websites and an e-commerce store on WordPress (Elementor, WooCommerce, custom themes).",
+          "Full project cycle: scoping, UI, development, SEO, hosting, production monitoring."
+        ]
+      },
+      "tags": [
+        "TypeScript",
+        "Angular",
+        "Cloudflare Workers",
+        "AI Agents",
+        "WordPress",
+        "WooCommerce",
+        "PHP",
+        "SEO"
+      ],
+      "plain": {
+        "fr": "Mon auto-entreprise, que je mène en parallèle d'Econumerica. J'ai commencé par 7 sites et une boutique en ligne pour des petites entreprises. Aujourd'hui, je crée aussi mes propres outils : un site gratuit pour réclamer l'indemnité d'un vol retardé, un standard téléphonique tenu par une IA, un outil de sauvegarde de sites et des jeux pour apprendre l'IA et le développement web.",
+        "en": "My own business, which I run alongside Econumerica. I started with 7 websites and an online shop for small businesses. Today I also build my own tools: a free site to claim compensation for a delayed flight, an AI phone receptionist, a website backup tool and games that teach AI and web development."
+      },
+      "current": true
+    },
+    {
+      "role": {
         "fr": "Développeur JavaScript",
         "en": "JavaScript Developer"
       },
@@ -410,40 +450,6 @@
       "plain": {
         "fr": "Chez un éditeur de cybersécurité, j'ai rendu l'interface plus claire et plus agréable, dans une équipe passée de 2 à 10.",
         "en": "At a cybersecurity software company, I made the interface clearer and nicer to use, in a team that grew from 2 to 10."
-      }
-    },
-    {
-      "role": {
-        "fr": "Développeur Freelance",
-        "en": "Freelance Developer"
-      },
-      "company": "Tony's Tech",
-      "period": {
-        "fr": "Mars 2020 — Oct. 2023",
-        "en": "Mar. 2020 — Oct. 2023"
-      },
-      "bullets": {
-        "fr": [
-          "7 sites vitrines et une plateforme e-commerce sous WordPress (Elementor, WooCommerce, JS/PHP).",
-          "Thèmes & templates sur-mesure, intégration WooCommerce (paiement, catalogue, tunnel d'achat).",
-          "Cycle de projet complet : UI, dev, SEO, hébergement, suivi de production."
-        ],
-        "en": [
-          "7 showcase websites and an e-commerce platform on WordPress (Elementor, WooCommerce, JS/PHP).",
-          "Custom themes & templates, WooCommerce integration (payment, catalog, checkout funnel).",
-          "Full project cycle: UI, dev, SEO, hosting, production monitoring."
-        ]
-      },
-      "tags": [
-        "WordPress",
-        "Elementor",
-        "WooCommerce",
-        "PHP",
-        "SEO"
-      ],
-      "plain": {
-        "fr": "Ma propre activité : 7 sites et une boutique en ligne pour des petites entreprises, de la maquette au référencement.",
-        "en": "My own business: 7 websites and an online shop for small businesses, from mockup to search ranking."
       }
     },
     {

@@ -527,20 +527,6 @@
       }
     },
     {
-      "id": "vision",
-      "label": {
-        "fr": "Analyse d'images",
-        "en": "Image analysis"
-      }
-    },
-    {
-      "id": "design",
-      "label": {
-        "fr": "Design & documents",
-        "en": "Design & documents"
-      }
-    },
-    {
       "id": "saas",
       "label": {
         "fr": "Produits en ligne",
@@ -570,6 +556,421 @@
     }
   ],
   "projects": [
+    {
+      "name": "Réclame ton vol",
+      "featured": true,
+      "category": "saas",
+      "categories": [
+        "oss"
+      ],
+      "tagline": {
+        "fr": "Indemnisation des vols retardés (EU261)",
+        "en": "Flight delay compensation (EU261)"
+      },
+      "plain": {
+        "fr": "Votre vol a eu du retard ou a été annulé ? Ce site gratuit calcule ce que la compagnie vous doit (jusqu'à 600 €) et écrit la lettre de réclamation.",
+        "en": "Flight delayed or cancelled? This free site works out what the airline owes you (up to €600) and writes the claim letter."
+      },
+      "description": {
+        "fr": "Calculateur d'indemnité EU261 / UK261 et générateur de lettres, entièrement dans le navigateur : aucune donnée envoyée, aucun traceur.",
+        "en": "EU261 / UK261 compensation calculator and letter generator, entirely in the browser: no data sent, no tracker."
+      },
+      "tags": [
+        "TypeScript",
+        "Vite",
+        "Vitest",
+        "Cloudflare Pages"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://reclametonvol.pages.dev"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/tonystechofficial/reclametonvol"
+        }
+      ],
+      "details": {
+        "role": {
+          "fr": "Conception et développement, seul",
+          "en": "Sole designer and developer"
+        },
+        "context": {
+          "fr": "Les agences d'indemnisation gardent une part de la somme due au passager. Cet outil donne de quoi réclamer seul : le montant exact, une lettre qui cite les bons articles, puis les étapes et les dates si la compagnie ne répond pas.",
+          "en": "Claim agencies keep a share of what the passenger is owed. This tool gives people what they need to claim alone: the exact amount, a letter citing the right articles, then the next steps and dates if the airline does not reply."
+        },
+        "metrics": [
+          {
+            "value": "80",
+            "label": {
+              "fr": "tests automatisés",
+              "en": "automated tests"
+            }
+          },
+          {
+            "value": "0 %",
+            "label": {
+              "fr": "de commission",
+              "en": "commission"
+            }
+          },
+          {
+            "value": "0",
+            "label": {
+              "fr": "donnée envoyée",
+              "en": "data sent"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "Règles de droit traduites en code testé : territoire couvert, paliers de distance, réductions, effet de la cause annoncée.",
+            "en": "Legal rules turned into tested code: covered territory, distance bands, reductions, effect of the stated cause."
+          },
+          {
+            "fr": "Lettre de réclamation en français ou en anglais, puis mise en demeure.",
+            "en": "Claim letter in French or English, then a formal notice."
+          },
+          {
+            "fr": "Tout se passe dans le navigateur : ni serveur, ni cookie, ni compte.",
+            "en": "Everything runs in the browser: no server, no cookie, no account."
+          }
+        ],
+        "stack": [
+          "TypeScript",
+          "Vite",
+          "Vitest",
+          "Bun",
+          "Cloudflare Pages"
+        ]
+      }
+    },
+    {
+      "name": "Open Receptionist",
+      "featured": true,
+      "category": "ai",
+      "categories": [
+        "oss"
+      ],
+      "tagline": {
+        "fr": "Standard téléphonique IA",
+        "en": "AI phone receptionist"
+      },
+      "plain": {
+        "fr": "Une IA qui répond au téléphone à la place d'un artisan ou d'une petite entreprise, prend le rendez-vous et envoie un récapitulatif au patron.",
+        "en": "An AI that answers the phone for a tradesperson or small business, books the appointment and sends the owner a recap."
+      },
+      "description": {
+        "fr": "Réceptionniste vocal en français : qualification de l'appelant, créneaux réels de l'agenda, réservation, SMS et e-mail. La plateforme vocale est remplaçable.",
+        "en": "French-speaking voice receptionist: caller qualification, real calendar slots, booking, SMS and email. The voice platform is replaceable."
+      },
+      "tags": [
+        "AI Agents",
+        "Vapi",
+        "Cloudflare Workers",
+        "D1"
+      ],
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/tonystechofficial/open-receptionist"
+        }
+      ],
+      "details": {
+        "role": {
+          "fr": "Conception et développement, seul",
+          "en": "Sole designer and developer"
+        },
+        "context": {
+          "fr": "Une petite entreprise perd des clients quand personne ne décroche. L'agent se présente comme une IA, comprend la demande, propose deux créneaux réels et réserve celui choisi.",
+          "en": "A small business loses customers when nobody picks up. The agent says it is an AI, understands the request, offers two real slots and books the chosen one."
+        },
+        "metrics": [
+          {
+            "value": "279",
+            "label": {
+              "fr": "tests automatisés",
+              "en": "automated tests"
+            }
+          },
+          {
+            "value": "MIT",
+            "label": {
+              "fr": "licence",
+              "en": "licence"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "La base de données est la source de vérité : on peut changer de plateforme vocale sans toucher au cœur.",
+            "en": "The database is the source of truth: the voice platform can be swapped without touching the core."
+          },
+          {
+            "fr": "Garde-fous contre les abus et les coûts : durée d'appel limitée, filtrage des appels, alerte en cas d'afflux.",
+            "en": "Guards against abuse and cost: capped call length, call screening, flood alert."
+          },
+          {
+            "fr": "Confirmation par SMS à l'appelant, récapitulatif par e-mail au patron, contrôle quotidien des envois en échec.",
+            "en": "SMS confirmation to the caller, email recap to the owner, daily check for failed messages."
+          }
+        ],
+        "stack": [
+          "JavaScript",
+          "Vapi",
+          "Cloudflare Workers",
+          "D1",
+          "Cal.com",
+          "Twilio",
+          "Resend"
+        ]
+      }
+    },
+    {
+      "name": "Open Pipeline",
+      "category": "saas",
+      "categories": [
+        "oss"
+      ],
+      "tagline": {
+        "fr": "Suivi commercial pour indépendants",
+        "en": "Sales tracking for solo businesses"
+      },
+      "plain": {
+        "fr": "Un tableau pour suivre ses clients et prospects sans en oublier un seul : chaque matin, un e-mail rappelle qui recontacter.",
+        "en": "A board to track clients and prospects without forgetting anyone: every morning, an email says who to get back to."
+      },
+      "description": {
+        "fr": "CRM pour une personne sur l'offre gratuite de Cloudflare : affaires par étape, prochaine action obligatoire, entrées automatiques depuis l'agenda, le standard IA, un formulaire ou un CSV.",
+        "en": "One-person CRM on the Cloudflare free tier: deals by stage, mandatory next action, automatic intake from the calendar, the AI receptionist, a form or a CSV."
+      },
+      "tags": [
+        "Cloudflare Workers",
+        "D1",
+        "CRM"
+      ],
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/tonystechofficial/open-pipeline"
+        }
+      ],
+      "details": {
+        "role": {
+          "fr": "Conception et développement, seul",
+          "en": "Sole designer and developer"
+        },
+        "context": {
+          "fr": "L'outil que j'utilise pour mon activité, publié en open source. Une seule règle contre l'oubli : toute affaire ouverte a une prochaine action et une date.",
+          "en": "The tool I use for my own business, released as open source. One rule against forgetting: every open deal has a next action and a date."
+        },
+        "metrics": [
+          {
+            "value": "91",
+            "label": {
+              "fr": "tests automatisés",
+              "en": "automated tests"
+            }
+          },
+          {
+            "value": "4",
+            "label": {
+              "fr": "sources d'entrée",
+              "en": "intake sources"
+            }
+          },
+          {
+            "value": "0",
+            "label": {
+              "fr": "dépendance",
+              "en": "dependencies"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "Contacts rapprochés par téléphone puis par e-mail, pour ne jamais saisir deux fois la même personne.",
+            "en": "Contacts matched by phone then email, so the same person is never entered twice."
+          },
+          {
+            "fr": "Application privée et réception des données séparées en deux services, chaque entrée ayant sa propre preuve d'authenticité.",
+            "en": "Private app and data intake split into two services, each entry point with its own proof of authenticity."
+          },
+          {
+            "fr": "Données hébergées en Europe et suppression automatique des contacts inactifs depuis trois ans.",
+            "en": "Data hosted in Europe, and contacts inactive for three years deleted automatically."
+          }
+        ],
+        "stack": [
+          "JavaScript",
+          "Cloudflare Workers",
+          "D1",
+          "Cloudflare Access",
+          "Resend"
+        ]
+      }
+    },
+    {
+      "name": "WPress Restore",
+      "category": "oss",
+      "tagline": {
+        "fr": "Extension WordPress de sauvegarde",
+        "en": "WordPress backup plugin"
+      },
+      "plain": {
+        "fr": "Une extension gratuite qui sauvegarde un site WordPress et le remet en ligne, même quand il est très lourd.",
+        "en": "A free plugin that backs up a WordPress site and brings it back, even a very large one."
+      },
+      "description": {
+        "fr": "Crée et restaure les sauvegardes .wpress (All-in-One WP Migration) de toute taille, par petites étapes qui contournent les limites d'envoi et de durée de PHP.",
+        "en": "Creates and restores .wpress backups (All-in-One WP Migration) of any size, in small steps that avoid upload and PHP time limits."
+      },
+      "tags": [
+        "PHP",
+        "WordPress",
+        "MySQL",
+        "Docker"
+      ],
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/tonystechofficial/wpress-restore"
+        },
+        {
+          "label": "Releases",
+          "url": "https://github.com/tonystechofficial/wpress-restore/releases/latest"
+        }
+      ],
+      "details": {
+        "role": {
+          "fr": "Conception et développement, seul",
+          "en": "Sole designer and developer"
+        },
+        "context": {
+          "fr": "Restaurer un gros site WordPress bute souvent sur la taille d'envoi ou le temps d'exécution de l'hébergeur. Cette extension découpe le travail et reprend là où elle s'est arrêtée.",
+          "en": "Restoring a large WordPress site often hits the host's upload size or execution time. This plugin splits the work and resumes where it stopped."
+        },
+        "metrics": [
+          {
+            "value": "2,3 Go",
+            "label": {
+              "fr": "archive restaurée en test",
+              "en": "archive restored in testing"
+            }
+          },
+          {
+            "value": "GPL",
+            "label": {
+              "fr": "licence",
+              "en": "licence"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "Vérification de la sauvegarde avant toute écriture, puis bascule de la base en une seule étape.",
+            "en": "Backup checked before anything is written, then the database is switched in one step."
+          },
+          {
+            "fr": "Envoi par morceaux avec reprise après coupure ; sauvegardes compressées et chiffrées prises en charge.",
+            "en": "Chunked upload that resumes after an interruption; compressed and encrypted backups supported."
+          },
+          {
+            "fr": "Testé de bout en bout entre plusieurs versions de MySQL et de MariaDB, et avec l'extension d'origine.",
+            "en": "Tested end to end across several MySQL and MariaDB versions, and against the original plugin."
+          }
+        ],
+        "stack": [
+          "PHP",
+          "WordPress",
+          "MySQL",
+          "MariaDB",
+          "Docker"
+        ]
+      }
+    },
+    {
+      "name": "RAG Quest & Angular Quest",
+      "category": "ai",
+      "categories": [
+        "oss"
+      ],
+      "tagline": {
+        "fr": "Jeux d'apprentissage",
+        "en": "Learning games"
+      },
+      "plain": {
+        "fr": "Deux jeux gratuits pour apprendre en s'amusant : l'un explique comment une IA retrouve et utilise l'information, l'autre enseigne le développement web moderne.",
+        "en": "Two free games to learn by playing: one shows how an AI finds and uses information, the other teaches modern web development."
+      },
+      "description": {
+        "fr": "34 quêtes interactives sur les données, le NLP, le RAG et Angular moderne. Tout tourne dans le navigateur, sans compte ni serveur.",
+        "en": "34 interactive quests on data, NLP, RAG and modern Angular. Everything runs in the browser, with no account and no server."
+      },
+      "tags": [
+        "Angular",
+        "TypeScript",
+        "RAG",
+        "NLP"
+      ],
+      "links": [
+        {
+          "label": "Live · RAG",
+          "url": "https://rag-quest.vercel.app"
+        },
+        {
+          "label": "Live · Angular",
+          "url": "https://angular-quest-game.vercel.app"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/tonystechofficial/rag-quest"
+        }
+      ],
+      "details": {
+        "role": {
+          "fr": "Conception et développement, seul",
+          "en": "Sole designer and developer"
+        },
+        "context": {
+          "fr": "Prolongement de mon activité de formateur : chaque quête fait manipuler une notion, puis l'explique et donne ce qu'il faut retenir.",
+          "en": "An extension of my work as a trainer: each quest lets you handle a concept, then explains it and gives the takeaway."
+        },
+        "metrics": [
+          {
+            "value": "34",
+            "label": {
+              "fr": "quêtes",
+              "en": "quests"
+            }
+          },
+          {
+            "value": "2",
+            "label": {
+              "fr": "jeux en ligne",
+              "en": "live games"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "RAG Quest : découpage de documents, recherche de passages et chasse aux hallucinations, calculés en direct.",
+            "en": "RAG Quest: document chunking, passage retrieval and hallucination hunting, computed live."
+          },
+          {
+            "fr": "Angular Quest : les notions d'Angular moderne apprises sur le vrai code de RAG Quest.",
+            "en": "Angular Quest: modern Angular concepts learned on the real RAG Quest codebase."
+          }
+        ],
+        "stack": [
+          "Angular",
+          "TypeScript",
+          "Vitest",
+          "Vercel"
+        ]
+      }
+    },
     {
       "name": "DAO Universalis",
       "featured": true,
@@ -670,7 +1071,7 @@
     {
       "name": "Deep Fake Detector",
       "featured": false,
-      "category": "vision",
+      "category": "ai",
       "tagline": {
         "fr": "Computer Vision — CNN",
         "en": "Computer Vision — CNN"
@@ -688,7 +1089,7 @@
       "links": [
         {
           "label": "Code",
-          "url": "https://github.com/astowny/deepfake-detector"
+          "url": "https://github.com/tonystechofficial/deepfake-detector"
         }
       ],
       "details": {
@@ -764,7 +1165,7 @@
       "links": [
         {
           "label": "Notebook",
-          "url": "https://github.com/astowny/ai-risk-management-framework-application"
+          "url": "https://github.com/tonystechofficial/ai-risk-management-framework-application"
         }
       ],
       "details": {
@@ -817,52 +1218,6 @@
       "plain": {
         "fr": "Mon mémoire de Master : comment une entreprise utilise l'IA de façon légale, éthique et contrôlée.",
         "en": "My Master's thesis: how a company can use AI legally, ethically and under control."
-      }
-    },
-    {
-      "name": "EVM Event Indexer",
-      "category": "web3",
-      "tagline": {
-        "fr": "Indexeur multi-chaînes",
-        "en": "Multi-chain indexer"
-      },
-      "description": {
-        "fr": "Indexeur d'événements EVM construit from-scratch (BSC, Ethereum, Polygon, Arbitrum, Base, Avalanche), stockage Postgres + TimescaleDB, exposition via une API Hono monétisée.",
-        "en": "EVM event indexer built from scratch (BSC, Ethereum, Polygon, Arbitrum, Base, Avalanche), Postgres + TimescaleDB storage, exposed through a monetized Hono API."
-      },
-      "tags": [
-        "TypeScript",
-        "Hono",
-        "Postgres",
-        "TimescaleDB",
-        "EVM"
-      ],
-      "links": [],
-      "plain": {
-        "fr": "Un « veilleur » qui enregistre en continu tout ce qui se passe sur six blockchains et le rend consultable.",
-        "en": "A \"watchman\" that continuously records what happens on six blockchains and makes it searchable."
-      }
-    },
-    {
-      "name": "SwapKit Aggregator API",
-      "category": "web3",
-      "tagline": {
-        "fr": "DEX cross-chain",
-        "en": "Cross-chain DEX"
-      },
-      "description": {
-        "fr": "API d'agrégation DEX cross-chain : un seul quote & execute, swap natif BTC ↔ ETH via THORChain & MayaChain.",
-        "en": "Cross-chain DEX aggregation API: a single quote & execute, native BTC ↔ ETH swap via THORChain & MayaChain."
-      },
-      "tags": [
-        "TypeScript",
-        "THORChain",
-        "MayaChain"
-      ],
-      "links": [],
-      "plain": {
-        "fr": "Un service qui trouve le meilleur taux pour échanger une cryptomonnaie contre une autre, en une seule étape.",
-        "en": "A service that finds the best rate to swap one cryptocurrency for another, in a single step."
       }
     },
     {
@@ -956,523 +1311,6 @@
       }
     },
     {
-      "name": "CV ATS Optimizer",
-      "category": "ai",
-      "tagline": {
-        "fr": "Optimisation CV face aux ATS",
-        "en": "ATS-aware résumé optimizer"
-      },
-      "description": {
-        "fr": "Outil IA pour optimiser les CV face aux ATS (Applicant Tracking Systems).",
-        "en": "AI tool to optimize résumés against ATS (Applicant Tracking Systems)."
-      },
-      "tags": [
-        "JavaScript",
-        "AI",
-        "Tooling"
-      ],
-      "links": [
-        {
-          "label": "Live",
-          "url": "https://cv-ats-optimizer.vercel.app"
-        },
-        {
-          "label": "Code",
-          "url": "https://github.com/astowny/cv-ats-optimizer"
-        }
-      ],
-      "details": {
-        "role": {
-          "fr": "Développement complet, seul",
-          "en": "Sole developer, end to end"
-        },
-        "context": {
-          "fr": "SaaS d'analyse de CV face aux ATS, les logiciels de tri automatique par lesquels passent la plupart des candidatures avant d'être lues par un humain. Produit complet : site public, comptes, analyse, API vendue par clé.",
-          "en": "A SaaS that scores résumés against ATS — the automated screening software most applications pass through before a human reads them. A full product: public site, accounts, analysis, and an API sold by key."
-        },
-        "metrics": [
-          {
-            "value": "330",
-            "label": {
-              "fr": "commits",
-              "en": "commits"
-            }
-          },
-          {
-            "value": "2",
-            "label": {
-              "fr": "services déployés",
-              "en": "deployed services"
-            }
-          },
-          {
-            "value": "1",
-            "label": {
-              "fr": "développeur",
-              "en": "developer"
-            }
-          }
-        ],
-        "highlights": [
-          {
-            "fr": "API Express structurée en couches : routes d'analyse, d'authentification et de gestion des clés, services séparés (OpenAI, PDF, e-mail), utilitaires de journalisation.",
-            "en": "Layered Express API: analysis, authentication and key-management routes, separate services (OpenAI, PDF, email) and logging utilities."
-          },
-          {
-            "fr": "Distribution en API payante : génération de clés par compte, intergiciel de vérification de clé et limitation de débit — sans quoi une API publique adossée à un modèle payant se vide en une nuit.",
-            "en": "Paid API distribution: per-account key generation, key-check middleware and rate limiting — without which a public API backed by a paid model drains overnight."
-          },
-          {
-            "fr": "Parcours de compte complet : inscription, connexion, mot de passe oublié et réinitialisation, tableau de bord, page de clés d'API et documentation intégrée.",
-            "en": "Full account flow: sign-up, sign-in, forgotten password and reset, dashboard, API-keys page and built-in documentation."
-          },
-          {
-            "fr": "Génération de PDF côté serveur pour restituer le CV optimisé.",
-            "en": "Server-side PDF generation to return the optimised résumé."
-          },
-          {
-            "fr": "Déploiement séparé du front et de l'API — Vercel d'un côté, Render de l'autre — avec conteneurisation Docker et intégration continue GitHub Actions.",
-            "en": "Front and API deployed separately — Vercel on one side, Render on the other — with Docker containerisation and GitHub Actions CI."
-          }
-        ],
-        "stack": [
-          "Node.js",
-          "Express",
-          "React",
-          "Vite",
-          "TailwindCSS",
-          "OpenAI API",
-          "Docker",
-          "GitHub Actions",
-          "Vercel",
-          "Render"
-        ]
-      },
-      "plain": {
-        "fr": "Aide les candidats à adapter leur CV pour qu'il passe les filtres automatiques des recruteurs.",
-        "en": "Helps candidates tailor their CV so it gets through recruiters' automatic filters."
-      }
-    },
-    {
-      "name": "SmartQuote GenAI",
-      "category": "ai",
-      "tagline": {
-        "fr": "Générateur de devis (Gemini)",
-        "en": "Quote generator (Gemini)"
-      },
-      "description": {
-        "fr": "Générateur de devis intelligent avec sélection de templates et assistance IA à la rédaction.",
-        "en": "Smart quote generator with template selection and AI-assisted writing."
-      },
-      "tags": [
-        "Gemini",
-        "Productivity",
-        "Applet"
-      ],
-      "links": [
-        {
-          "label": "AI Studio",
-          "url": "https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221M6T42oeW_FXhr7rSq5ZYykoX-Lt4a_W3%22%5D,%22action%22:%22open%22,%22userId%22:%22101201243640611957290%22,%22resourceKeys%22:%7B%7D%7D"
-        },
-        {
-          "label": "Code",
-          "url": "https://github.com/astowny/devis-generator-from-gemini"
-        }
-      ],
-      "details": {
-        "role": {
-          "fr": "Développement complet, seul",
-          "en": "Sole developer, end to end"
-        },
-        "context": {
-          "fr": "Générateur de devis à partir d'une description en langage naturel, avec choix de gabarit et aperçu avant export.",
-          "en": "A quote generator from a natural-language description, with template selection and preview before export."
-        },
-        "highlights": [
-          {
-            "fr": "Sélecteur de gabarits et aperçu du devis rendus comme deux composants distincts, le service Gemini restant isolé.",
-            "en": "Template selector and quote preview built as two separate components, with the Gemini service kept isolated."
-          },
-          {
-            "fr": "Répond à un besoin concret des indépendants : le devis est la première tâche administrative qui coûte du chiffre d'affaires quand elle traîne.",
-            "en": "Answers a concrete freelance need: quoting is the first admin task that costs revenue when it drags on."
-          }
-        ],
-        "stack": [
-          "React",
-          "TypeScript",
-          "Vite",
-          "Gemini API"
-        ]
-      },
-      "plain": {
-        "fr": "Rédige un devis professionnel en quelques minutes, avec l'aide de l'IA.",
-        "en": "Writes a professional quote in minutes, with AI help."
-      }
-    },
-    {
-      "name": "Product Studio AI",
-      "category": "ai",
-      "tagline": {
-        "fr": "Édition photo produit (Gemini)",
-        "en": "Product photo editing (Gemini)"
-      },
-      "description": {
-        "fr": "Édition photo professionnelle et nettoyage de photos produit, propulsé par Gemini 2.5 Flash Image.",
-        "en": "Professional photo editing and product photo cleanup, powered by Gemini 2.5 Flash Image."
-      },
-      "tags": [
-        "Gemini",
-        "Image",
-        "Applet"
-      ],
-      "links": [
-        {
-          "label": "AI Studio",
-          "url": "https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%2212AyZ3MxvglvC2CXzUFNVzzq5uAq5yjhI%22%5D,%22action%22:%22open%22,%22userId%22:%22101201243640611957290%22,%22resourceKeys%22:%7B%7D%7D"
-        }
-      ],
-      "plain": {
-        "fr": "Transforme une photo de produit prise au téléphone en photo propre, prête pour une boutique en ligne.",
-        "en": "Turns a phone snapshot of a product into a clean, shop-ready photo."
-      }
-    },
-    {
-      "name": "SocialForge",
-      "category": "ai",
-      "tagline": {
-        "fr": "Contenu social cross-platform",
-        "en": "Cross-platform social content"
-      },
-      "description": {
-        "fr": "Générateur de contenu cross-platform : drafts de posts + images dédiées pour LinkedIn, X et Instagram.",
-        "en": "Cross-platform content generator: post drafts + dedicated images for LinkedIn, X and Instagram."
-      },
-      "tags": [
-        "Gemini",
-        "Social",
-        "Applet"
-      ],
-      "links": [
-        {
-          "label": "AI Studio",
-          "url": "https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%2210A-n1EwyfU_0X8hDwLWDYrOM0DgDsRlm%22%5D,%22action%22:%22open%22,%22userId%22:%22101201243640611957290%22,%22resourceKeys%22:%7B%7D%7D"
-        }
-      ],
-      "plain": {
-        "fr": "Prépare en un clic des posts et leurs images pour LinkedIn, X et Instagram.",
-        "en": "Drafts posts and matching images for LinkedIn, X and Instagram in one click."
-      }
-    },
-    {
-      "name": "Recruitment Sandbox",
-      "category": "ai",
-      "tagline": {
-        "fr": "IA générative pour le recrutement",
-        "en": "Generative AI for hiring"
-      },
-      "description": {
-        "fr": "Outil génératif d'IA pour le recrutement et le tri de candidatures.",
-        "en": "Generative AI tool for recruitment and candidate screening."
-      },
-      "tags": [
-        "TypeScript",
-        "AI",
-        "HR"
-      ],
-      "links": [
-        {
-          "label": "Code",
-          "url": "https://github.com/astowny/recruitment-sandbox"
-        }
-      ],
-      "details": {
-        "role": {
-          "fr": "Développement complet, seul",
-          "en": "Sole developer, end to end"
-        },
-        "context": {
-          "fr": "Bac à sable de simulation d'entretien de recrutement, avec agent conversationnel.",
-          "en": "A recruitment-interview simulation sandbox, with a conversational agent."
-        },
-        "highlights": [
-          {
-            "fr": "Agent conversationnel et surface de simulation séparés en deux composants, adossés à un service Gemini isolé.",
-            "en": "Conversational agent and simulation surface split into two components, backed by an isolated Gemini service."
-          }
-        ],
-        "stack": [
-          "React",
-          "TypeScript",
-          "Vite",
-          "Gemini API"
-        ]
-      },
-      "plain": {
-        "fr": "Aide les recruteurs à trier plus vite les candidatures grâce à l'IA.",
-        "en": "Helps recruiters sort applications faster with AI."
-      }
-    },
-    {
-      "name": "Monteur IA",
-      "category": "ai",
-      "tagline": {
-        "fr": "Montage vidéo assisté par IA",
-        "en": "AI-assisted video editing"
-      },
-      "description": {
-        "fr": "Outil de montage vidéo assisté par IA.",
-        "en": "AI-assisted video editing tool."
-      },
-      "tags": [
-        "Python",
-        "AI",
-        "Video"
-      ],
-      "links": [
-        {
-          "label": "Code",
-          "url": "https://github.com/astowny/monteur-ia"
-        }
-      ],
-      "details": {
-        "role": {
-          "fr": "Développement complet, seul",
-          "en": "Sole developer, end to end"
-        },
-        "context": {
-          "fr": "Application de bureau de montage vidéo assisté par IA : transcription automatique, détection des silences, repérage des passages à fort potentiel et découpe, le tout distribué en exécutable unique.",
-          "en": "A desktop AI-assisted video editing app: automatic transcription, silence detection, spotting of high-potential segments and cutting — all shipped as a single executable."
-        },
-        "metrics": [
-          {
-            "value": "80",
-            "label": {
-              "fr": "commits",
-              "en": "commits"
-            }
-          },
-          {
-            "value": "4",
-            "label": {
-              "fr": "documents d'architecture",
-              "en": "architecture documents"
-            }
-          }
-        ],
-        "highlights": [
-          {
-            "fr": "Service Python structuré : noyau (configuration, journalisation, sécurité), dépôt SQLite, et services métier séparés — transcription Whisper, détection de silences, scoring des passages, pipeline FFmpeg, synchronisation cloud.",
-            "en": "Structured Python service: core (configuration, logging, security), SQLite repository, and separate domain services — Whisper transcription, silence detection, segment scoring, FFmpeg pipeline, cloud sync."
-          },
-          {
-            "fr": "Coque Electron pour l'interface de bureau, adossée au service Python local.",
-            "en": "Electron shell for the desktop interface, backed by the local Python service."
-          },
-          {
-            "fr": "Empaquetage en exécutable unique via PyInstaller, avec spécifications de build dédiées et documentation du runtime.",
-            "en": "Single-executable packaging through PyInstaller, with dedicated build specs and runtime documentation."
-          },
-          {
-            "fr": "Tests unitaires sur les services et documentation de mise en production.",
-            "en": "Unit tests on the services, plus production-readiness documentation."
-          }
-        ],
-        "stack": [
-          "Python",
-          "Whisper",
-          "FFmpeg",
-          "SQLite",
-          "Electron",
-          "PyInstaller"
-        ]
-      },
-      "plain": {
-        "fr": "Monte une vidéo à votre place à partir de vos rushs.",
-        "en": "Edits a video for you from your raw footage."
-      }
-    },
-    {
-      "name": "Skilance",
-      "featured": true,
-      "category": "saas",
-      "tagline": {
-        "fr": "Marketplace freelance — 0% commission",
-        "en": "Freelance marketplace — 0% fee"
-      },
-      "description": {
-        "fr": "Marketplace freelance à 0 % de commission, sur un modèle d'abonnement plat.",
-        "en": "Freelance marketplace with 0% commission, on a flat subscription model."
-      },
-      "tags": [
-        "JavaScript",
-        "Marketplace",
-        "SaaS"
-      ],
-      "links": [
-        {
-          "label": "Live",
-          "url": "https://skilance.devanchor.company"
-        }
-      ],
-      "details": {
-        "role": {
-          "fr": "Développement complet, seul",
-          "en": "Sole developer, end to end"
-        },
-        "context": {
-          "fr": "Marketplace freelance construite sur un modèle inverse de celui du marché : aucune commission sur les missions, un abonnement fixe côté freelance. Client gratuit, freelance gratuit jusqu'à cinq réponses par mois, puis abonnement Pro.",
-          "en": "A freelance marketplace built on the opposite model to the market standard: no commission on assignments, a flat subscription on the freelancer side. Free for clients, free for freelancers up to five bids a month, then a Pro subscription."
-        },
-        "metrics": [
-          {
-            "value": "0 %",
-            "label": {
-              "fr": "de commission",
-              "en": "commission"
-            }
-          },
-          {
-            "value": "3",
-            "label": {
-              "fr": "offres tarifaires",
-              "en": "pricing tiers"
-            }
-          },
-          {
-            "value": "2",
-            "label": {
-              "fr": "langues",
-              "en": "languages"
-            }
-          }
-        ],
-        "highlights": [
-          {
-            "fr": "Produit complet : publication de projets, profils et classement des freelances, réponses aux projets, messagerie, tableau de bord, abonnement et pages légales.",
-            "en": "Complete product: project posting, freelancer profiles and ranking, bidding, messaging, dashboard, subscription and legal pages."
-          },
-          {
-            "fr": "Internationalisation française et anglaise, y compris les messages d'erreur renvoyés par le backend.",
-            "en": "French and English internationalisation, including backend error messages."
-          },
-          {
-            "fr": "Tableau de bord d'administration auto-hébergé sous Metabase, avec masquage des comptes de démonstration côté API publique.",
-            "en": "Self-hosted Metabase admin dashboard, with demo accounts hidden from the public API."
-          },
-          {
-            "fr": "Blog intégré et chaîne de génération de contenu pour l'acquisition.",
-            "en": "Built-in blog and a content-generation pipeline for acquisition."
-          },
-          {
-            "fr": "Séparation nette entre l'API et le front, déployés indépendamment.",
-            "en": "Clean separation between API and front end, deployed independently."
-          }
-        ],
-        "stack": [
-          "React",
-          "Vite",
-          "Node.js",
-          "i18next",
-          "Metabase",
-          "VPS"
-        ],
-        "note": {
-          "fr": "Produit personnel, en ligne. Le modèle sans commission implique que le revenu ne vient que des abonnements : la plateforme doit d'abord produire un flux de projets suffisant pour que le palier gratuit soit atteint.",
-          "en": "Personal product, live. A commission-free model means revenue comes only from subscriptions: the platform must first generate enough project flow for the free tier to be outgrown."
-        }
-      },
-      "plain": {
-        "fr": "Une place de marché qui met en relation freelances et clients, sans prendre de commission.",
-        "en": "A marketplace connecting freelancers and clients, with no commission taken."
-      }
-    },
-    {
-      "name": "Portfolio Builder",
-      "category": "saas",
-      "tagline": {
-        "fr": "Builder Next.js 15",
-        "en": "Next.js 15 builder"
-      },
-      "description": {
-        "fr": "Builder de portfolios niche-curated : Next.js 15 + Postgres + Vercel, templates Default & Minimal, angle ENS / Web3.",
-        "en": "Niche-curated portfolio builder: Next.js 15 + Postgres + Vercel, Default & Minimal templates, ENS / Web3 angle."
-      },
-      "tags": [
-        "Next.js 15",
-        "Postgres",
-        "Vercel",
-        "Web3 / ENS"
-      ],
-      "links": [],
-      "plain": {
-        "fr": "Permet à chacun de créer son site portfolio en quelques clics.",
-        "en": "Lets anyone build their portfolio website in a few clicks."
-      }
-    },
-    {
-      "name": "InfoGenius",
-      "category": "saas",
-      "tagline": {
-        "fr": "Plateforme contenu IA",
-        "en": "AI content platform"
-      },
-      "description": {
-        "fr": "Plateforme d'information / contenu propulsée par IA.",
-        "en": "AI-powered information / content platform."
-      },
-      "tags": [
-        "TypeScript",
-        "AI",
-        "SaaS"
-      ],
-      "links": [
-        {
-          "label": "Code",
-          "url": "https://github.com/astowny/infogenius"
-        }
-      ],
-      "details": {
-        "role": {
-          "fr": "Développement complet, seul",
-          "en": "Sole developer, end to end"
-        },
-        "context": {
-          "fr": "Application transformant une recherche en infographie générée, à partir de l'API Gemini.",
-          "en": "An app turning a search query into a generated infographic, on top of the Gemini API."
-        },
-        "metrics": [
-          {
-            "value": "25",
-            "label": {
-              "fr": "commits",
-              "en": "commits"
-            }
-          }
-        ],
-        "highlights": [
-          {
-            "fr": "Chaîne complète écran d'accueil, recherche, état de chargement et rendu de l'infographie, avec un service Gemini isolé du reste de l'application.",
-            "en": "Full chain from intro screen to search, loading state and infographic rendering, with a Gemini service kept isolated from the rest of the app."
-          },
-          {
-            "fr": "React et TypeScript sur Vite, sans surcouche inutile.",
-            "en": "React and TypeScript on Vite, with no needless layers."
-          }
-        ],
-        "stack": [
-          "React",
-          "TypeScript",
-          "Vite",
-          "Gemini API"
-        ]
-      },
-      "plain": {
-        "fr": "Une plateforme d'articles et d'informations rédigés avec l'aide de l'IA.",
-        "en": "A news and content platform written with AI assistance."
-      }
-    },
-    {
       "name": "Sites WordPress & E-commerce",
       "category": "saas",
       "tagline": {
@@ -1494,100 +1332,6 @@
       "plain": {
         "fr": "8 sites web livrés à des petites entreprises, dont une boutique en ligne, de la maquette à la mise en ligne.",
         "en": "8 websites delivered to small businesses, including an online shop, from mockup to launch."
-      }
-    },
-    {
-      "name": "SaaS Useful Tools",
-      "category": "saas",
-      "tagline": {
-        "fr": "Boîte à outils SaaS",
-        "en": "SaaS toolbox"
-      },
-      "description": {
-        "fr": "Boîte à outils SaaS — utilitaires divers pour devs et créateurs.",
-        "en": "SaaS toolbox — assorted utilities for developers and creators."
-      },
-      "tags": [
-        "JavaScript",
-        "SaaS",
-        "Tools"
-      ],
-      "links": [
-        {
-          "label": "Live",
-          "url": "https://saas-useful-tools.vercel.app"
-        },
-        {
-          "label": "Code",
-          "url": "https://github.com/astowny/saas-useful-tools"
-        }
-      ],
-      "details": {
-        "role": {
-          "fr": "Développement complet, seul",
-          "en": "Sole developer, end to end"
-        },
-        "context": {
-          "fr": "Plateforme SaaS multi-outils avec abonnements Stripe et une offre entreprise : quotas par plan, clés d'API, marque blanche, engagement de service et support dédié.",
-          "en": "A multi-tool SaaS platform with Stripe subscriptions and an enterprise tier: per-plan quotas, API keys, white-labelling, service-level commitments and dedicated support."
-        },
-        "metrics": [
-          {
-            "value": "783",
-            "label": {
-              "fr": "commits",
-              "en": "commits"
-            }
-          },
-          {
-            "value": "114",
-            "label": {
-              "fr": "fichiers",
-              "en": "files"
-            }
-          },
-          {
-            "value": "MIT",
-            "label": {
-              "fr": "licence",
-              "en": "licence"
-            }
-          }
-        ],
-        "highlights": [
-          {
-            "fr": "Facturation par abonnement : webhooks Stripe, routes d'abonnement, configuration des plans et suivi de consommation.",
-            "en": "Subscription billing: Stripe webhooks, subscription routes, plan configuration and usage tracking."
-          },
-          {
-            "fr": "Intergiciel de quota appliquant les limites du plan à chaque appel — le point où la plupart des SaaS se font contourner.",
-            "en": "Quota middleware enforcing plan limits on every call — the exact point where most SaaS products get bypassed."
-          },
-          {
-            "fr": "Offre entreprise séparée en quatre volets : clés d'API dédiées, engagement de service, support et marque blanche.",
-            "en": "Enterprise tier split into four areas: dedicated API keys, service-level commitments, support and white-labelling."
-          },
-          {
-            "fr": "Espace d'administration, gestion des utilisateurs, envoi d'e-mails transactionnels et initialisation de base scriptée.",
-            "en": "Admin area, user management, transactional email and scripted database initialisation."
-          },
-          {
-            "fr": "Documentation d'exploitation fournie avec le produit : guide de déploiement, dépannage, intégration d'un nouvel outil, étude de marché.",
-            "en": "Operations documentation shipped with the product: deployment guide, troubleshooting, adding a new tool, market research."
-          }
-        ],
-        "stack": [
-          "Node.js",
-          "Express",
-          "Stripe",
-          "Docker",
-          "MongoDB",
-          "React"
-        ]
-      },
-      "plain": {
-        "fr": "Une collection de petits outils pratiques pour les créateurs et les développeurs.",
-        "en": "A collection of handy little tools for creators and developers."
       }
     },
     {
@@ -1965,7 +1709,7 @@
         },
         {
           "label": "Code",
-          "url": "https://github.com/astowny/yada-project-sendgrid-api"
+          "url": "https://github.com/tonystechofficial/yada-project-sendgrid-api"
         }
       ],
       "details": {
@@ -2526,72 +2270,6 @@
       }
     },
     {
-      "name": "Lyra — SDK de paiement PHP",
-      "featured": false,
-      "category": "oss",
-      "tagline": {
-        "fr": "Correctif PHP 8 sur un SDK de paiement",
-        "en": "PHP 8 fix on a payment SDK"
-      },
-      "description": {
-        "fr": "Correctif de compatibilité PHP 8 proposé au SDK du formulaire de paiement VADS/PayZen de Lyra, prestataire de paiement français : trois méthodes de la classe Api sont appelées statiquement dans le SDK mais déclarées non statiques, ce qui provoque une erreur fatale en PHP 8.",
-        "en": "PHP 8 compatibility fix proposed to the VADS/PayZen payment-form SDK of Lyra, a French payment provider: three methods of the Api class are called statically inside the SDK but declared non-static, which is a fatal error in PHP 8."
-      },
-      "tags": [
-        "PHP 8",
-        "SDK paiement"
-      ],
-      "links": [
-        {
-          "label": "PR #3",
-          "url": "https://github.com/lyra/php-payment-form-examples/pull/3"
-        }
-      ],
-      "details": {
-        "role": {
-          "fr": "Contributeur externe",
-          "en": "External contributor"
-        },
-        "context": {
-          "fr": "Le SDK appelle Api::generateTransId(), Api::sign() et Api::fn_echo() de façon statique depuis Request.php, Response.php et LyraPaymentProcessor.php, alors que ces méthodes sont déclarées d'instance.",
-          "en": "The SDK calls Api::generateTransId(), Api::sign() and Api::fn_echo() statically from Request.php, Response.php and LyraPaymentProcessor.php, while those methods are declared as instance methods."
-        },
-        "metrics": [
-          {
-            "value": "3",
-            "label": {
-              "fr": "lignes changées",
-              "en": "lines changed"
-            }
-          },
-          {
-            "value": "5",
-            "label": {
-              "fr": "appels concernés",
-              "en": "call sites"
-            }
-          }
-        ],
-        "highlights": [
-          {
-            "fr": "Diagnostic ciblé : le correctif tient en trois mots-clés « static », mais il fallait remonter les cinq sites d'appel pour vérifier qu'aucun usage en instance ne subsistait.",
-            "en": "Targeted diagnosis: the fix is three 'static' keywords, but it required tracing all five call sites to confirm no instance usage remained."
-          }
-        ],
-        "stack": [
-          "PHP 8"
-        ],
-        "note": {
-          "fr": "PR ouverte depuis octobre 2024, sans retour du mainteneur — le dépôt d'exemples est peu actif. Contribution modeste en volume, mais le bug est réel et vérifié dans le code amont.",
-          "en": "PR open since October 2024, no maintainer response — the examples repo is barely maintained. Small in volume, but the bug is real and verified in the upstream code."
-        }
-      },
-      "plain": {
-        "fr": "J'ai réparé un outil de paiement en ligne d'un prestataire français, qui plantait sur les serveurs récents.",
-        "en": "I repaired a French payment provider's online payment kit, which crashed on recent servers."
-      }
-    },
-    {
       "name": "Infrastructure auto-hébergée",
       "featured": false,
       "category": "infra",
@@ -2682,194 +2360,6 @@
       }
     },
     {
-      "name": "Chaînes de déploiement multi-environnements",
-      "featured": false,
-      "category": "infra",
-      "tagline": {
-        "fr": "Trois environnements, trois mécanismes de livraison",
-        "en": "Three environments, three delivery mechanisms"
-      },
-      "description": {
-        "fr": "Livraison automatisée d'un produit réparti sur plusieurs dépôts vers trois environnements — développement, recette et production — chaque cible imposant son propre mécanisme : déclenchement au push, dépôt de fichier surveillé, ou gestionnaire de processus local.",
-        "en": "Automated delivery of a multi-repository product to three environments — development, staging and production — each target imposing its own mechanism: push-triggered deployment, watched file drop, or a local process manager."
-      },
-      "tags": [
-        "CI au push",
-        "SFTP + watcher",
-        "systemd",
-        "pm2",
-        "Docker",
-        "Bash"
-      ],
-      "links": [],
-      "details": {
-        "role": {
-          "fr": "Conception et exploitation",
-          "en": "Design and operations"
-        },
-        "context": {
-          "fr": "Un produit en quatre dépôts, trois environnements, et des cibles hétérogènes : un backend derrière un proxy inverse, et des applications embarquées qui s'installent sur des nœuds réseau et non sur un serveur web. Une seule chaîne de déploiement ne pouvait pas couvrir les trois.",
-          "en": "A four-repository product, three environments, and heterogeneous targets: a backend behind a reverse proxy, and embedded apps installed onto network nodes rather than a web server. One pipeline could not cover all three."
-        },
-        "metrics": [
-          {
-            "value": "3",
-            "label": {
-              "fr": "environnements servis",
-              "en": "environments served"
-            }
-          },
-          {
-            "value": "4",
-            "label": {
-              "fr": "dépôts livrés",
-              "en": "repositories delivered"
-            }
-          },
-          {
-            "value": "3",
-            "label": {
-              "fr": "mécanismes distincts",
-              "en": "distinct mechanisms"
-            }
-          }
-        ],
-        "highlights": [
-          {
-            "fr": "Déploiement déclenché au push sur la branche principale pour l'environnement de recette — donc un ordre de livraison imposé : jamais pousser un changement qui exige une étape préalable non faite, migration ou variable d'environnement.",
-            "en": "Push-to-main triggers the staging deployment — which imposes a release order: never push a change that needs an unfinished prerequisite, migration or env var."
-          },
-          {
-            "fr": "Livraison des applications embarquées par dépôt de fichier surveillé : un compte restreint dépose l'archive et un marqueur, un service distant détecte et installe. Aucun accès interactif au serveur cible n'est nécessaire.",
-            "en": "Embedded apps delivered through a watched file drop: a restricted account uploads the archive plus a marker, a remote service detects it and installs. No interactive access to the target server required."
-          },
-          {
-            "fr": "Deux builds séparés par environnement, et non un seul rejoué : l'URL du backend est figée à la compilation, donc livrer le build de recette sur l'environnement de développement le ferait interroger la recette. Noms d'application distincts pour que les deux coexistent sur le même nœud sans s'écraser.",
-            "en": "Two separate builds per environment rather than one replayed: the backend URL is baked at build time, so shipping the staging build to development would make it call staging. Distinct app names so both coexist on one node without overwriting."
-          },
-          {
-            "fr": "Incrément de version automatique au push, ce qui garde le numéro déployé traçable au commit — un même numéro portant deux codes différents est un piège rencontré et corrigé.",
-            "en": "Automatic version bump on push, keeping the deployed number traceable to a commit — one number covering two different codebases is a trap met and fixed."
-          },
-          {
-            "fr": "Vérifications post-déploiement systématiques : version servie par l'API, version réellement installée sur les nœuds, et présence du code attendu dans le binaire compilé — un code de sortie nul ne prouve pas qu'une livraison a abouti.",
-            "en": "Systematic post-deploy checks: version served by the API, version actually installed on nodes, and the expected code present in the compiled bundle — a zero exit code does not prove a release landed."
-          }
-        ],
-        "stack": [
-          "Bash",
-          "systemd",
-          "pm2",
-          "Docker",
-          "SFTP chrooté",
-          "Hooks git"
-        ],
-        "note": {
-          "fr": "Le déclenchement au push sur un environnement où un client teste en continu est un choix assumé, à condition d'une barrière de qualité locale AVANT le commit : le dernier moment utile pour attraper une erreur est là, pas après.",
-          "en": "Push-triggered deployment to an environment where a client tests continuously is a deliberate choice, on one condition: a local quality gate BEFORE the commit — the last useful moment to catch a mistake is there, not after."
-        }
-      },
-      "plain": {
-        "fr": "Chaque modification du code part automatiquement en test puis en ligne, sans manipulation manuelle risquée.",
-        "en": "Every code change goes to testing then live automatically, with no risky manual steps."
-      }
-    },
-    {
-      "name": "Documents de livraison sous charte graphique",
-      "featured": false,
-      "category": "design",
-      "tagline": {
-        "fr": "Le HTML est la source, le PDF le livrable",
-        "en": "HTML is the source, the PDF the deliverable"
-      },
-      "description": {
-        "fr": "Chaîne de production de documents clients — rapports, points d'étape, comptes rendus d'incident — mis en page sous la charte graphique du client à partir de sources HTML, avec un vérificateur qui détecte les PDF ayant dérivé de leur source.",
-        "en": "Client document pipeline — reports, status updates, incident write-ups — laid out in the client's brand identity from HTML sources, with a checker that detects PDFs which have drifted from their source."
-      },
-      "tags": [
-        "CSS d'impression",
-        "Charte graphique",
-        "Rendu sans interface",
-        "Node ESM",
-        "Typographie"
-      ],
-      "links": [],
-      "details": {
-        "role": {
-          "fr": "Conception de la chaîne et mise en page",
-          "en": "Pipeline design and layout"
-        },
-        "context": {
-          "fr": "Des documents transmis à un client doivent porter sa charte, rester modifiables et ne jamais être périmés par rapport à leur source. Un traitement de texte ne tient aucune de ces trois promesses ; du HTML versionné les tient toutes.",
-          "en": "Documents handed to a client must carry their brand, stay editable, and never fall out of date with their source. A word processor keeps none of those three promises; versioned HTML keeps all three."
-        },
-        "metrics": [
-          {
-            "value": "4",
-            "label": {
-              "fr": "familles de documents",
-              "en": "document families"
-            }
-          },
-          {
-            "value": "15",
-            "label": {
-              "fr": "sources mises en page",
-              "en": "laid-out sources"
-            }
-          },
-          {
-            "value": "5",
-            "label": {
-              "fr": "polices embarquées",
-              "en": "embedded fonts"
-            }
-          }
-        ],
-        "highlights": [
-          {
-            "fr": "Charte appliquée par une feuille de style dédiée — couleurs, typographie, logo et polices embarquées — partagée par tous les documents : la mise en page ne se refait pas à chaque rapport.",
-            "en": "Brand applied through a dedicated stylesheet — colours, typography, logo and embedded fonts — shared by every document: layout is not redone per report."
-          },
-          {
-            "fr": "Rendu par navigateur sans interface, donc reproductible en ligne de commande et sans intervention manuelle.",
-            "en": "Rendered by a headless browser, so reproducible from the command line with no manual step."
-          },
-          {
-            "fr": "Marge de page à zéro et marge reportée en padding du conteneur : sans cela le navigateur ne peint pas la zone hors du bloc de page et un fond coloré flotte sur des marges blanches.",
-            "en": "Zero page margin with the margin moved into container padding: otherwise the browser leaves the area outside the page box unpainted and a coloured background floats on white margins."
-          },
-          {
-            "fr": "Fonds d'impression forcés, faute de quoi le navigateur les supprime pour économiser l'encre — et les blocs qui forment une unité de lecture ne se coupent jamais entre deux pages.",
-            "en": "Print backgrounds forced, otherwise the browser strips them to save ink — and blocks that form a reading unit never break across pages."
-          },
-          {
-            "fr": "Vérificateur de dérive en lecture seule : la règle « régénérer les deux ensemble » était écrite mais rien ne la contrôlait, donc un client pouvait recevoir un PDF périmé sans que personne ne le sache.",
-            "en": "Read-only drift checker: the rule 'regenerate both together' was written but nothing enforced it, so a client could receive a stale PDF unnoticed."
-          },
-          {
-            "fr": "Et il refuse VOLONTAIREMENT de générer : deux familles de PDF suivent des conventions opposées — dérivés régénérables d'un côté, livrables tenus à la main et versionnés de l'autre. Les confondre détruirait du travail.",
-            "en": "And it deliberately refuses to generate: two PDF families follow opposite conventions — regenerable derivatives on one side, hand-maintained versioned deliverables on the other. Conflating them would destroy work."
-          }
-        ],
-        "stack": [
-          "HTML",
-          "CSS d'impression",
-          "Node ESM",
-          "Navigateur sans interface",
-          "Bash"
-        ],
-        "note": {
-          "fr": "Client non nommé. Le principe est transposable à toute charte : la source reste éditable et versionnée, le PDF n'est qu'une projection.",
-          "en": "Client not named. The approach transfers to any brand: the source stays editable and versioned, the PDF is only a projection."
-        }
-      },
-      "plain": {
-        "fr": "Des rapports clients générés automatiquement, aux couleurs du client, toujours à jour.",
-        "en": "Client reports generated automatically, in the client's brand colours, always up to date."
-      }
-    },
-    {
       "name": "Observabilité des agents IA",
       "featured": false,
       "category": "infra",
@@ -2952,83 +2442,6 @@
         "fr": "Mesure ce que coûte réellement l'usage d'un assistant IA par une équipe de développeurs.",
         "en": "Measures what an AI coding assistant really costs a dev team."
       }
-    },
-    {
-      "name": "Base de connaissances agent-native",
-      "featured": false,
-      "category": "infra",
-      "tagline": {
-        "fr": "Notes markdown → PDF, pensées pour un agent",
-        "en": "Markdown notes → PDF, built for an agent"
-      },
-      "description": {
-        "fr": "Base de connaissances markdown conçue pour qu'un agent IA y navigue à toutes les échelles : routeur d'index par domaine, conventions de rédaction formalisées, et pipeline de publication qui transforme les mêmes notes en livrables PDF ou en supports de cours.",
-        "en": "Markdown knowledge base designed for an AI agent to navigate at any scale: per-domain index router, formalized writing conventions, and a publishing pipeline turning the same notes into PDF deliverables or course material."
-      },
-      "tags": [
-        "Markdown",
-        "Node ESM",
-        "Quarto",
-        "Typst",
-        "RAG/MCP"
-      ],
-      "links": [],
-      "details": {
-        "role": {
-          "fr": "Conception et rédaction",
-          "en": "Design and authoring"
-        },
-        "context": {
-          "fr": "Une base de notes grossit jusqu'au point où un agent ne peut plus tout charger. L'architecture prévoit trois paliers de récupération — lecture directe, recherche plein texte, puis RAG vectoriel — pour que la même base tienne à chaque échelle.",
-          "en": "A note base grows until an agent can no longer load all of it. The architecture plans three retrieval tiers — direct read, full-text search, then vector RAG — so the same base holds at every scale."
-        },
-        "metrics": [
-          {
-            "value": "6",
-            "label": {
-              "fr": "domaines peuplés",
-              "en": "populated domains"
-            }
-          },
-          {
-            "value": "3",
-            "label": {
-              "fr": "paliers de récupération",
-              "en": "retrieval tiers"
-            }
-          }
-        ],
-        "highlights": [
-          {
-            "fr": "Une note = une idée, un seul mode de rédaction imposé (tutoriel, how-to, référence ou explication) : une note qui explique ET liste ET guide se découpe.",
-            "en": "One note = one idea, a single writing mode enforced (tutorial, how-to, reference or explanation): a note that explains AND lists AND guides gets split."
-          },
-          {
-            "fr": "Chaque note est écrite pour être publiable telle quelle en livrable, avec une définition de « terminé » à cocher avant publication.",
-            "en": "Every note is written to be publishable as-is, with a definition of done to tick before release."
-          },
-          {
-            "fr": "Pipeline source unique → livrables : les mêmes notes produisent un PDF de référence via Quarto/Typst, ou un support de cours, sans duplication de contenu.",
-            "en": "Single-source → deliverables pipeline: the same notes produce a reference PDF via Quarto/Typst, or course material, with no content duplication."
-          }
-        ],
-        "stack": [
-          "Markdown + frontmatter",
-          "Node ESM",
-          "Quarto",
-          "Typst",
-          "ripgrep",
-          "MCP / RAG"
-        ],
-        "note": {
-          "fr": "Dépôt privé, contenu propriétaire : présenté ici comme méthode, pas comme code ouvert.",
-          "en": "Private repository, proprietary content: presented here as a method, not as open code."
-        }
-      },
-      "plain": {
-        "fr": "Une base de notes organisée pour qu'une IA s'y retrouve, et qui se transforme en PDF ou en cours.",
-        "en": "A note library organised so an AI can find its way, and that turns into PDFs or courses."
-      }
     }
   ],
   "education": [
@@ -3100,17 +2513,6 @@
         "en": "Fluent (technical & professional)"
       },
       "value": 85
-    },
-    {
-      "name": {
-        "fr": "Vietnamien",
-        "en": "Vietnamese"
-      },
-      "level": {
-        "fr": "Notions",
-        "en": "Basics"
-      },
-      "value": 30
     }
   ],
   "interests": {
@@ -3234,5 +2636,20 @@
         }
       }
     ]
+  },
+  "moreProjects": {
+    "title": {
+      "fr": "Et plusieurs autres projets…",
+      "en": "And several other projects…"
+    },
+    "text": {
+      "fr": "InfoGenius (des infographies créées par IA à partir d'une recherche), une messagerie qui réunit WhatsApp, Signal et Instagram, un bloc-notes en ligne, un scanner de marchés, une application de suivi pour joueurs de badminton…",
+      "en": "InfoGenius (AI-made infographics from a search), an inbox that brings WhatsApp, Signal and Instagram together, an online notepad, a market scanner, a tracking app for badminton players…"
+    },
+    "cta": {
+      "fr": "Voir tous mes projets sur GitHub",
+      "en": "See all my projects on GitHub"
+    },
+    "url": "https://github.com/tonystechofficial?tab=repositories"
   }
 }

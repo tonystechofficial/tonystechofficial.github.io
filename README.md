@@ -28,7 +28,7 @@ Ajoute un objet dans `projects` :
 {
   "name": "Mon projet",
   "featured": true,                    // optionnel : badge "Phare"
-  "category": "ai",                    // web3 | ai | vision | saas
+  "category": "ai",                    // web3 | ai | saas | mobile | client | oss | infra
   "tagline": { "fr": "...", "en": "..." },
   "plain": { "fr": "Une phrase sans jargon : à quoi ça sert, pour qui.", "en": "..." },
   "description": { "fr": "...", "en": "..." },
@@ -39,6 +39,11 @@ Ajoute un objet dans `projects` :
   ]
 }
 ```
+
+### Choisir les projets affichés
+Seuls les projets les plus pertinents ont une carte, et un lien « Live » n'est mis que si l'application
+marche vraiment (service derrière compris, pas seulement la page d'accueil). Les autres sont résumés
+dans la dernière carte, `moreProjects`, qui renvoie vers GitHub.
 
 La catégorie doit exister dans `projectFilters` (sinon ajoute-la). Pas d'autre changement.
 

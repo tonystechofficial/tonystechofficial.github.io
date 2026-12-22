@@ -508,3 +508,8 @@ body[data-mode="tech"] #nutshell .glossary { display: none; }
 .nav a .idx { display: none; }
 .mode-btn, .pill-btn { white-space: nowrap; }
 @media (max-width: 1180px) and (min-width: 861px) { .brand-name { display: none; } }
+
+/* last card: "and several other projects…" */
+.project-others { border: 2px dashed var(--border); gap: 10px; background: linear-gradient(160deg, #eee9ff, #fff 70%); }
+.others-dots { font-family: var(--display); font-weight: 700; font-size: 52px; line-height: .5; height: 34px; color: var(--accent-2); }
+.others-cta { margin-top: auto; padding-top: 8px; font-size: 14px; font-weight: 600; color: var(--accent); }

@@ -287,6 +287,15 @@
       }
       g.appendChild(card);
     });
+    // dernière carte, quel que soit le filtre : tout le reste est sur GitHub
+    var mp = DATA.moreProjects;
+    if (mp) {
+      var mc = el('a', 'project project-others reveal',
+        '<span class="others-dots" aria-hidden="true">…</span><span class="project-name">' + t(mp.title) + '</span>' +
+        '<span class="plain">' + t(mp.text) + '</span><span class="others-cta">' + t(mp.cta) + ' ' + ICONS.ext + '</span>');
+      mc.href = mp.url; mc.target = '_blank'; mc.rel = 'noopener';
+      g.appendChild(mc);
+    }
     observeReveals();
   }
 

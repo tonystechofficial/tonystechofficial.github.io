@@ -675,6 +675,10 @@
         {
           "label": "Live",
           "url": "https://tonystech-diagnostic.tonystechofficial.workers.dev"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/tonystechofficial/tonystech-diagnostic"
         }
       ],
       "details": {

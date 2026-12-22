@@ -673,6 +673,10 @@
       ],
       "links": [
         {
+          "label": "Live",
+          "url": "https://tonys-tech-ia.vercel.app"
+        },
+        {
           "label": "Code",
           "url": "https://github.com/tonystechofficial/open-receptionist"
         }
@@ -703,6 +707,10 @@
           }
         ],
         "highlights": [
+          {
+            "fr": "Site en ligne, en français et en anglais, avec une démo vocale à essayer depuis le navigateur.",
+            "en": "Live website, in French and English, with a voice demo to try from the browser."
+          },
           {
             "fr": "La base de données est la source de vérité : on peut changer de plateforme vocale sans toucher au cœur.",
             "en": "The database is the source of truth: the voice platform can be swapped without touching the core."

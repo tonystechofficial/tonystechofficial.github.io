@@ -321,14 +321,12 @@
         "fr": [
           "Pilotage technique : architecture, conception et développement de plateformes internes (Angular, TypeScript).",
           "API REST & microservices en architecture hexagonale (DDD), démarche TDD/BDD.",
-          "Conception de systèmes d'automatisation par IA et d'un assistant chatbot vocal empathique (TTS + raisonnement LLM).",
           "Pipelines ETL & data engineering (Python, BeautifulSoup, Selenium, Apache Spark, AWS S3) et modèles prédictifs.",
           "Déploiements conteneurisés (Docker) sur VPS, environnements hybrides (AWS S3) et envs de test."
         ],
         "en": [
           "Technical leadership: architecture, design and development of internal platforms (Angular, TypeScript).",
           "REST APIs & microservices in hexagonal architecture (DDD), TDD/BDD approach.",
-          "Design of AI automation systems and an empathic voice chatbot assistant (TTS + LLM reasoning).",
           "ETL & data engineering pipelines (Python, BeautifulSoup, Selenium, Apache Spark, AWS S3) and predictive models.",
           "Containerized deployments (Docker) on VPS, hybrid environments (AWS S3) and test envs."
         ]
@@ -338,12 +336,11 @@
         "TypeScript",
         "DDD",
         "Python",
-        "TTS",
         "Docker"
       ],
       "plain": {
-        "fr": "Je dirige la partie technique : je conçois les outils internes, des assistants IA (dont un assistant vocal) et je mets le tout en ligne.",
-        "en": "I lead the technical side: I design internal tools, AI assistants (including a voice assistant) and put it all online."
+        "fr": "Je dirige la partie technique : je conçois les outils internes, les API et les traitements de données, et je mets le tout en ligne.",
+        "en": "I lead the technical side: I design internal tools, APIs and data pipelines, and put it all online."
       }
     },
     {
@@ -361,12 +358,14 @@
           "Produits en ligne : Réclame ton vol (calcul d'indemnité EU261 et lettre de réclamation), md-pad (éditeur Markdown public, Cloudflare Workers + D1), RAG Quest et Angular Quest (jeux d'apprentissage, Angular).",
           "Open source : WPress Restore (sauvegardes WordPress de toute taille), Open Receptionist (standard téléphonique IA), Open Pipeline (suivi commercial, Cloudflare).",
           "Sites clients : 7 sites vitrines et une boutique e-commerce sous WordPress (Elementor, WooCommerce, thèmes sur-mesure).",
+          "Assistants IA, dont un assistant vocal empathique (synthèse vocale + raisonnement LLM), et automatisations par IA.",
           "Cycle de projet complet : cadrage, UI, développement, SEO, hébergement, suivi de production."
         ],
         "en": [
           "Live products: Réclame ton vol (EU261 flight compensation calculator and claim letter), md-pad (public Markdown editor, Cloudflare Workers + D1), RAG Quest and Angular Quest (learning games, Angular).",
           "Open source: WPress Restore (WordPress backups of any size), Open Receptionist (AI phone receptionist), Open Pipeline (sales tracking, Cloudflare).",
           "Client sites: 7 showcase websites and an e-commerce store on WordPress (Elementor, WooCommerce, custom themes).",
+          "AI assistants, including an empathic voice assistant (TTS + LLM reasoning), and AI automations.",
           "Full project cycle: scoping, UI, development, SEO, hosting, production monitoring."
         ]
       },
@@ -375,14 +374,15 @@
         "Angular",
         "Cloudflare Workers",
         "AI Agents",
+        "TTS",
         "WordPress",
         "WooCommerce",
         "PHP",
         "SEO"
       ],
       "plain": {
-        "fr": "Mon auto-entreprise, que je mène en parallèle d'Econumerica. J'ai commencé par 7 sites et une boutique en ligne pour des petites entreprises. Aujourd'hui, je crée aussi mes propres outils : un site gratuit pour réclamer l'indemnité d'un vol retardé, un standard téléphonique tenu par une IA, un outil de sauvegarde de sites et des jeux pour apprendre l'IA et le développement web.",
-        "en": "My own business, which I run alongside Econumerica. I started with 7 websites and an online shop for small businesses. Today I also build my own tools: a free site to claim compensation for a delayed flight, an AI phone receptionist, a website backup tool and games that teach AI and web development."
+        "fr": "Mon auto-entreprise, que je mène en parallèle d'Econumerica. J'ai commencé par 7 sites et une boutique en ligne pour des petites entreprises. Aujourd'hui, je conçois aussi des assistants IA, dont un assistant vocal, et mes propres outils : un site gratuit pour réclamer l'indemnité d'un vol retardé, un standard téléphonique tenu par une IA, un outil de sauvegarde de sites et des jeux pour apprendre l'IA et le développement web.",
+        "en": "My own business, which I run alongside Econumerica. I started with 7 websites and an online shop for small businesses. Today I also design AI assistants, including a voice assistant, and build my own tools: a free site to claim compensation for a delayed flight, an AI phone receptionist, a website backup tool and games that teach AI and web development."
       },
       "current": true
     },

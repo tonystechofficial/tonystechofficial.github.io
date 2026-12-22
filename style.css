@@ -513,3 +513,13 @@ body[data-mode="tech"] #nutshell .glossary { display: none; }
 .project-others { border: 2px dashed var(--border); gap: 10px; background: linear-gradient(160deg, #eee9ff, #fff 70%); }
 .others-dots { font-family: var(--display); font-weight: 700; font-size: 52px; line-height: .5; height: 34px; color: var(--accent-2); }
 .others-cta { margin-top: auto; padding-top: 8px; font-size: 14px; font-weight: 600; color: var(--accent); }
+
+/* portrait: beside the name on wide screens, above it on small ones */
+.hero-photo { width: clamp(220px, 25vw, 300px); height: auto; aspect-ratio: 1; border-radius: 50%; object-fit: cover;
+  border: 6px solid #fff; box-shadow: 0 0 0 4px var(--sun), var(--shadow);
+  position: absolute; right: clamp(20px, 5vw, 40px); top: 50%; margin-top: -150px; }
+@media (min-width: 1161px) { .hero-inner { max-width: 660px; } .hero-title { font-size: clamp(44px, 8vw, 92px); } }
+@media (max-width: 1160px) {
+  .hero { padding-top: 100px; padding-bottom: 90px; }
+  .hero-photo { position: static; width: 132px; margin: 0 0 22px; border-width: 4px; }
+}

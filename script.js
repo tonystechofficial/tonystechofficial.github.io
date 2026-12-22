@@ -44,6 +44,7 @@
 
   var ICONS = {
     github: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.3-1.7-1.3-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.73 1.27 3.4.97.1-.76.41-1.27.74-1.56-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.42.36.8 1.08.8 2.18v3.23c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg>',
+    linkedin: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13Zm1.78 13.02H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>',
     mail: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
     phone: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>',
     pin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>',
@@ -144,6 +145,7 @@
     $('#hero-tagline').textContent = t(isTech() ? p.tagline : (p.plainTagline || p.tagline));
     var links = $('#hero-links'); links.innerHTML = '';
     var L = [
+      { icon: 'linkedin', label: 'LinkedIn', url: 'https://www.linkedin.com/in/tony-d' },
       { icon: 'github', label: 'GitHub', url: 'https://github.com/tonystechofficial' },
       { icon: 'pen', label: 'Blog', url: BLOG_URL[lang] },
       { icon: 'mail', label: p.email, url: 'mailto:' + p.email },
@@ -436,6 +438,7 @@
     var c = $('#contact-actions'); c.innerHTML = '';
     var btns = [
       { cls: 'btn btn-primary', label: p.email, url: 'mailto:' + p.email, icon: 'mail' },
+      { cls: 'btn btn-ghost', label: 'LinkedIn', url: 'https://www.linkedin.com/in/tony-d', icon: 'linkedin' },
       { cls: 'btn btn-ghost', label: 'GitHub', url: 'https://github.com/tonystechofficial', icon: 'github' },
       { cls: 'btn btn-ghost', label: 'Blog', url: BLOG_URL[lang], icon: 'pen' },
       { cls: 'btn btn-ghost', label: "Tony's Tech", url: COMPANY_URL[lang], icon: 'briefcase' },

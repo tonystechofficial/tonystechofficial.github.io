@@ -647,6 +647,92 @@
       }
     },
     {
+      "name": "Diagnostic gain de temps",
+      "featured": false,
+      "category": "saas",
+      "categories": [
+        "ai"
+      ],
+      "tagline": {
+        "fr": "Combien d'heures l'IA et l'automatisation vous font gagner",
+        "en": "How many hours AI and automation save you"
+      },
+      "plain": {
+        "fr": "Une PME, une association ou un commerce décrit ses tâches répétitives ; le site chiffre les heures et les euros récupérables et propose les solutions avec leur prix.",
+        "en": "A small business, nonprofit or shop lists its repetitive tasks; the site works out the hours and euros it can win back and suggests priced solutions."
+      },
+      "description": {
+        "fr": "Diagnostic en libre-service : cas d'usage par secteur, une solution par tâche (outil, automatisation, IA, sur mesure), gains et retour sur investissement, estimation chiffrée imprimable.",
+        "en": "Self-serve diagnostic: use cases by sector, one solution per task (tool, automation, AI, custom), savings and payback, printable priced estimate."
+      },
+      "tags": [
+        "TypeScript",
+        "Vite",
+        "Vitest",
+        "Cloudflare Workers"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://tonystech-diagnostic.tonystechofficial.workers.dev"
+        }
+      ],
+      "details": {
+        "role": {
+          "fr": "Conception et développement, seul",
+          "en": "Sole designer and developer"
+        },
+        "context": {
+          "fr": "Avant de proposer de l'IA à une PME, il faut savoir où elle perd du temps et si la solution est rentable. Ce site fait ce premier tri en cinq minutes et sert de point de départ à un appel de diagnostic.",
+          "en": "Before offering AI to a small business, you need to know where it loses time and whether a fix pays off. This site does that first sort in five minutes and opens a diagnostic call."
+        },
+        "metrics": [
+          {
+            "value": "5",
+            "label": {
+              "fr": "secteurs pré-remplis",
+              "en": "prefilled sectors"
+            }
+          },
+          {
+            "value": "4",
+            "label": {
+              "fr": "types de solutions",
+              "en": "solution types"
+            }
+          },
+          {
+            "value": "0",
+            "label": {
+              "fr": "donnée envoyée",
+              "en": "data sent"
+            }
+          }
+        ],
+        "highlights": [
+          {
+            "fr": "Règles de chiffrage dans un moteur testé : taux de gain, stabilité du processus, prix plafonnés, seuil de rentabilité.",
+            "en": "Pricing rules in a tested engine: saving rates, process stability, capped prices, payback threshold."
+          },
+          {
+            "fr": "Les bénéfices passent avant le prix : heures par jour, journées par an, euros économisés.",
+            "en": "Benefits before price: hours per day, days per year, euros saved."
+          },
+          {
+            "fr": "Tout se passe dans le navigateur.",
+            "en": "Everything runs in the browser."
+          }
+        ],
+        "stack": [
+          "TypeScript",
+          "Vite",
+          "Vitest",
+          "Bun",
+          "Cloudflare Workers"
+        ]
+      }
+    },
+    {
       "name": "Open Receptionist",
       "featured": true,
       "category": "ai",

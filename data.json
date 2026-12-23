@@ -658,18 +658,19 @@
         "en": "How many hours AI and automation save you"
       },
       "plain": {
-        "fr": "Une PME, une association ou un commerce décrit ses tâches répétitives ; le site chiffre les heures et les euros récupérables et propose les solutions avec leur prix.",
-        "en": "A small business, nonprofit or shop lists its repetitive tasks; the site works out the hours and euros it can win back and suggests priced solutions."
+        "fr": "Une PME, une association ou un commerce raconte sa semaine, à l'écrit ou à voix haute ; le site repère les tâches répétitives, chiffre les heures et les euros récupérables et propose les solutions avec leur prix.",
+        "en": "A small business, nonprofit or shop tells its week, typed or spoken; the site spots the repetitive tasks, works out the hours and euros it can win back and suggests priced solutions."
       },
       "description": {
-        "fr": "Diagnostic en libre-service : cas d'usage par secteur, une solution par tâche (outil, automatisation, IA, sur mesure), gains et retour sur investissement, estimation chiffrée imprimable.",
-        "en": "Self-serve diagnostic: use cases by sector, one solution per task (tool, automation, AI, custom), savings and payback, printable priced estimate."
+        "fr": "Diagnostic en libre-service : le récit devient des cartes de tâches en direct (Llama 3.3 sur Workers AI), une solution par tâche (outil, automatisation, IA, sur mesure), « deux lundis » pour voir l'heure de départ gagnée, estimation chiffrée imprimable.",
+        "en": "Self-serve diagnostic: the story turns into task cards live (Llama 3.3 on Workers AI), one solution per task (tool, automation, AI, custom), \"two Mondays\" to show the time you leave work, printable priced estimate."
       },
       "tags": [
         "TypeScript",
         "Vite",
         "Vitest",
-        "Cloudflare Workers"
+        "Cloudflare Workers",
+        "Workers AI"
       ],
       "links": [
         {
@@ -694,8 +695,8 @@
           {
             "value": "5",
             "label": {
-              "fr": "secteurs pré-remplis",
-              "en": "prefilled sectors"
+              "fr": "semaines types à essayer",
+              "en": "sample weeks to try"
             }
           },
           {
@@ -708,8 +709,8 @@
           {
             "value": "0",
             "label": {
-              "fr": "donnée envoyée",
-              "en": "data sent"
+              "fr": "récit conservé",
+              "en": "stories kept"
             }
           }
         ],
@@ -723,8 +724,12 @@
             "en": "Benefits before price: hours per day, days per year, euros saved."
           },
           {
-            "fr": "Tout se passe dans le navigateur.",
-            "en": "Everything runs in the browser."
+            "fr": "Le visiteur raconte sa semaine, tapée ou dictée : l'IA en tire des cartes de tâches en direct et surligne la phrase d'origine ; le Worker ne conserve rien.",
+            "en": "Visitors tell their week, typed or dictated: the AI turns it into task cards live and highlights the source phrase; the Worker keeps nothing."
+          },
+          {
+            "fr": "Le résultat montre deux lundis côte à côte : l'heure de départ aujourd'hui et la même journée avec les solutions en place.",
+            "en": "The result shows two Mondays side by side: today's leaving time and the same day with the solutions in place."
           }
         ],
         "stack": [
@@ -732,7 +737,9 @@
           "Vite",
           "Vitest",
           "Bun",
-          "Cloudflare Workers"
+          "Cloudflare Workers",
+          "Workers AI",
+          "Web Speech API"
         ]
       }
     },

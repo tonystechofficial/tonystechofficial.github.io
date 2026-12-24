@@ -250,13 +250,11 @@
       },
       "items": [
         "Docker",
-        "Kubernetes",
         "Jenkins",
         "CI/CD",
         "Git",
         "GCP",
         "AWS",
-        "Azure",
         "Vercel",
         "Cloudflare",
         "VPS"
